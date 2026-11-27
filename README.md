@@ -191,7 +191,7 @@ python tools/release.py --bump patch --notes "这次修了什么"
 
 - **Scale**: 571 script nodes, 14 decisions (41 choices), 4 endings, 24 collectible items, 29 parallax scenes, 12 characters, 15,436 characters of prose.
 - **Stack**: Phaser 3 + TypeScript + Vite. All text and character art is DOM — nothing is drawn into the canvas. No voice acting, no subtitles; the game is fully completable with all audio removed.
-- **Play it**: [the web build](https://k50f465bzylfr.space.mcode.cn), or download the offline build from [Releases](https://github.com/FourFeather45746/tianye-xiaobaihua/releases).
+- **Play it**: [the web build](https://fourfeather45746.github.io/tianye-xiaobaihua/) (backup: https://k50f465bzylfr.space.mcode.cn), or download the offline build from [Releases](https://github.com/FourFeather45746/tianye-xiaobaihua/releases).
 - **Report a bug**: please include the version line shown in the bottom-right of the title screen.
 
 Artwork style: ink-wash and silhouette, rice-paper ground, muted traditional colors.
