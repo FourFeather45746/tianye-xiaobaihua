@@ -1,0 +1,22 @@
+{
+  "name": "r12-value-outside-domain",
+  "rule": "R12",
+  "expect": "error",
+  "why": "M01 的声明域是 pole/cough/steps，这里写了一个 wet_ground。没有任何选项能写出这个值，这段文本永远不会命中——编剧白写一段，还以为补上了。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_bad_value",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（兜底）想不起来。"],
+        "variants": { "M01": { "wet_ground": ["（死代码）泥地的味道。"] } },
+        "next": "t_r12_bad_value"
+      }
+    }
+  ],
+  "messageIncludes": "声明域"
+}

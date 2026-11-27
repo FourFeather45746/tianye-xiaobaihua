@@ -1,0 +1,709 @@
+{
+  "_comment": "决策节点契约（14 个记忆选择 / 42 条选项）。由主策划/设计侧提供，T2 消费，编剧只微调 lines 文本。",
+  "_rules": [
+    "type 固定为 memory；节点内不再分支，节点整体 ≤120 字、≤4 行",
+    "选项只写『记住什么』，不写『改变什么』；唯一例外是 B13/B14（改变 2026 年的现实）",
+    "F5 为派生值，任何节点不得写入；requires 可以读取 F5",
+    "每个可写变量只有一个写入来源：B03→F1、B05→F2、B07→F3、B08→F4a、B09→F4b、B10→F8a、B11→F8b、B13→F6、B14→F7",
+    "F4 = F4a + F4b（0–2）、F8 = F8a + F8b（0–2），两者为派生值，不得直接写入",
+    "F7 是枚举 say|write|silent，不要退回布尔：say 与 write 在结局判定上不同",
+    "选项 next 指向该章续接节点，由编剧在章节 JSON 中补齐"
+  ],
+  "nodes": [
+    {
+      "id": "B01",
+      "chapter": "ch01",
+      "scene": "s02_three_mu_field",
+      "type": "memory",
+      "speaker": "shian_child",
+      "prompt": "那天收工的时候，你记住了哪一个声音？",
+      "lines": [
+        "太阳落到地那头，天一下就暗了。",
+        "你说不清自己记住了什么，只剩下一个声音。"
+      ],
+      "choices": [
+        {
+          "text": "扁担压上肩的吱呀声",
+          "next": "s02_three_mu_field_after_B01",
+          "set": {
+            "M01": "pole"
+          }
+        },
+        {
+          "text": "父亲咳的那两声",
+          "next": "s02_three_mu_field_after_B01",
+          "set": {
+            "M01": "cough"
+          }
+        },
+        {
+          "text": "母亲在身后趿着鞋的脚步",
+          "next": "s02_three_mu_field_after_B01",
+          "set": {
+            "M01": "steps"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B02",
+      "chapter": "ch01",
+      "scene": "s03_main_hall",
+      "type": "memory",
+      "speaker": "shian_child",
+      "prompt": "一双新凉鞋，你记住了谁的脚？",
+      "lines": [
+        "就一双，谁穿都行。",
+        "但你记住了那双鞋穿在谁脚上。"
+      ],
+      "choices": [
+        {
+          "text": "二姐的脚",
+          "next": "s03_main_hall_after_B02",
+          "set": {
+            "M02": "baihua"
+          }
+        },
+        {
+          "text": "世安的脚",
+          "next": "s03_main_hall_after_B02",
+          "set": {
+            "M02": "shian"
+          }
+        },
+        {
+          "text": "自己的脚",
+          "next": "s03_main_hall_after_B02",
+          "set": {
+            "M02": "self"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B03",
+      "chapter": "ch02",
+      "scene": "s05_drought_field",
+      "type": "memory",
+      "speaker": "shian",
+      "prompt": "浇了一整天水，你记住的是哪个声音？",
+      "lines": [
+        "水浇进龟裂的土里，几乎听不见。",
+        "大哥已经直不起腰了。"
+      ],
+      "choices": [
+        {
+          "text": "扁担搁在垄上的那声闷响",
+          "next": "s05_drought_field_after_B03",
+          "set": {
+            "F1": false,
+            "M03": "pole"
+          }
+        },
+        {
+          "text": "大哥弯着腰的喘气声",
+          "next": "s05_drought_field_after_B03",
+          "set": {
+            "F1": true,
+            "M03": "breath"
+          }
+        },
+        {
+          "text": "水砸进裂缝的声音",
+          "next": "s05_drought_field_after_B03",
+          "set": {
+            "F1": false,
+            "M03": "water"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B04",
+      "chapter": "ch02",
+      "scene": "s04_wheat_field",
+      "type": "memory",
+      "speaker": "shian",
+      "prompt": "那天的事，你把它藏进了哪里？",
+      "lines": [
+        "父亲咳出来的东西落在手心里，是红的。",
+        "母亲问你，要不要去镇上。"
+      ],
+      "choices": [
+        {
+          "text": "记进了那个空药瓶",
+          "next": "s04_wheat_field_after_B04",
+          "set": {
+            "M04": "bottle"
+          }
+        },
+        {
+          "text": "记进了那两声咳",
+          "next": "s04_wheat_field_after_B04",
+          "set": {
+            "M04": "cough"
+          }
+        },
+        {
+          "text": "什么都没记",
+          "next": "s04_wheat_field_after_B04",
+          "set": {
+            "M04": "silence"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B05",
+      "chapter": "ch03",
+      "scene": "s07_old_mans_hall",
+      "type": "memory",
+      "speaker": "shiyi",
+      "prompt": "你问出口的那句话是——",
+      "lines": [
+        "“没有我你就活不下去。”他这么说的。",
+        "你张了张嘴。"
+      ],
+      "choices": [
+        {
+          "text": "“我娘呢？”",
+          "next": "s07_old_mans_hall_after_B05",
+          "set": {
+            "F2": true,
+            "M05": "mother"
+          }
+        },
+        {
+          "text": "“你不是我爹。”",
+          "next": "s07_old_mans_hall_after_B05",
+          "set": {
+            "F2": true,
+            "M05": "father"
+          }
+        },
+        {
+          "text": "没出声",
+          "next": "s07_old_mans_hall_after_B05",
+          "set": {
+            "F2": false,
+            "M05": "none"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B06",
+      "chapter": "ch03",
+      "scene": "s08_egg_road",
+      "type": "memory",
+      "speaker": "shiyi",
+      "prompt": "半筐鸡蛋被抢走，你记住的是哪一声？",
+      "lines": [
+        "他们比你高半个头。",
+        "“你真是傻子啊哈哈哈。”"
+      ],
+      "choices": [
+        {
+          "text": "领头的那个喊声",
+          "next": "s08_egg_road_after_B06",
+          "set": {
+            "M06": "shout"
+          }
+        },
+        {
+          "text": "他们笑的那阵",
+          "next": "s08_egg_road_after_B06",
+          "set": {
+            "M06": "laugh"
+          }
+        },
+        {
+          "text": "自己没敢出声",
+          "next": "s08_egg_road_after_B06",
+          "set": {
+            "M06": "silence"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B07",
+      "chapter": "ch04",
+      "scene": "s12_night_road",
+      "type": "memory",
+      "speaker": "shiping",
+      "prompt": "那一夜之后，你记住的是哪一件物证？",
+      "lines": [
+        "玉米茬在风里响，像有人一直低声说话。",
+        "你只来得及记住一样东西。"
+      ],
+      "choices": [
+        {
+          "text": "手电的光",
+          "next": "s12_night_road_after_B07",
+          "set": {
+            "F3": "light",
+            "M07": "light"
+          }
+        },
+        {
+          "text": "石头的棱角",
+          "next": "s12_night_road_after_B07",
+          "set": {
+            "F3": "stone",
+            "M07": "stone"
+          }
+        },
+        {
+          "text": "妹妹的手",
+          "next": "s12_night_road_after_B07",
+          "set": {
+            "F3": "hand",
+            "M07": "hand"
+          }
+        }
+      ],
+      "grants": [
+        "item_hand_torch"
+      ],
+      "timed": {
+        "seconds": 15,
+        "defaultChoice": 0
+      },
+      "note": "B07 不再是藏尸策略选择——原著里藏尸是恐慌中的非理性动作，做成策略决策会替换人物动机。"
+    },
+    {
+      "id": "B08",
+      "chapter": "ch04",
+      "scene": "s12_night_road",
+      "type": "memory",
+      "speaker": "shiping",
+      "prompt": "你回头那一眼，记住的是什么？",
+      "lines": [
+        "妹妹拽着你的手往回走。",
+        "你还是回了一下头。"
+      ],
+      "choices": [
+        {
+          "text": "地上那摊血",
+          "next": "s12_night_road_after_B08",
+          "set": {
+            "F4a": 1,
+            "M08": "blood"
+          }
+        },
+        {
+          "text": "他还在喘",
+          "next": "s12_night_road_after_B08",
+          "set": {
+            "F4a": 0,
+            "M08": "breath"
+          }
+        },
+        {
+          "text": "滚到手电的光",
+          "next": "s12_night_road_after_B08",
+          "set": {
+            "F4a": 0,
+            "M08": "torch"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B09",
+      "chapter": "ch04",
+      "scene": "s14_shiping_hall_night",
+      "type": "memory",
+      "speaker": "shiping",
+      "prompt": "回程路上，你听见的是谁的呼吸？",
+      "lines": [
+        "麦田一望无际，谁也看不见谁。",
+        "你只听得见一个人。"
+      ],
+      "choices": [
+        {
+          "text": "自己的喘息",
+          "next": "s14_shiping_hall_night_after_B09",
+          "set": {
+            "F4b": 0,
+            "M09": "self"
+          }
+        },
+        {
+          "text": "妹妹的哭声",
+          "next": "s14_shiping_hall_night_after_B09",
+          "set": {
+            "F4b": 1,
+            "M09": "sister"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      },
+      "note": "只有两个选项——原方案里的『再打一拳』已删：一旦玩家能选故意伤害，世平就从『失手』变成『选择』，C3 的道德结构会塌。"
+    },
+    {
+      "id": "B10",
+      "chapter": "ch05",
+      "scene": "s16_stairwell",
+      "type": "memory",
+      "speaker": "jiaman_11",
+      "prompt": "同学问你妈呢，你讲的是哪一段？",
+      "lines": [
+        "楼道里有人在哭，很小声。",
+        "你站在那儿，手里还捏着半个包子。"
+      ],
+      "choices": [
+        {
+          "text": "实话",
+          "next": "s16_stairwell_after_B10",
+          "set": {
+            "F8a": 1,
+            "M10": "truth"
+          }
+        },
+        {
+          "text": "一个包袱",
+          "next": "s16_stairwell_after_B10",
+          "set": {
+            "F8a": 0,
+            "M10": "joke"
+          }
+        },
+        {
+          "text": "什么也没说",
+          "next": "s16_stairwell_after_B10",
+          "set": {
+            "F8a": 0,
+            "M10": "silence"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      }
+    },
+    {
+      "id": "B11",
+      "chapter": "ch06",
+      "scene": "s26_village",
+      "type": "memory",
+      "speaker": "jiaman",
+      "prompt": "你追问的时候，心里浮起的是哪个细节？",
+      "lines": [
+        "“他年轻时候出过事。”老人这么说过。",
+        "就这一句，再没有下文。"
+      ],
+      "choices": [
+        {
+          "text": "那只手",
+          "next": "s26_village_after_B11",
+          "set": {
+            "F8b": 1,
+            "M11": "hand"
+          }
+        },
+        {
+          "text": "那盏灯",
+          "next": "s26_village_after_B11",
+          "set": {
+            "F8b": 1,
+            "M11": "lamp"
+          }
+        },
+        {
+          "text": "那年",
+          "next": "s26_village_after_B11",
+          "set": {
+            "F8b": 0,
+            "M11": "year"
+          }
+        }
+      ],
+      "unlockCards": [
+        "card_that_night"
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      },
+      "note": "只解锁真相卡，不写 F5——F5 是纯派生的物证计数，避免双写。"
+    },
+    {
+      "id": "B12",
+      "chapter": "ch06",
+      "scene": "s22_dream_blood",
+      "type": "memory",
+      "speaker": "jiaman",
+      "prompt": "梦里你伸手的时候，握住的是——",
+      "lines": [
+        "那个孩子回头朝你笑。",
+        "你想拦住什么，可你离得很远。"
+      ],
+      "choices": [
+        {
+          "text": "门框",
+          "next": "s22_dream_blood_after_B12",
+          "set": {
+            "M12": "door"
+          }
+        },
+        {
+          "text": "衣角",
+          "next": "s22_dream_blood_after_B12",
+          "set": {
+            "M12": "sleeve"
+          }
+        },
+        {
+          "text": "什么也没握住",
+          "next": "s22_dream_blood_after_B12",
+          "set": {
+            "M12": "air"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 12,
+        "defaultChoice": 0
+      },
+      "note": "M12 决定 Ch7 梦境解释的清晰度，不参与结局判定。"
+    },
+    {
+      "id": "B13",
+      "chapter": "ch07",
+      "scene": "s27_field_decision",
+      "type": "memory",
+      "speaker": "jiaman",
+      "prompt": "这三亩地，你交给谁？",
+      "lines": [
+        "杨家的三亩地，撂了快一年了。",
+        "荠菜还在长，地还能种。"
+      ],
+      "choices": [
+        {
+          "text": "卖掉，离开",
+          "next": "s27_field_decision_after_B13",
+          "set": {
+            "F6": "sell",
+            "M13": "sell"
+          }
+        },
+        {
+          "text": "留下",
+          "next": "s27_field_decision_after_B13",
+          "set": {
+            "F6": "keep",
+            "M13": "keep"
+          }
+        },
+        {
+          "text": "空着，不租不卖",
+          "next": "s27_field_decision_after_B13",
+          "set": {
+            "F6": "idle",
+            "M13": "idle"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 20,
+        "defaultChoice": 1
+      },
+      "note": "三个选项里只有『留下』是改变现实且通向 E1/E3；结局门禁在 F5。"
+    },
+    {
+      "id": "B14",
+      "chapter": "ch07",
+      "scene": "s28_ending_flower",
+      "type": "memory",
+      "speaker": "jiaman",
+      "prompt": "这件事，你让谁知道？",
+      "lines": [
+        "坟边的白花开得跟那年一样。",
+        "你手上还沾着土。"
+      ],
+      "choices": [
+        {
+          "text": "说给村里人听",
+          "next": "s28_ending_flower_after_B14",
+          "set": {
+            "F7": "say",
+            "M14": "say"
+          },
+          "requires": {
+            "flag": "F5",
+            "op": "gte",
+            "value": 2
+          },
+          "hint": "你还不知道能说什么。"
+        },
+        {
+          "text": "写下来，不署名",
+          "next": "s28_ending_flower_after_B14",
+          "set": {
+            "F7": "write",
+            "M14": "write"
+          }
+        },
+        {
+          "text": "谁也不说",
+          "next": "s28_ending_flower_after_B14",
+          "set": {
+            "F7": "silent",
+            "M14": "silent"
+          }
+        }
+      ],
+      "timed": {
+        "seconds": 25,
+        "defaultChoice": 2
+      },
+      "note": "『说给村里人听』只在 F5 ≥ 2 时可点，否则灰显并显示 hint。此门禁使 6 格结局判定表全部有解。"
+    }
+  ],
+  "memoryMarks": {
+    "_comment": "M 开头的是情感/氛围标记，不参与结局判定，只改变文本变体。M01–M14 共 14 个（M13/M14 于 2026-11-21 随 Ch.7 启用）。**M07 已于 2026-11-16 启用**：B07 从「藏尸策略」改成「记住哪件物证」时只写了 F3，而 schema 的 variants 只能挂 M 标记——F3 没有 M 搭档就永远落不了地（三个选项会读到一字不差同一段）。M07 专供 B07，取值与 F3 同步：light / stone / hand。D2 规则的期望值为 14。",
+    "M01": [
+      "pole",
+      "cough",
+      "steps"
+    ],
+    "M02": [
+      "baihua",
+      "shian",
+      "self"
+    ],
+    "M03": [
+      "pole",
+      "breath",
+      "water"
+    ],
+    "M04": [
+      "bottle",
+      "cough",
+      "silence"
+    ],
+    "M05": [
+      "mother",
+      "father",
+      "none"
+    ],
+    "M06": [
+      "shout",
+      "laugh",
+      "silence"
+    ],
+    "M07": [
+      "light",
+      "stone",
+      "hand"
+    ],
+    "M08": [
+      "blood",
+      "breath",
+      "torch"
+    ],
+    "M09": [
+      "self",
+      "sister"
+    ],
+    "M10": [
+      "truth",
+      "joke",
+      "silence"
+    ],
+    "M11": [
+      "hand",
+      "lamp",
+      "year"
+    ],
+    "M12": [
+      "door",
+      "sleeve",
+      "air"
+    ],
+    "M13": [
+      "keep",
+      "sell",
+      "idle"
+    ],
+    "M14": [
+      "say",
+      "write",
+      "silent"
+    ],
+    "M15": [
+      "keep",
+      "sell",
+      "idle"
+    ],
+    "M16": [
+      "planted",
+      "notPlanted"
+    ],
+    "M17": [
+      "together",
+      "alone"
+    ],
+    "M18": [
+      "light",
+      "stone",
+      "hand"
+    ],
+    "M19": [
+      "say",
+      "write",
+      "silent"
+    ]
+  },
+  "derivedVars": {
+    "F4": {
+      "expr": "F4a + F4b",
+      "range": "0–2",
+      "desc": "世平的自我审判：0 只顾活命 / 1 回头看见了 / 2 听见妹妹的哭"
+    },
+    "F5": {
+      "expr": "tier(items.length)",
+      "range": "0–3",
+      "desc": "真相完整度：0–5件=0，6–11=1，12–17=2，18–24=3"
+    },
+    "F8": {
+      "expr": "F8a + F8b",
+      "range": "0–2",
+      "desc": "与村人的联结：0 无 / 1 说过一次或追问到旧事 / 2 两者都有"
+    }
+  }
+}

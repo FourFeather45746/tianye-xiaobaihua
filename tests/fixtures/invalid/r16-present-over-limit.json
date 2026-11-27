@@ -1,0 +1,26 @@
+{
+  "name": "r16-present-over-limit",
+  "rule": "R16",
+  "expect": "error",
+  "why": "一屏最多两个在场者。写第四个时画面会挤成一团，但运行时不会报错——只会「看起来就是这样」，等到验收才有人说「这屏怎么这么挤」，那时已经没人记得是谁写的。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r16_present_crowd",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "speaker": "jiaman",
+        "lines": ["（在场者超限探针）四个人站在楼道里。"],
+        "present": [
+          { "role": "shiping" },
+          { "role": "baihua" },
+          { "role": "oldman" }
+        ]
+      }
+    }
+  ],
+  "messageIncludes": "最多 2 个"
+}

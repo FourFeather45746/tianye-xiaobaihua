@@ -1,0 +1,22 @@
+{
+  "name": "r16-facing-invalid",
+  "rule": "R16",
+  "expect": "error",
+  "why": "facing 只有 front / back 两个合法值。写成 sideways 时 Schema 会说「不在枚举内」，编剧还得自己去翻文档；R16 直接告诉他只能是哪两个。折叠后只留一条。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r16_facing",
+        "chapter": "ch03",
+        "scene": "s07_old_mans_hall",
+        "type": "line",
+        "speaker": "oldman",
+        "lines": ["（朝向探针）他侧过身去。"],
+        "facing": "sideways"
+      }
+    }
+  ],
+  "messageIncludes": "只能是"
+}

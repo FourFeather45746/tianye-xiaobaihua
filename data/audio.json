@@ -1,0 +1,146 @@
+{
+  "mix": {
+    "master": 1.0,
+    "bgm": 0.55,
+    "amb": 0.4,
+    "sfx": 0.7,
+    "crossfadeSec": 1.5,
+    "endingCrossfadeSec": 2.5,
+    "loopCrossfadeSec": 4.0
+  },
+  "titleBgm": "bgm_title",
+  "chapterBgm": {
+    "prologue": "bgm_prologue",
+    "ch01": "bgm_ch01",
+    "ch02": "bgm_ch02",
+    "ch03": "bgm_ch03",
+    "ch04": "bgm_ch04",
+    "ch05": "bgm_ch05",
+    "ch06": "bgm_ch06",
+    "ch07": "bgm_ch07"
+  },
+  "endingBgm": {
+    "E1": "bgm_e1",
+    "E2": "bgm_e2",
+    "E3": "bgm_e3",
+    "E4": "bgm_e4",
+    "E5": "bgm_e5"
+  },
+  "chapterAmbient": {
+    "prologue": {
+      "key": "amb_wind",
+      "gain": 0.3
+    },
+    "ch01": {
+      "key": "amb_insect",
+      "gain": 0.35
+    },
+    "ch02": {
+      "key": "amb_wind",
+      "gain": 0.45
+    },
+    "ch03": {
+      "key": "amb_wind",
+      "gain": 0.3
+    },
+    "ch04": {
+      "key": "amb_wind",
+      "gain": 0.45
+    },
+    "ch05": {
+      "key": "amb_car",
+      "gain": 0.5
+    },
+    "ch06": {
+      "key": "amb_wind",
+      "gain": 0.35
+    },
+    "ch07": {
+      "key": "amb_wheat",
+      "gain": 0.35
+    },
+    "ending": {
+      "key": "amb_wheat",
+      "gain": 0.4
+    }
+  },
+  "sfx": {
+    "ui_click": {
+      "kind": "dualTone",
+      "freqs": [
+        880,
+        1320
+      ],
+      "gains": [
+        0.5,
+        0.5
+      ],
+      "attackMs": 10,
+      "decayMs": 90,
+      "peakDbfs": -14
+    },
+    "ui_open": {
+      "kind": "noise",
+      "highpass": 2000,
+      "attackMs": 12,
+      "decayMs": 180,
+      "peakDbfs": -14
+    },
+    "ui_close": {
+      "kind": "noise",
+      "highpass": 1600,
+      "attackMs": 10,
+      "decayMs": 120,
+      "peakDbfs": -16
+    },
+    "ui_page": {
+      "kind": "mix",
+      "noise": true,
+      "highpass": 1000,
+      "toneFreq": 120,
+      "toneGain": 0.3,
+      "attackMs": 20,
+      "decayMs": 200,
+      "peakDbfs": -15
+    },
+    "ui_seal": {
+      "kind": "mix",
+      "noise": true,
+      "noiseMs": 8,
+      "toneFreq": 160,
+      "toneGain": 0.7,
+      "decayMs": 120,
+      "peakDbfs": -10
+    },
+    "ui_item": {
+      "kind": "chord",
+      "freqs": [
+        1046.5,
+        1318.5,
+        1568
+      ],
+      "staggerMs": 70,
+      "decayMs": 180,
+      "tailMs": 1200,
+      "peakDbfs": -16
+    },
+    "ui_save": {
+      "kind": "mix",
+      "noise": true,
+      "highpass": 3000,
+      "noiseMs": 60,
+      "toneFreq": 220,
+      "toneGain": 0.8,
+      "attackMs": 5,
+      "decayMs": 180,
+      "peakDbfs": -14
+    },
+    "ui_choice": {
+      "kind": "tone",
+      "freq": 660,
+      "attackMs": 40,
+      "decayMs": 300,
+      "peakDbfs": -18
+    }
+  }
+}

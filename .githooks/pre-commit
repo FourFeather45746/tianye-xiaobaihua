@@ -1,0 +1,22 @@
+#!/bin/sh
+# 提交前跑一遍数据校验与类型检查。
+#
+# 为什么不是 pnpm validate:strict：
+#   剧本按章交付，前面章节的 next 天然指向还没写的节点，strict 现在必然失败，
+#   挂上去等于禁止提交。等 7 章剧本全部到位，把下面 VALIDATE 那行换成
+#   `pnpm validate:strict` 即可（就一个词）。
+#
+# 启用（仓库还没 git init，这步得手动做一次）：
+#   git init
+#   git config core.hooksPath .githooks
+set -e
+
+VALIDATE="pnpm validate"
+
+echo "→ 数据校验"
+$VALIDATE
+
+echo "→ 类型检查"
+pnpm typecheck
+
+echo "✓ pre-commit 通过"

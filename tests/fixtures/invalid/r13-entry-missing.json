@@ -1,0 +1,21 @@
+{
+  "name": "r13-entry-missing",
+  "rule": "R13",
+  "expect": "error",
+  "why": "entryNode 写了一个本章文件里不存在的 id（常见于改名只改了一半）。加载器会照常加载这一章，播放器一进章就抛「找不到起始节点」——而且是在玩家点开游戏的那一刻。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_present",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "chapterEnd",
+        "lines": ["（存在性探针）本章确实有节点。"]
+      }
+    },
+    { "op": "set", "path": "chapters.chapters.ch05.entryNode", "value": "t_r12_typo_entry" }
+  ],
+  "messageIncludes": "找不到"
+}

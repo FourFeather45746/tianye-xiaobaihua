@@ -1,0 +1,8 @@
+{
+  "name": "r2-bad-flag-type",
+  "rule": "R2",
+  "expect": "error",
+  "why": "F4a 只能写 0 或 1 的整数，写成字符串是类型错误，而 derive() 里 F4a + F4b 会变成 '1' + 0 = '10' 这种字符串拼接，F4 直接爆掉。Schema 对 set 的值故意只做弱约束（是标量即可），类型判断交给 R2，这样报错能说人话。",
+  "mutate": [{ "path": "decisionNodes.nodes.0.choices.0.set.F4a", "value": "yes" }],
+  "messageIncludes": "F4a"
+}

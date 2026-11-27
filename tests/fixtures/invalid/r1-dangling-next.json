@@ -1,0 +1,9 @@
+{
+  "name": "r1-dangling-next",
+  "rule": "R1",
+  "expect": "error",
+  "opts": { "strict": true },
+  "why": "node.next 指向一个不存在的节点。默认只是警告（编剧按章交付，前面章节的 next 天然悬空），--strict 才升级为错误——这是 pre-commit 用的档位。",
+  "mutate": [{ "path": "decisionNodes.nodes.0.next", "value": "s99_no_such_node" }],
+  "messageIncludes": "s99_no_such_node"
+}

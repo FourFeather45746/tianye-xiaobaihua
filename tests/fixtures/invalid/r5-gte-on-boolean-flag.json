@@ -1,0 +1,13 @@
+{
+  "name": "r5-gte-on-boolean-flag",
+  "rule": "R5",
+  "expect": "error",
+  "why": "F1 是布尔量（问过/没问过），用 gte 比较没有意义。写错了不会报错，只会让这个选项永远点不到——这是最难查的一类 bug。",
+  "mutate": [
+    {
+      "path": "decisionNodes.nodes.0.choices.0.requires",
+      "value": { "flag": "F1", "op": "gte", "value": 1 }
+    }
+  ],
+  "messageIncludes": "布尔值"
+}

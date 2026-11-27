@@ -1,0 +1,224 @@
+{
+  "$id": "tianye://schema/audio.schema.json",
+  "type": "object",
+  "required": [
+    "mix",
+    "titleBgm",
+    "chapterBgm",
+    "endingBgm",
+    "chapterAmbient",
+    "sfx"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "mix": {
+      "type": "object",
+      "required": [
+        "master",
+        "bgm",
+        "amb",
+        "sfx",
+        "crossfadeSec",
+        "endingCrossfadeSec",
+        "loopCrossfadeSec"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "master": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "bgm": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "amb": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "sfx": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "crossfadeSec": {
+          "type": "number",
+          "minimum": 0.5
+        },
+        "endingCrossfadeSec": {
+          "type": "number",
+          "minimum": 0.5
+        },
+        "loopCrossfadeSec": {
+          "type": "number",
+          "minimum": 1
+        }
+      }
+    },
+    "titleBgm": {
+      "type": "string",
+      "pattern": "^bgm_"
+    },
+    "chapterBgm": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^bgm_"
+      }
+    },
+    "endingBgm": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^bgm_e[1-5]$"
+      }
+    },
+    "chapterAmbient": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "key",
+          "gain"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^amb_"
+          },
+          "gain": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "sfx": {
+      "type": "object",
+      "required": [
+        "ui_click",
+        "ui_open",
+        "ui_close",
+        "ui_page",
+        "ui_seal",
+        "ui_item",
+        "ui_save",
+        "ui_choice"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ui_click": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_open": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_close": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_page": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_seal": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_item": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_save": {
+          "$ref": "#/definitions/sfxSpec"
+        },
+        "ui_choice": {
+          "$ref": "#/definitions/sfxSpec"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "sfxSpec": {
+      "type": "object",
+      "required": [
+        "kind",
+        "peakDbfs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "tone",
+            "dualTone",
+            "chord",
+            "noise",
+            "mix"
+          ]
+        },
+        "freq": {
+          "type": "number",
+          "minimum": 20,
+          "maximum": 20000
+        },
+        "freqs": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 4
+        },
+        "gains": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "toneFreq": {
+          "type": "number",
+          "minimum": 20,
+          "maximum": 20000
+        },
+        "toneGain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "noise": {
+          "type": "boolean"
+        },
+        "highpass": {
+          "type": "number",
+          "minimum": 0
+        },
+        "noiseMs": {
+          "type": "number",
+          "minimum": 0
+        },
+        "attackMs": {
+          "type": "number",
+          "minimum": 0
+        },
+        "decayMs": {
+          "type": "number",
+          "minimum": 0
+        },
+        "staggerMs": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tailMs": {
+          "type": "number",
+          "minimum": 0
+        },
+        "peakDbfs": {
+          "type": "number",
+          "minimum": -60,
+          "maximum": 0
+        }
+      }
+    }
+  }
+}

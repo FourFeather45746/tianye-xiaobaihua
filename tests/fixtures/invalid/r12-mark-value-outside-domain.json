@@ -1,0 +1,22 @@
+{
+  "name": "r12-mark-value-outside-domain",
+  "rule": "R12",
+  "expect": "error",
+  "why": "M07 已于 2026-11-16 启用（B07 专用，取值 light / stone / hand），但这里写了 pole —— 标记名合法、取值不在声明域。没有声明域就无从判断这个变体写得对不对，resolveLines 永远命中不了。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_bad_value",
+        "chapter": "ch04",
+        "scene": "s12_night_road",
+        "type": "line",
+        "lines": ["（兜底）这一段谁都会读到。"],
+        "variants": { "M07": { "pole": ["（死代码）这一段永远不该被读到。"] } },
+        "next": "t_r12_bad_value"
+      }
+    }
+  ],
+  "messageIncludes": "M07"
+}

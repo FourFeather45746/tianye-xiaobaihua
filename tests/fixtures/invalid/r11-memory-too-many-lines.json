@@ -1,0 +1,27 @@
+{
+  "name": "r11-memory-too-many-lines",
+  "rule": "R11",
+  "expect": "error",
+  "why": "决策节点是「选择前的最后一屏」。三行以上，玩家会先把字读完再想，倒计时就白设了——这是节奏问题，不是格式洁癖，所以是错误而不是警告。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_mem_three_lines",
+        "chapter": "ch04",
+        "scene": "s10_spring_ridge_night",
+        "type": "memory",
+        "speaker": "shiyi",
+        "lines": ["（行数探针）第一行。", "第二行。", "第三行。"],
+        "prompt": "你记得哪一个？",
+        "choices": [
+          { "text": "手电的光", "next": "t_after" },
+          { "text": "石头的棱角", "next": "t_after" }
+        ],
+        "timed": { "seconds": 12, "defaultChoice": 0 }
+      }
+    }
+  ],
+  "messageIncludes": "最多 2 行"
+}

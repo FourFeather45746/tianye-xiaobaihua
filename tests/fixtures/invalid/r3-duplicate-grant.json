@@ -1,0 +1,8 @@
+{
+  "name": "r3-duplicate-grant",
+  "rule": "R3",
+  "expect": "error",
+  "why": "同一件物证在两处被授予。玩家从两条路都能捡到同一个东西，物品栏会出现两条同名记录，真相卡配对也会算错。",
+  "mutate": [{ "path": "decisionNodes.nodes.0.grants", "value": ["item_hand_torch"] }],
+  "messageIncludes": "item_hand_torch"
+}

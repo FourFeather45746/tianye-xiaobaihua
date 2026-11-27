@@ -1,0 +1,7 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tianye.local/schema/script-node.schema.json",
+  "title": "剧本节点（单个）",
+  "$comment": "单个剧情节点的形状。data/script/nodes/*.json 里的每个节点都必须是这个形状；决策节点（decision-nodes.json）是它的子集，额外收紧在 decision-nodes.schema.json 里。",
+  "$ref": "https://tianye.local/schema/_defs.json#/definitions/node"
+}

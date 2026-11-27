@@ -1,0 +1,26 @@
+{
+  "name": "r12-variant-too-many-lines",
+  "rule": "R12",
+  "expect": "error",
+  "why": "line 节点的变体写了 5 行。lines 有 4 行上限，变体是同一种滚动屏，超了会把对话框撑出屏幕——而 Schema 只查 lines 字段，查不到 variants 里面。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_long_variant",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（兜底）一段。"],
+        "variants": {
+          "M01": {
+            "pole": ["一", "二", "三", "四", "五"]
+          }
+        },
+        "next": "t_r12_long_variant"
+      }
+    }
+  ],
+  "messageIncludes": "最多 4 行"
+}

@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.vite/
+.deploy/
+release/
+*.local
+.DS_Store
+Thumbs.db
+~$*
+
+# ---- 以下不进入公开仓库 ----
+# 原著文本
+_novel.txt
+
+# 内部工作文档（设计交接、台账、验收意见）
+handoff/
+docs/
+art/
+
+# 根目录的内部规划文档
+DS_实现任务书_v1.md
+DS_实现任务书_v1.docx
+田野里的小白花.docx
+田野里的小白花_2D叙事游戏_开发计划.md
+田野里的小白花_2D叙事游戏_开发计划.docx
+设计评审_v1.md
+
+# 工具目录的临时产物
+**/__pycache__/
+*.pyc
+tools/_pptr/
+*.bak

@@ -1,0 +1,34 @@
+{
+  "name": "r14-variant-not-covered",
+  "rule": "R14",
+  "expect": "error",
+  "why": "节点写了 M01=\"pole\"，但后一个节点只有兜底 lines、没有 variants.M01.pole。玩家选了「扁担」却读到和别的选择一字不差的文本——变体机制写了等于没写，R12 完全查不出来。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r14_mark_writer",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（写入点）你记住了扁担压在肩上的那声吱呀。"],
+        "set": { "M01": "pole" },
+        "next": "t_r14_after"
+      }
+    },
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r14_after",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（兜底）天暗下来了。"],
+        "next": "t_r14_after"
+      }
+    }
+  ],
+  "messageIncludes": "没有任何一个提供"
+}

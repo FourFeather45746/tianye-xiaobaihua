@@ -1,0 +1,8 @@
+{
+  "name": "r7-unknown-scene",
+  "rule": "R7",
+  "expect": "error",
+  "why": "章节引用了一个 manifest 里没有的场景 id。运行时表现是一整场黑屏，最容易被当成『加载慢』忽略过去。",
+  "mutate": [{ "path": "chapters.chapters.ch01.scenes.0", "value": "s99_missing_scene" }],
+  "messageIncludes": "s99_missing_scene"
+}

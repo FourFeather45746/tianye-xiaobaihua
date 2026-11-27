@@ -1,0 +1,973 @@
+[
+  {
+    "id": "ch02_entry",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "一九九零年，三月。",
+      "麦子刚返青。化肥袋摊在垄上。",
+      "我十五了。三年前退的学。"
+    ],
+    "next": "s04_wheat_field_002"
+  },
+  {
+    "id": "s04_wheat_field_002",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "大哥在前面撒肥，我在后面拉石磙。",
+      "撒肥要顺着风。这话是大哥说的。",
+      "他撒得匀，一把一把，不重不轻。"
+    ],
+    "next": "s04_wheat_field_003"
+  },
+  {
+    "id": "s04_wheat_field_003",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "白华在县里复读，一年没回来。",
+      "母亲把压箱底的钱都拿出来了。",
+      "大哥什么也没说。"
+    ],
+    "next": "s04_wheat_field_004"
+  },
+  {
+    "id": "s04_wheat_field_004",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "父亲在垄边咳了两声，咳得弯下腰。",
+      "他摊开手心看了看，手心里是红的。"
+    ],
+    "next": "s04_wheat_field_005"
+  },
+  {
+    "id": "s04_wheat_field_005",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲跟过来，手里拿着一个空药瓶。",
+      "药没了，瓶子你拿着。",
+      "她把瓶子塞进我兜里。"
+    ],
+    "next": "s04_wheat_field_006"
+  },
+  {
+    "id": "s04_wheat_field_006",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲问：要不要去镇上。",
+      "父亲在垄边又咳了一声。",
+      "大哥没抬头。"
+    ],
+    "next": "B04"
+  },
+  {
+    "id": "s04_wheat_field_after_B04",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "那天的事，我没往心里放。",
+      "地里的活太满了。"
+    ],
+    "variants": {
+      "M04": {
+        "bottle": [
+          "那天的事，我记在那个空药瓶上。",
+          "瓶子在柜子后面，灰很厚。",
+          "别的都忘了。那个瓶子我还记得。"
+        ],
+        "cough": [
+          "那天的事，我记在那两声咳上。",
+          "一听见有人咳，我就想起那天。",
+          "那两声我到现在还听得见。"
+        ],
+        "silence": [
+          "那天的事，我什么都没记。",
+          "过了几天，我想不起那天是什么样子。",
+          "想不起来就算了。"
+        ]
+      }
+    },
+    "next": "s04_wheat_field_007",
+    "note": "B04 的续接节点。三条分支是三种「把一件事存放在哪里」的方式。"
+  },
+  {
+    "id": "s04_wheat_field_007",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "大哥的手上有几道口子。",
+      "指甲缝里全是泥，掌心的茧硬得像块皮。",
+      "他不让人看。我把手缩回来了。"
+    ],
+    "grants": [
+      "item_older_bro_hand"
+    ],
+    "next": "s04_wheat_field_008",
+    "note": "物证①大哥的手。他从来不肯把手伸出来给人看。"
+  },
+  {
+    "id": "s04_wheat_field_008",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "扁担上那道浅槽还在。",
+      "我十岁那年摸过它，是温的。",
+      "现在摸上去是硬的。"
+    ],
+    "next": "s04_wheat_field_009"
+  },
+  {
+    "id": "s04_wheat_field_009",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "冬天盖的粪土得清掉。",
+      "压着苗根，麦子长不高。",
+      "母亲用铁锹一锹一锹地铲。"
+    ],
+    "next": "s04_wheat_field_010"
+  },
+  {
+    "id": "s04_wheat_field_010",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲说白华这次能考上。",
+      "大哥把化肥袋子扛起来，没接话。",
+      "袋子在他肩上响。"
+    ],
+    "next": "s04_wheat_field_011"
+  },
+  {
+    "id": "s04_wheat_field_011",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "太阳偏西，地皮干得发白。",
+      "苗稀稀拉拉，风一吹就露底。",
+      "一脚踩下去，扬起一层土。"
+    ],
+    "next": "s04_wheat_field_012"
+  },
+  {
+    "id": "s04_wheat_field_012",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲把饭挑到地头。",
+      "饭盒里是玉米饼子和咸菜。",
+      "她自己没吃，在边上坐着看苗。"
+    ],
+    "next": "s04_wheat_field_013"
+  },
+  {
+    "id": "s04_wheat_field_013",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "大哥从早上到现在没歇过。",
+      "我问他要不要换着抬。",
+      "他说：不用。"
+    ],
+    "next": "s04_wheat_field_014"
+  },
+  {
+    "id": "s04_wheat_field_014",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "收工回去，屋里点灯。",
+      "灯绳一拉，影子上了墙。",
+      "墙上四个人。我数了两遍。"
+    ],
+    "next": "s04_wheat_field_015",
+    "note": "一九八五年是五个影子。这里是四个——白华在县里。「数两遍」是世安的习惯，Ch.1 就有同一句式：墙上有五个影子。我数了两遍。"
+  },
+  {
+    "id": "s04_wheat_field_015",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "夜里我躺在铺上，听见父亲翻身。",
+      "他翻了几回，咳了两声，又压住了。",
+      "压住了也睡不着。"
+    ],
+    "next": "s04_wheat_field_016"
+  },
+  {
+    "id": "s04_wheat_field_016",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲说，明天得浇返青水。",
+      "麦苗刚返青，等不了水。"
+    ],
+    "next": "s04_wheat_field_017"
+  },
+  {
+    "id": "s04_wheat_field_017",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "我把扁担从墙边拿起来。",
+      "靠的位置比昨天低了一点。"
+    ],
+    "next": "s04_wheat_field_018"
+  },
+  {
+    "id": "s04_wheat_field_018",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "半夜我翻了几回。",
+      "想着明天要挑多少趟。",
+      "一趟两桶。"
+    ],
+    "next": "s04_wheat_field_019"
+  },
+  {
+    "id": "s04_wheat_field_019",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "天没亮我就到了井台。",
+      "村里还没亮。井边已经有人了。"
+    ],
+    "next": "s04_wheat_field_020"
+  },
+  {
+    "id": "s04_wheat_field_020",
+    "chapter": "ch02",
+    "scene": "s04_wheat_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "第一趟水挑到地里，天刚亮。",
+      "垄还是干的。",
+      "水从罐口洒下来，鞋一直是湿的。"
+    ],
+    "next": "s05_drought_field_001"
+  },
+  {
+    "id": "s05_drought_field_001",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "这块地高，水引不上来。",
+      "渠在下面，得一桶一桶挑上来。",
+      "来回两里地。"
+    ],
+    "next": "s05_drought_field_002"
+  },
+  {
+    "id": "s05_drought_field_002",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "井台上排队的人多。",
+      "都是夜里挑水的。",
+      "打水的时候谁也不说话。"
+    ],
+    "next": "s05_drought_field_003"
+  },
+  {
+    "id": "s05_drought_field_003",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "村长在井台上说，今年老天不开眼。",
+      "他舀了一瓢水，倒进自己桶里。",
+      "没人接话。"
+    ],
+    "next": "s05_drought_field_004"
+  },
+  {
+    "id": "s05_drought_field_004",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲说：先把畦沟开了。",
+      "沟不开，水在原地打转，漫过去苗就倒了。",
+      "我拿锄头一条一条开。"
+    ],
+    "next": "s05_drought_field_005",
+    "note": "解谜②四张牌之一：开沟。麦田靠畦灌，不能大水漫灌。"
+  },
+  {
+    "id": "s05_drought_field_005",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "水在井里，扁担在肩上。",
+      "两桶一肩，来回两里地。",
+      "先把水挑到场里。"
+    ],
+    "next": "s05_drought_field_006",
+    "note": "解谜②四张牌之二：挑水。"
+  },
+  {
+    "id": "s05_drought_field_006",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "村里人说，浇麦要等日头最毒的时候。",
+      "土热，麦根吸得住。",
+      "蒸发也小。"
+    ],
+    "next": "s05_drought_field_007",
+    "note": "解谜②四张牌之三：正午浇。华北麦区返青水在上午十点到下午四点之间浇最好。"
+  },
+  {
+    "id": "s05_drought_field_007",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "水停了，我蹲下摸一把土。",
+      "还是干硬的。",
+      "返青水得浇透，墒情不够就浇第二遍。"
+    ],
+    "grants": [
+      "item_cracked_soil"
+    ],
+    "next": "s05_drought_field_008",
+    "note": "解谜②四张牌之四：摸墒、决定补浇。物证②龟裂土块。"
+  },
+  {
+    "id": "s05_drought_field_008",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "沟开完了。",
+      "第一桶水倒下去，土就黑了。",
+      "黑得很快。"
+    ],
+    "next": "s05_drought_field_009"
+  },
+  {
+    "id": "s05_drought_field_009",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "大哥撒完肥也来挑水。",
+      "他一趟挑两桶，走得比我快。",
+      "水在他桶里不晃。"
+    ],
+    "next": "s05_drought_field_010"
+  },
+  {
+    "id": "s05_drought_field_010",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "日头到头顶，地皮又白了一层。",
+      "我解开褂子搭在肩上。",
+      "背上起了一层盐。"
+    ],
+    "next": "s05_drought_field_011"
+  },
+  {
+    "id": "s05_drought_field_011",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "母亲送来一碗凉白开。",
+      "她把碗放在垄上，自己站着。",
+      "她说：慢点喝，缸里还有。"
+    ],
+    "next": "s05_drought_field_012",
+    "note": "旱年物资：一九九〇年华北大旱，粮食紧，一碗凉白开已经是母亲能拿得出的全部。不用绿豆汤、白糖、罐头一类奢侈品——条件太好就假了。"
+  },
+  {
+    "id": "s05_drought_field_012",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "下午大哥弯着腰撒剩下的肥。",
+      "他起来的时候扶了一下垄。",
+      "他没说话。"
+    ],
+    "next": "s05_drought_field_013"
+  },
+  {
+    "id": "s05_drought_field_013",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "水罐见了底。",
+      "我又走了一趟。",
+      "回来的时候，垄里是湿的。"
+    ],
+    "next": "s05_drought_field_014"
+  },
+  {
+    "id": "s05_drought_field_014",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "第二遍水。",
+      "摸一把土，还是干硬。",
+      "我又挑了两趟，肩上的印子紫了。"
+    ],
+    "next": "s05_drought_field_015"
+  },
+  {
+    "id": "s05_drought_field_015",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "浇完了。",
+      "垄是黑的，鞋是白的。",
+      "水沟里全是泥。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "s05_drought_field_016",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "从地头往回看，一垄一垄颜色不一样。",
+      "阴的那块最湿。",
+      "明天换一块地浇。"
+    ],
+    "next": "puzzle_p2_step1",
+    "hotspots": true,
+    "skipTo": "s05_drought_field_017",
+    "skipLines": [
+      "我把扁担换到另一只肩上。",
+      "桶里的水晃出来，打湿了裤脚。",
+      "大哥说，走吧。"
+    ]
+  },
+  {
+    "id": "s05_drought_field_017",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "大哥坐在垄上。",
+      "他直不起腰。",
+      "我站在他旁边。"
+    ],
+    "next": "s05_drought_field_018",
+    "hotspots": true
+  },
+  {
+    "id": "s05_drought_field_018",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "扁担搁在垄上，咚一声。",
+      "大哥弯着腰，喘。",
+      "水顺着裂缝往下走，一点声都没有。"
+    ],
+    "next": "B03",
+    "note": "B03 的三个选项，三个声音在这里各埋一行。顺序不要调换。",
+    "hotspots": true
+  },
+  {
+    "id": "s05_drought_field_after_B03",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "浇了一整天，我记住了一个声音。",
+      "别的都忘了。"
+    ],
+    "variants": {
+      "M03": {
+        "pole": [
+          "扁担搁在垄上，咚的一声，闷。",
+          "像是落在土里，又像落在身上。",
+          "后来我听见的都是这一声。"
+        ],
+        "breath": [
+          "大哥弯着腰，喘。",
+          "他喘得比我还厉害。",
+          "我想让他歇一会儿。他没歇。"
+        ],
+        "water": [
+          "水倒进裂缝，几乎没有声音。",
+          "土太干，水顺着缝往下跑。",
+          "浇了一整天，地还是干的。"
+        ]
+      }
+    },
+    "next": "s05_drought_field_019",
+    "note": "B03 的续接节点。breath 分支设 F1=true——世安第一次想让大哥歇一歇。"
+  },
+  {
+    "id": "s05_drought_field_019",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "水漫过罐口，顺着鞋边往下淌。",
+      "我弯腰去扶罐子。",
+      "直起来的时候，眼前黑了一下。"
+    ],
+    "next": "s05_drought_field_020",
+    "hotspots": true
+  },
+  {
+    "id": "s05_drought_field_020",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "我扶着垄站了一会儿。",
+      "腰像不是我的，直不起来了。",
+      "我蹲下去了。"
+    ],
+    "next": "s06_small_mound_001",
+    "note": "世安最后三个节点。不写死状：只写弯腰、直不起来、蹲下去。然后直接切。",
+    "hotspots": true,
+    "transition": {
+      "kind": "black",
+      "ms": 2300,
+      "sfx": "ui_seal"
+    }
+  },
+  {
+    "id": "s06_small_mound_001",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "他们把世安埋在田边。",
+      "土是新翻的。"
+    ],
+    "next": "s06_small_mound_002",
+    "note": "视角在此从第一人称切到镜头。第三人称是刻意的信号——世安已经不在叙述里了。"
+  },
+  {
+    "id": "s06_small_mound_002",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "没有碑。土上压着一块石头。",
+      "石头是白的，从河滩上捡的。"
+    ],
+    "grants": [
+      "item_small_mound"
+    ],
+    "next": "s06_small_mound_003",
+    "note": "物证③小土堆。压着的石头是怕狗刨开。"
+  },
+  {
+    "id": "s06_small_mound_003",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "烧过的纸灰堆在石头边上。",
+      "风一吹就散。",
+      "白事从简，没有摆席。"
+    ],
+    "next": "s06_small_mound_004"
+  },
+  {
+    "id": "s06_small_mound_004",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "头几天有人来。",
+      "来的人站在土堆旁边，站一会儿就走。",
+      "有人问是谁家的孩子。母亲说是她家的。"
+    ],
+    "next": "s06_small_mound_005"
+  },
+  {
+    "id": "s06_small_mound_005",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "白华回来过一趟。",
+      "她在坟前站着，没蹲下。",
+      "走的时候她把那本复习的书抱走了。"
+    ],
+    "next": "s06_small_mound_006"
+  },
+  {
+    "id": "s06_small_mound_006",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "大哥照旧下地。",
+      "世安那份活也归了他。",
+      "扁担还是那根扁担，肩上那道槽又深了一点。"
+    ],
+    "next": "s06_small_mound_007"
+  },
+  {
+    "id": "s06_small_mound_007",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "父亲来得最勤。",
+      "来了就拔草，拔完就走。",
+      "他手上的口子结着痂。"
+    ],
+    "next": "s06_small_mound_008"
+  },
+  {
+    "id": "s06_small_mound_008",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "过了一个月，来的人少了。",
+      "后来就没有了。",
+      "土堆上的草长齐了膝盖。"
+    ],
+    "next": "s06_small_mound_009"
+  },
+  {
+    "id": "s06_small_mound_009",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "母亲不提他。",
+      "她说的都是地里的事：苗出得早，肥还得再上一遍。",
+      "跟从前一样。"
+    ],
+    "next": "s06_small_mound_010"
+  },
+  {
+    "id": "s06_small_mound_010",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "narrative",
+    "lines": [
+      "三月里，地头的荠菜开了小白花。",
+      "花很小，也很白。",
+      "跟那年地头上的一样。"
+    ],
+    "next": "ch02_end"
+  },
+  {
+    "id": "ch02_end",
+    "chapter": "ch02",
+    "scene": "s06_small_mound",
+    "type": "chapterEnd",
+    "lines": [
+      "风从麦田那头过来。",
+      "没有人摘。"
+    ]
+  },
+  {
+    "id": "puzzle_p2_hint_fert",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "肥撒在垄上。干的，一碰就散。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "puzzle_p2_hint_well",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "井台上排队的人多。",
+      "都是夜里挑水的。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "puzzle_p2_hint_ridge",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "垄沟是现成的，水顺着沟走。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "puzzle_p2_hint_step",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "苗行间的土是软的。",
+      "踩一脚，水就压住一道。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "puzzle_p2_hint_sun",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "影子往西了。",
+      "天快到晌午。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "puzzle_p2_hint_dry",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "土干得能立起来。"
+    ],
+    "next": "s05_drought_field_016"
+  },
+  {
+    "id": "puzzle_p2_step1",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "先干哪一件？",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "撒肥",
+        "next": "puzzle_p2_step2"
+      },
+      {
+        "text": "挑水",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "浇水",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "踩垄",
+        "next": "puzzle_p2_wrong"
+      }
+    ],
+    "timed": {
+      "seconds": 30,
+      "defaultChoice": 3
+    }
+  },
+  {
+    "id": "puzzle_p2_step2",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "接着呢？",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "撒肥",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "挑水",
+        "next": "puzzle_p2_step3"
+      },
+      {
+        "text": "浇水",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "踩垄",
+        "next": "puzzle_p2_wrong"
+      }
+    ],
+    "timed": {
+      "seconds": 30,
+      "defaultChoice": 0
+    }
+  },
+  {
+    "id": "puzzle_p2_step3",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "水挑回来了。",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "撒肥",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "挑水",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "浇水",
+        "next": "puzzle_p2_step4"
+      },
+      {
+        "text": "踩垄",
+        "next": "puzzle_p2_wrong"
+      }
+    ],
+    "timed": {
+      "seconds": 30,
+      "defaultChoice": 0
+    }
+  },
+  {
+    "id": "puzzle_p2_step4",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "水下去了。",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "撒肥",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "挑水",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "浇水",
+        "next": "puzzle_p2_wrong"
+      },
+      {
+        "text": "踩垄",
+        "next": "puzzle_p2_done"
+      }
+    ],
+    "timed": {
+      "seconds": 30,
+      "defaultChoice": 0
+    }
+  },
+  {
+    "id": "puzzle_p2_wrong",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "水顺着裂缝往下走，一点声都没有。",
+      "大哥把扁担搁在垄上，咚一声。",
+      "他弯腰喘。我看着他，等他直起来。"
+    ],
+    "next": "puzzle_p2_step1"
+  },
+  {
+    "id": "puzzle_p2_done",
+    "chapter": "ch02",
+    "scene": "s05_drought_field",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "我顺着垄沟走了一遍，一脚一脚踩住。",
+      "水不往外跑了。",
+      "大哥直起腰，看了我一眼。他没说话。"
+    ],
+    "next": "s05_drought_field_017"
+  }
+]

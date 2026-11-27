@@ -1,0 +1,887 @@
+[
+  {
+    "id": "ch05_entry",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "我那年十一岁。",
+      "中秋前两天，小区里挂出了灯笼。",
+      "母亲说要回趟村，让我把作业写完。",
+      "我们家门口也挂了一只，没点。"
+    ],
+    "next": "s15_midautumn_yard_001",
+    "note": "章首。2018 年，中秋前两天。全章是 11 岁家满的第一人称「我」——他不懂死亡，所以他记得的都是别的：灯笼、包子、半个玉米、汽车后座的晃。写法上按语感基准 §3.5（孩子的视角写大人），不按成年人的回忆写。"
+  },
+  {
+    "id": "s15_midautumn_yard_001",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "我妈在叠衣服。一件一件，叠成方块。",
+      "我叠的歪，她不说话，拿过去重新叠一遍。",
+      "我一共叠了七件。"
+    ],
+    "present": [
+      {
+        "role": "baihua_2018",
+        "mood": "calm"
+      }
+    ],
+    "next": "s15_midautumn_yard_002",
+    "note": "母亲第一次出场。她不在场的时候不出现，在场的时候也没有表情——她只是「拿过去重新叠一遍」。孩子数衣服的件数，这是孩子的计量方式。"
+  },
+  {
+    "id": "s15_midautumn_yard_002",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "院子里有人在晒辣椒，红得刺眼。",
+      "辣椒串挂在绳上，风一过就撞在一起。",
+      "隔壁叔叔在剥玉米，玉米皮堆成小山。"
+    ],
+    "next": "s15_midautumn_yard_003",
+    "note": "中秋前的院子：辣椒、剥玉米、绳子上的响动。华北秋收刚完，这些是那个季节该有的东西。"
+  },
+  {
+    "id": "s15_midautumn_yard_003",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "同学跑过来喊我，说他家电视要放相声。",
+      "我跑得比他还快。",
+      "鞋掉了一只，我穿着袜子跑上楼。"
+    ],
+    "next": "s15_midautumn_yard_004",
+    "note": "「我跑得比他还快」——语感基准 §3.5：孩子用「比」来量世界，不作评价。"
+  },
+  {
+    "id": "s15_midautumn_yard_004",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "他们家电视是彩色的。",
+      "我搬了小板凳坐在最前面。",
+      "那个相声我看了三遍，词都会背了。"
+    ],
+    "next": "s15_midautumn_yard_005"
+  },
+  {
+    "id": "s15_midautumn_yard_005",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "我把电视里的话学了一遍，把词换成我们班的事。",
+      "同学们笑弯了腰。",
+      "我也笑，笑得比谁都响。"
+    ],
+    "next": "s15_midautumn_yard_006",
+    "note": "原著：「他很喜欢看小品和相声，他经常会把他看到过的相声小品包装成自己的包袱，然后抖给朋友们。」这一屏是全章的欢乐底子——原著里那个朋友「永远忘不了家满那时真心的欢乐」，所以这里必须写得真的欢乐，不能提前带伤。"
+  },
+  {
+    "id": "s15_midautumn_yard_006",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "我跟同学说，这几天最忙。",
+      "先是表姐的生日，再是中秋，再是我自己生日。",
+      "接着就是十一。",
+      "一天一个，都赶在一块儿了。"
+    ],
+    "next": "s15_midautumn_yard_007",
+    "note": "原著原句的四个日子：表姐生日、中秋、自己生日、十一假期。顺序照原著，不解释。"
+  },
+  {
+    "id": "s15_midautumn_yard_007",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "baihua_2018",
+    "mood": "warm",
+    "lines": [
+      "母亲说：别在这儿嚷，楼下都睡了。",
+      "她一边说，一边把地上的花生壳扫进簸箕。",
+      "扫完她又说：那就都来家里吧。"
+    ],
+    "next": "s15_midautumn_yard_008",
+    "note": "母亲的话都在干活的时候说，夸人也是夸自己手上的活（语感基准 §5）。她先制止，再扫地，然后才发出邀请——顺序就是她这个人。"
+  },
+  {
+    "id": "s15_midautumn_yard_008",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "桌上摆着月饼，绿豆馅的。",
+      "还有一只烧鸡，一盘花生米。",
+      "母亲给每个孩子夹了一块月饼。"
+    ],
+    "next": "s15_midautumn_yard_009"
+  },
+  {
+    "id": "s15_midautumn_yard_009",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "母亲把纸灯笼挂到阳台栏杆上。",
+      "里面插一支小蜡烛，她划了根火柴，又吹灭。",
+      "她说：等回来再点，别浪费。"
+    ],
+    "grants": [
+      "item_lantern"
+    ],
+    "next": "s15_midautumn_yard_010",
+    "note": "物证①中秋灯笼。这句话是 items.json 里定死的（「她说等回来再点，别浪费」），照抄。它也是章末那一屏的扣子。"
+  },
+  {
+    "id": "s15_midautumn_yard_010",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "门响了一下，我大舅进来了。",
+      "他身上一股酒味，脚下有点飘。",
+      "母亲没说什么，把他的外套搭在椅背上。"
+    ],
+    "next": "s15_midautumn_yard_011",
+    "note": "原著：「五十岁的人了，也没有成家，以前见他总是爱喝酒，经常一身酒气。母亲见了她哥这么个熊样，倒也从没责怪什么，每次都是默默地帮着他收拾。」母亲一句责怪都没有，只有一件外套。"
+  },
+  {
+    "id": "s15_midautumn_yard_011",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "shiping_2018",
+    "mood": "wild",
+    "lines": [
+      "我大舅进门就说了一个字：走。",
+      "母亲说：锅里还有面。",
+      "他坐下了。"
+    ],
+    "next": "s15_midautumn_yard_012",
+    "note": "世平在 Ch.5 是 50 岁，不是 Ch.1 那个二十岁的哥哥；但话还是一样少——全章只给三个字级台词（走／还早／嗯）。语感基准 §5 对世平的红线通篇有效。"
+  },
+  {
+    "id": "s15_midautumn_yard_012",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "母亲把水杯往他那边推了推。",
+      "灶上剩了半锅面，是白天剩的。",
+      "他吃得很快，碗底都刮干净了。"
+    ],
+    "next": "s15_midautumn_yard_013"
+  },
+  {
+    "id": "s15_midautumn_yard_013",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "母亲在里屋叠东西。衣服、袜子、一双鞋。",
+      "她把东西一件一件码进一个蓝布包袱里。",
+      "包袱皮上的花是牡丹，磨得发白。"
+    ],
+    "next": "s15_midautumn_yard_014",
+    "note": "「包袱与朋友」——章节 note 里的包袱在这里落地。一个蓝布牡丹包袱，是那个年代北方媳妇出门用的东西。"
+  },
+  {
+    "id": "s15_midautumn_yard_014",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "同学问我：你妈这是出差啊。",
+      "我说：回村，我姥家。",
+      "我姥家在村里，骑车要半个钟头。"
+    ],
+    "next": "s15_midautumn_yard_015"
+  },
+  {
+    "id": "s15_midautumn_yard_015",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "母亲在里屋待了很久。",
+      "出来的时候手里多了条围巾，灰蓝色的。",
+      "她把围巾搭在胳膊上，又放回包里。"
+    ],
+    "next": "s15_midautumn_yard_016",
+    "note": "围巾在这里第一次露面。它要到 s18 才从副驾上被捡起来——所以这一屏只写「搭了一下，又放回包里」，不写它最后落在哪儿。"
+  },
+  {
+    "id": "s15_midautumn_yard_016",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "母亲把包袱挎在肩上，另一只手拎着一个兜。",
+      "兜里装着给我带的东西。",
+      "楼下按了一声喇叭，很长。"
+    ],
+    "next": "s15_midautumn_yard_017"
+  },
+  {
+    "id": "s15_midautumn_yard_017",
+    "chapter": "ch05",
+    "scene": "s15_midautumn_yard",
+    "type": "narrative",
+    "lines": [
+      "下楼的时候楼道的灯是声控的，走一步亮一层。",
+      "走到二楼半，母亲停住了。",
+      "她从兜里摸出个包子，掰成两半，大的那半给了我。",
+      "她拿着手机往拐角那边去了。"
+    ],
+    "next": "B10",
+    "note": "进 B10 的前一屏。楼道是单元楼的楼道（原著：家满住的是小区，有「同小区一个朋友」）。母亲停在二楼半、拿着手机往拐角走——下一屏就是 B10 那两句：楼道里有人在哭，很小声；你站在那儿，手里还捏着半个包子。"
+  },
+  {
+    "id": "s16_stairwell_after_B10",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "我说：我妈在楼上哭呢。",
+      "同学愣了一下，说：那我上去看看。",
+      "我说：不用。",
+      "说完我就下楼了。"
+    ],
+    "variants": {
+      "M10": {
+        "truth": [
+          "我说：我妈在楼上哭呢。",
+          "同学愣了一下，说：那我上去看看。",
+          "我说：不用。",
+          "说完我就下楼了。"
+        ],
+        "joke": [
+          "我说我妈在楼上练广播体操。",
+          "同学笑了，说：你妈真有劲。",
+          "我也笑了，笑得比刚才响。"
+        ],
+        "silence": [
+          "同学又问了一遍。",
+          "我没回答，绕过他就下楼了。",
+          "他在我身后喊了一声，我装没听见。"
+        ]
+      }
+    },
+    "next": "s16_stairwell_001",
+    "note": "B10 的续接节点。**M10 三分支**（truth/joke/silence）必须齐：R14 查「决策点写了 M10，after 节点就必须有对应变体」，漏一条就报错。三条各是三个不同的东西——实话／一个包袱／什么也没说（原著：他把看过的相声包装成自己的包袱抖给朋友，所以「一个包袱」这一条不是撒谎，是他的看家本事）。"
+  },
+  {
+    "id": "s16_stairwell_001",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "母亲下来的时候，脸是干的。",
+      "她把包袱换到另一只手上。",
+      "她没提刚才的事。"
+    ],
+    "next": "s16_stairwell_002",
+    "note": "不解释。她哭过没有，不解释；母亲不提，也不解释。"
+  },
+  {
+    "id": "s16_stairwell_002",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "line",
+    "speaker": "baihua_2018",
+    "mood": "warm",
+    "lines": [
+      "母亲说：到了姥姥家，先把书包放下。",
+      "我说：知道啦。",
+      "她又说了一遍：先放下。"
+    ],
+    "next": "s16_stairwell_003",
+    "note": "母亲的絮叨。她说了两遍同一句，第二遍才是她真正想说的。"
+  },
+  {
+    "id": "s16_stairwell_003",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "我大舅在车边上站着，一只手插在兜里。",
+      "车是他那辆旧的，挡风玻璃上有一条裂纹。",
+      "他没说让我们快点，也没说不急。"
+    ],
+    "next": "s16_stairwell_004"
+  },
+  {
+    "id": "s16_stairwell_004",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "上车的时候母亲摸了一下口袋。",
+      "摸完她才上车。",
+      "口袋里有一块糖，她掏出来给我。"
+    ],
+    "present": [
+      {
+        "role": "baihua_2018",
+        "mood": "warm"
+      }
+    ],
+    "next": "s16_stairwell_005",
+    "note": "糖在这里第一次出现。章末「翻妈妈的包找糖」找的是同一颗糖的来处——她上车前先摸了摸口袋，确认糖还在。"
+  },
+  {
+    "id": "s16_stairwell_005",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "line",
+    "speaker": "shiping_2018",
+    "mood": "calm",
+    "lines": [
+      "大舅说：走。",
+      "母亲说：慢点。",
+      "他没答。"
+    ],
+    "present": [
+      {
+        "role": "baihua_2018",
+        "mood": "calm"
+      }
+    ],
+    "next": "s16_stairwell_006",
+    "note": "「你慢点开」这句在这章会出现两次：一次在这里（平安无事的时候），一次在 s17_in_car_006（出事之前）。同一个人的同一句话，隔了几十里地。"
+  },
+  {
+    "id": "s16_stairwell_006",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "车出了小区，上了大路。",
+      "路灯一盏一盏往后退。",
+      "我把那半个包子放回兜里。"
+    ],
+    "next": "s16_stairwell_007"
+  },
+  {
+    "id": "s16_stairwell_007",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "母亲上车把围巾从包里拿出来，围在脖子上。",
+      "灰蓝的，绕了两圈。",
+      "她把一头塞进衣服里，怕风吹开。"
+    ],
+    "next": "s16_stairwell_008"
+  },
+  {
+    "id": "s16_stairwell_008",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "母亲有一个包，挂在副驾后面。",
+      "包是黑的，拉链有点涩。",
+      "那是我妈上班一直背的。"
+    ],
+    "next": "s16_stairwell_009",
+    "note": "这只黑包到章末都留在家里（s18_011、s18_012）。它是「十一岁的孩子不懂死亡」那件东西的容器。"
+  },
+  {
+    "id": "s16_stairwell_009",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "line",
+    "speaker": "shiping_2018",
+    "mood": "calm",
+    "lines": [
+      "车开了大概四十分钟。",
+      "母亲问了一句：还有多远。",
+      "大舅说：还早。"
+    ],
+    "next": "s16_stairwell_010",
+    "note": "世平的第二句台词，两个字。"
+  },
+  {
+    "id": "s16_stairwell_010",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "窗外是黑的天，路灯一排一排往后退。",
+      "玻璃上有母亲的影子，跟着车一起晃。"
+    ],
+    "next": "s16_stairwell_011"
+  },
+  {
+    "id": "s16_stairwell_011",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "我把头靠在窗户上。",
+      "母亲从后视镜里看我。",
+      "她把外套脱下来，盖在我腿上。"
+    ],
+    "next": "s16_stairwell_012"
+  },
+  {
+    "id": "s16_stairwell_012",
+    "chapter": "ch05",
+    "scene": "s16_stairwell",
+    "type": "narrative",
+    "lines": [
+      "后来车开上了国道。",
+      "两边的地一下子开阔了。",
+      "路很直，车跑得很稳。"
+    ],
+    "next": "s17_in_car_001"
+  },
+  {
+    "id": "s17_in_car_001",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "国道两边的地都收完了，光光的。",
+      "玉米茬一行一行戳在土里。",
+      "地在等一场雨，等着种麦。"
+    ],
+    "next": "s17_in_car_002",
+    "note": "农事锚点。原著原话：「旁边是无尽的田野，那时候刚好收完玉米，田地里光光的，等待着小麦的播种。」2018 年华北秋收已毕、冬小麦未播，地里就是这个样子。"
+  },
+  {
+    "id": "s17_in_car_002",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "baihua_2018",
+    "mood": "calm",
+    "lines": [
+      "母亲说：今年玉米便宜，棒子小。",
+      "我大舅嗯了一声。",
+      "母亲又说：去年还两毛一。"
+    ],
+    "present": [
+      {
+        "role": "shiping_2018",
+        "mood": "calm"
+      }
+    ],
+    "next": "s17_in_car_003",
+    "note": "母亲跟哥哥聊的是玉米价钱——她一辈子都在算这些。2018 年玉米价格低迷，一斤两毛一是那个年头的实数；这一屏同时是「母亲在世时最后一段平常话」的重量所在。"
+  },
+  {
+    "id": "s17_in_car_003",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "大舅开车不紧，油门踩得很轻。",
+      "他的手搭在方向盘上，拇指一直敲。"
+    ],
+    "next": "s17_in_car_004"
+  },
+  {
+    "id": "s17_in_car_004",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "车拐下国道，路面开始颠。",
+      "土路两边是玉米地，茬子被车碾过去，咔咔响。",
+      "大舅把车速放慢了。"
+    ],
+    "next": "s17_in_car_005"
+  },
+  {
+    "id": "s17_in_car_005",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "慢了一会儿，又快起来。",
+      "我问：舅，怎么又快了。",
+      "他没说话。"
+    ],
+    "present": [
+      {
+        "role": "shiping_2018",
+        "mood": "calm"
+      }
+    ],
+    "next": "s17_in_car_006",
+    "note": "原著：「按理说车应该会慢下来了，车却诡异地越来越快。」诡异不靠形容词，靠「慢了又快」和「他没说话」。"
+  },
+  {
+    "id": "s17_in_car_006",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "baihua_2018",
+    "mood": "firm",
+    "lines": [
+      "母亲说：慢点。",
+      "第二遍的时候，她的声音低了些。",
+      "我大舅还是没说话。"
+    ],
+    "present": [
+      {
+        "role": "shiping_2018",
+        "mood": "calm"
+      }
+    ],
+    "next": "s17_in_car_007",
+    "note": "「你慢点开」的第二次。这一次之后她再没说过话。"
+  },
+  {
+    "id": "s17_in_car_007",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "前边有个弯，弯上种着一棵树。",
+      "树没有叶子。",
+      "车灯扫过去，树影在土墙上晃了一下。"
+    ],
+    "next": "s17_in_car_008",
+    "skipTo": "s17_in_car_010",
+    "skipLines": [
+      "车没有慢。灯一下子涨到眼前，很白。",
+      "声音很大。"
+    ],
+    "hotspots": true
+  },
+  {
+    "id": "s17_in_car_008",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "我看见弯那边有灯。",
+      "两束，很远。",
+      "母亲也看见了。她没有说话。"
+    ],
+    "next": "s17_in_car_009",
+    "hotspots": true,
+    "note": "解谜⑤车祸反应 QTE 的触发点（章节表 puzzle = P5_crash_qte）：玩家在这里有一次「减速」的机会。这一屏只写「看见」，不写结果——结果留给下一屏。"
+  },
+  {
+    "id": "s17_in_car_009",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "我喊了一声：舅！",
+      "车没有慢。",
+      "灯一下子涨到眼前，很白。",
+      "声音很大。"
+    ],
+    "next": "s17_in_car_010",
+    "note": "QTE 演出。按章节 note：「减速失败即演出，无难度」——减速与不减速都不改变结局（1990 年及以前的事已经发生过了），所以这一屏不写结果，只写孩子的喊声和那两束灯。全程不写身体细节、不写血。"
+  },
+  {
+    "id": "s17_in_car_010",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "然后就没有声音了。",
+      "或者说，有一个声音，一直没停。",
+      "车又往前滑了一小段。"
+    ],
+    "next": "s17_in_car_011"
+  },
+  {
+    "id": "s17_in_car_011",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "车停了。",
+      "发动机还在响，抖得厉害。",
+      "我坐在后座上，安全带勒着胸口。"
+    ],
+    "next": "s17_in_car_012"
+  },
+  {
+    "id": "s17_in_car_012",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "我大舅从驾驶位爬出来，一边爬一边喊。",
+      "他喊的是我妈。",
+      "他喊了三遍。"
+    ],
+    "next": "s17_in_car_013"
+  },
+  {
+    "id": "s17_in_car_013",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "narrative",
+    "lines": [
+      "我伸手去拉车门，拉不动。",
+      "我妈那边没有声音。",
+      "远处有人在跑，手电的光晃过来。"
+    ],
+    "next": "s18_after_crash_001"
+  },
+  {
+    "id": "s18_after_crash_001",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "跑过来的人举着手电，光柱在雾里晃。",
+      "有人把我从后座抱出来。",
+      "我看见车的右前门开着。"
+    ],
+    "next": "s18_after_crash_002"
+  },
+  {
+    "id": "s18_after_crash_002",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "副驾那边围着人。",
+      "有人喊：别动她，先等车。",
+      "我大舅跪在那儿，手按在我妈胸口。"
+    ],
+    "next": "s18_after_crash_003"
+  },
+  {
+    "id": "s18_after_crash_003",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "那条围巾掉在副驾的脚垫上。",
+      "灰蓝的，叠得整整齐齐。",
+      "我大舅把它捡起来，又叠了一遍，放到我手里。"
+    ],
+    "grants": [
+      "item_mothers_scarf"
+    ],
+    "next": "s18_after_crash_004",
+    "note": "物证②母亲的围巾。items.json 里定死的是「副驾上捡到的，叠得整整齐齐」——所以叠围巾的人是活着的大舅，不可能是别人。这一笔同时把大舅这个人物放在这里：他这一辈子做的最要紧的一件事，是把妹妹的围巾叠好。"
+  },
+  {
+    "id": "s18_after_crash_004",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "围巾还是热的。",
+      "上面有一点她的味道，闻着闻着就没了。",
+      "大舅让我松手，我松了，又攥住。"
+    ],
+    "present": [
+      {
+        "role": "shiping_2018",
+        "mood": "grief"
+      }
+    ],
+    "next": "s18_after_crash_005"
+  },
+  {
+    "id": "s18_after_crash_005",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "医院走廊的灯特别白。",
+      "长椅一排一排，坐满了人。",
+      "有一股消毒水的味，呛得人直咳。"
+    ],
+    "next": "s18_after_crash_006"
+  },
+  {
+    "id": "s18_after_crash_006",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "一个穿白大褂的人跟我爸说话。",
+      "他说了很长一段。",
+      "我爸一直点头，点了很多下。"
+    ],
+    "next": "s18_after_crash_007",
+    "note": "父亲全程无台词（红线）。医生说了什么，一个字也不写；父亲的回应只是点头。"
+  },
+  {
+    "id": "s18_after_crash_007",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "后来他们进去了。",
+      "门关上了。",
+      "我爸站在门外，一直没坐下。"
+    ],
+    "next": "s18_after_crash_008"
+  },
+  {
+    "id": "s18_after_crash_008",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "天亮的时候，走廊里的人少了一半。",
+      "我大舅还在走廊尽头站着。",
+      "他手里捏着一只烟，没点。"
+    ],
+    "next": "s18_after_crash_009",
+    "note": "烟没点。他后来那几年在 Ch.6 里也是这样站着——这一笔是给 Ch.6 埋的伏笔：他从这一夜起，就一直是那个手里捏着烟不点的人。"
+  },
+  {
+    "id": "s18_after_crash_009",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "我爸把我送到同学家门口。",
+      "同学他妈妈在门口站着，说：进来坐。",
+      "我爸指了指屋里，又指了指我。",
+      "同学他妈妈说：知道了。"
+    ],
+    "next": "s18_after_crash_010",
+    "note": "原著：「那天晚上他爸带着他到了朋友家，一个小区里这种事肯定是瞒不住的，希望以后多多照顾家满。」父亲仍然没有台词——原著那句「希望」是禁用词，改成他指了指屋里、又指了指我。"
+  },
+  {
+    "id": "s18_after_crash_010",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "同学家客厅的灯是黄的。",
+      "他们家有一台大彩电。",
+      "我在他们家沙发上哭了整晚。"
+    ],
+    "next": "s18_after_crash_011"
+  },
+  {
+    "id": "s18_after_crash_011",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "narrative",
+    "lines": [
+      "天快亮的时候，我爸带我回家。",
+      "电梯停着没电，我们走的楼梯。",
+      "我妈那个黑包挂在门后面的钩子上。"
+    ],
+    "next": "s18_after_crash_012"
+  },
+  {
+    "id": "s18_after_crash_012",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "line",
+    "speaker": "jiaman_11",
+    "lines": [
+      "我把那个包翻了一遍。",
+      "里面有一颗糖，是给我留的。",
+      "我剥开吃了，糖纸叠成一个小方块。"
+    ],
+    "next": "ch05_end",
+    "note": "章节 oneLine 落地：「十一岁的孩子不懂死亡，他去翻妈妈的包找糖。」他不找妈妈，他找糖——因为糖是确定会留在那儿的东西。最后一句「糖纸叠成一个小方块」是全章最后一次写他的手。"
+  },
+  {
+    "id": "ch05_end",
+    "chapter": "ch05",
+    "scene": "s18_after_crash",
+    "type": "chapterEnd",
+    "lines": [
+      "后来我不怎么写作业了，老师也没说我。",
+      "我把电视里的词换成我们班的事，讲给同学听。",
+      "他们笑的时候我也笑。",
+      "家门口那只灯笼，一直没点。"
+    ],
+    "note": "章末。原著：「在母亲意外离世后，他整个人都变了……他逐渐变得幽默，变得爱笑。」他学会的本事就是 s15 那屏的看家本事——抖包袱——所以这一屏和 s15_midautumn_yard_005 是同一个动作，前后两遍，中间隔着那辆车。最后一句回到灯笼：她说等回来再点，后来它一直挂在阳台上，没点过。"
+  },
+  {
+    "id": "puzzle_p5_qte",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "memory",
+    "speaker": "jiaman",
+    "prompt": "灯涨过来了。",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "喊一声",
+        "next": "puzzle_p5_a"
+      },
+      {
+        "text": "去够车门把手",
+        "next": "puzzle_p5_b"
+      },
+      {
+        "text": "抱住头",
+        "next": "puzzle_p5_c"
+      }
+    ],
+    "timed": {
+      "seconds": 12,
+      "defaultChoice": 2
+    }
+  },
+  {
+    "id": "puzzle_p5_a",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "我喊了一声：舅！",
+      "声音在车里撞了一下，就没了。"
+    ],
+    "next": "s17_in_car_010"
+  },
+  {
+    "id": "puzzle_p5_b",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "我的手够到了把手。",
+      "门没有开。"
+    ],
+    "next": "s17_in_car_010"
+  },
+  {
+    "id": "puzzle_p5_c",
+    "chapter": "ch05",
+    "scene": "s17_in_car",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "我抱住头。",
+      "玻璃先响。"
+    ],
+    "next": "s17_in_car_010"
+  }
+]

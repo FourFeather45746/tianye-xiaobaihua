@@ -1,0 +1,26 @@
+{
+  "name": "r10-memory-without-timed",
+  "rule": "R10",
+  "expect": "error",
+  "why": "memory 节点没有 timed，计时器根本不会起表——玩家可以无限思考，「记忆选择」退化成一道没有压力的选择题，而运行时不会有任何报错。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_mem_no_timer",
+        "chapter": "ch04",
+        "scene": "s10_spring_ridge_night",
+        "type": "memory",
+        "speaker": "shiyi",
+        "lines": ["（计时探针）你听见了什么？"],
+        "prompt": "你记得哪一个？",
+        "choices": [
+          { "text": "手电的光", "next": "t_after" },
+          { "text": "石头的棱角", "next": "t_after" }
+        ]
+      }
+    }
+  ],
+  "messageIncludes": "没有 timed"
+}

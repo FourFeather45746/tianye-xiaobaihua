@@ -1,0 +1,22 @@
+{
+  "name": "r15-mood-not-in-tags",
+  "rule": "R15",
+  "expect": "error",
+  "why": "mood 写了中文「开心」——语义一眼就懂，但它不在 8 个全局标签里，运行时会走 fallback 回落 front 且不报错（缺图不崩是有意设计），于是表情系统悄悄失效。这条 fixture 同时钉住另一件事：同一个问题 Schema 与 R15 会各报一次，合并时要折成一条。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r15_bad_tag",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "speaker": "jiaman",
+        "lines": ["（标签探针）她笑了一下。"],
+        "mood": "开心"
+      }
+    }
+  ],
+  "messageIncludes": "不是全局标签"
+}

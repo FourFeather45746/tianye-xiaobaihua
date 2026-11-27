@@ -1,0 +1,1161 @@
+[
+  {
+    "id": "ch06_entry",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "这一年春，我回了趟村里。",
+      "大舅去年冬天走了。",
+      "三亩地撂下了，房子空着。",
+      "我回来卖房，卖地。"
+    ],
+    "next": "s19_empty_house_night_001",
+    "note": "章首。2026 年春，19 岁家满第一人称。**他在本章是看的人，不是当事人**——他看见的是四十年前别人那一夜。写法按语感基准 §7：手法 3.6（用「好几年」这种含糊说法写时间，年份一律不说破）＋梦境语言更冷更短（s20–s24 每行都比别章短一截）。"
+  },
+  {
+    "id": "s19_empty_house_night_001",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "大门上的锁是新的，锁眼儿周围一圈铁锈。",
+      "我在门口站了一会儿，才把钥匙插进去。",
+      "钥匙是我大舅给我的。"
+    ],
+    "next": "s19_empty_house_night_002"
+  },
+  {
+    "id": "s19_empty_house_night_002",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "院子里的草长到膝盖，墙根靠着两把铁锹。",
+      "堂屋的桌上落了一层灰。",
+      "那本牛皮纸封皮的册子还在桌角。",
+      "条凳还在原来那个地方。"
+    ],
+    "next": "s19_empty_house_night_003",
+    "note": "**空屋四样**：草、灰、册子、条凳。**册子是序章那间屋的册子**（s01_empty_house：桌上压着一个牛皮纸封皮的册子）——同一间屋、同一个桌角，Ch.6 是「又」回来的一次。玩家里会认出来。"
+  },
+  {
+    "id": "s19_empty_house_night_003",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "他一个人在这儿住了好几年。",
+      "碗摞了三个，锅是干的。",
+      "被子叠着，没人动过。"
+    ],
+    "next": "s19_empty_house_night_004",
+    "note": "「他一个人在这儿住了好几年」＝手法 3.6：不写年份，写「好几年」。大舅的晚年只由三件东西交代——三个碗、干锅、没人动过的被子。"
+  },
+  {
+    "id": "s19_empty_house_night_004",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "我打算把房和地都卖了。",
+      "卖的钱够我撑到毕业。"
+    ],
+    "next": "s19_empty_house_night_005",
+    "note": "原著：「刚开始他打算把房和地都卖了。」这一屏是全章的起点——**卖**。到 s25 他改成租地、留房，一句解释都不给。"
+  },
+  {
+    "id": "s19_empty_house_night_005",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我把行李放在条凳上。",
+      "鞋底在门槛上蹭了两下。",
+      "屋里有一股旧油的味道。"
+    ],
+    "next": "s19_empty_house_night_006"
+  },
+  {
+    "id": "s19_empty_house_night_006",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "我收拾了一下就上床了。",
+      "被子上有太阳的味道。",
+      "外头天还没黑透。"
+    ],
+    "next": "s19_empty_house_night_007"
+  },
+  {
+    "id": "s19_empty_house_night_007",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "有人敲门。",
+      "两下，很轻。"
+    ],
+    "next": "s19_empty_house_night_008"
+  },
+  {
+    "id": "s19_empty_house_night_008",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我起来去开门。",
+      "门轴响了一声。",
+      "外头没有风。"
+    ],
+    "next": "s19_empty_house_night_009"
+  },
+  {
+    "id": "s19_empty_house_night_009",
+    "chapter": "ch06",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "门外站着个孩子。",
+      "十来岁，脸上的土糊了一层。",
+      "他冲我笑了一下，转身走了两步，回头看我。"
+    ],
+    "present": [
+      {
+        "role": "shian",
+        "mood": "firm"
+      }
+    ],
+    "next": "s20_village_entrance_001",
+    "note": "**梦里的孩子＝世安**（开发计划 §1.1 已定：梦由他引路）。原著：「小伙子也没说啥，只是示意家满跟着他走」——所以**他全章一句话都不说，只用手势**。这一手同时绕开了「他怎么知道那一夜」的矛盾：梦是梦，不讲道理。"
+  },
+  {
+    "id": "s20_village_entrance_001",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我跟着他走了。",
+      "他走在前头，脚下不响。"
+    ],
+    "next": "s20_village_entrance_002",
+    "hotspots": true,
+    "skipTo": "s26_village_after_B11",
+    "skipLines": [
+      "我没有停。",
+      "梦里的路一直都是通的。"
+    ]
+  },
+  {
+    "id": "s20_village_entrance_002",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "他脸上糊着一层干土，眉毛也是白的。",
+      "他一直看着前面，不看我。"
+    ],
+    "present": [
+      {
+        "role": "shian",
+        "mood": "firm"
+      }
+    ],
+    "next": "s20_village_entrance_003"
+  },
+  {
+    "id": "s20_village_entrance_003",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我想问他这是哪儿。",
+      "我没问出来。"
+    ],
+    "next": "s20_village_entrance_004",
+    "note": "**他不说话，家满也不问**——这是全章最重要的一条设计：把「解释」从结构上拿掉，而不是靠克制。"
+  },
+  {
+    "id": "s20_village_entrance_004",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "村口有棵老槐树，树上挂着几串干辣椒。",
+      "路两边是麦地，麦苗矮矮的一片。"
+    ],
+    "next": "s20_village_entrance_005",
+    "note": "农事锚点：2026 年春，麦子刚返青（基准 §2：返青 3 月上中；麦苗「刚过脚踝」）。**全章不写月份**，只让地里的样子说话。老槐树与干辣椒在 s26 回来时回扣。"
+  },
+  {
+    "id": "s20_village_entrance_005",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "他把我带到土坡后头。",
+      "坡下有一间屋，屋门朝着这边。",
+      "他让我蹲下，从墙后往那边看。"
+    ],
+    "next": "s20_village_entrance_006"
+  },
+  {
+    "id": "s20_village_entrance_006",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "屋门是木头的，门轴歪了。",
+      "门缝里透出一点光。"
+    ],
+    "next": "s20_village_entrance_007",
+    "note": "**解谜⑥「梦中观察顺序」观察点①：门。** 三个观察点＝门（s20 `_006`）／男人（s21 `_009`）／尸体（s22 `_002`）。顺序错误只换文本、不判失败，所以这三个节点各写成一屏独立可读的，不依赖前后顺序。DS 端按这三个节点 id 挂顺序校验。"
+  },
+  {
+    "id": "s20_village_entrance_007",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我什么也看不见。",
+      "黑漆漆的一片。"
+    ],
+    "next": "s20_village_entrance_008"
+  },
+  {
+    "id": "s20_village_entrance_008",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "他按住我的肩膀，不让我动。"
+    ],
+    "next": "s20_village_entrance_009"
+  },
+  {
+    "id": "s20_village_entrance_009",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "远处有脚步声。",
+      "一步一步，很慢。"
+    ],
+    "next": "s20_village_entrance_010"
+  },
+  {
+    "id": "s20_village_entrance_010",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "一束光从屋里出来。",
+      "光扫过地面，扫到墙根。"
+    ],
+    "next": "s21_dream_ridge_001"
+  },
+  {
+    "id": "s21_dream_ridge_001",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "光柱里全是浮尘。",
+      "光里有个影子，比我高。"
+    ],
+    "next": "s21_dream_ridge_002"
+  },
+  {
+    "id": "s21_dream_ridge_002",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "他拽着另一个人的袖子。",
+      "布响了一下。"
+    ],
+    "next": "s21_dream_ridge_003",
+    "note": "「布响了一下」与 Ch.4 s11 的「我抓住了她的袖子。布响了一下。」是同一件事、同一声响——同一夜，两个人记得不一样。"
+  },
+  {
+    "id": "s21_dream_ridge_003",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "被拽着的那个，辫子甩了一下。"
+    ],
+    "next": "s21_dream_ridge_004",
+    "note": "**辫子是全章最要紧的一件物证**——它不出现名字，却和 s25 照片上梳辫子的女人对上了。读者自己接上「那是白华」。正文一个字都不解释。"
+  },
+  {
+    "id": "s21_dream_ridge_004",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "shock",
+    "lines": [
+      "我想过去看看。",
+      "他拉住我的胳膊，把我按回墙后头。"
+    ],
+    "next": "s21_dream_ridge_005"
+  },
+  {
+    "id": "s21_dream_ridge_005",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "屋那头有人跑过来。",
+      "脚步声很重。"
+    ],
+    "next": "s21_dream_ridge_006"
+  },
+  {
+    "id": "s21_dream_ridge_006",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "一个人冲进光里。",
+      "两只手抓住了一副领子。"
+    ],
+    "next": "s21_dream_ridge_007"
+  },
+  {
+    "id": "s21_dream_ridge_007",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "响了一声。",
+      "像什么东西砸在土墙上。"
+    ],
+    "next": "s21_dream_ridge_008"
+  },
+  {
+    "id": "s21_dream_ridge_008",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "又响了一声。",
+      "这一声闷一些。"
+    ],
+    "next": "s21_dream_ridge_009"
+  },
+  {
+    "id": "s21_dream_ridge_009",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "那个男人没松手。",
+      "他把另一个人带了一下，撞在什么东西上。"
+    ],
+    "next": "s21_dream_ridge_010",
+    "note": "**解谜⑥观察点②：男人。** 施暴与反击全程只给影／声／留白（承 Ch.4 红线）：不写脸、不写身体细节、不写血。「撞在什么东西上」——那个东西就是石棱，但正文不叫它的名字。"
+  },
+  {
+    "id": "s21_dream_ridge_010",
+    "chapter": "ch06",
+    "scene": "s21_dream_ridge",
+    "type": "narrative",
+    "lines": [
+      "手电滚到地上，光歪着。",
+      "照着一小块地。"
+    ],
+    "next": "s22_dream_blood_001"
+  },
+  {
+    "id": "s22_dream_blood_001",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "光底下有一片深色。",
+      "看不出多大一片。"
+    ],
+    "next": "s22_dream_blood_002",
+    "note": "承 Ch.4 §12.2 的写法：不写「血」，写「手电照到的那一块地上有一片深色」。",
+    "hotspots": true
+  },
+  {
+    "id": "s22_dream_blood_002",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "那个人不动了。",
+      "手电在他手边亮着。"
+    ],
+    "next": "s22_dream_blood_003",
+    "note": "**解谜⑥观察点③：尸体。** 同样只给「不动了」三个字，不写死状、不写呼吸。"
+  },
+  {
+    "id": "s22_dream_blood_003",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "shock",
+    "lines": [
+      "我腿软了一下，扶住了墙。",
+      "屋里那个女人也不出声了。"
+    ],
+    "next": "s22_dream_blood_004"
+  },
+  {
+    "id": "s22_dream_blood_004",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "shock",
+    "lines": [
+      "我朝那边伸手。",
+      "我想拉开那两个人。"
+    ],
+    "next": "B12"
+  },
+  {
+    "id": "s22_dream_blood_after_B12",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "shock",
+    "lines": [
+      "我抓住了门框。",
+      "木头是凉的，边上有一道裂。",
+      "我抓紧了，手上扎进一根木刺。"
+    ],
+    "variants": {
+      "M12": {
+        "door": [
+          "我抓住了门框。",
+          "木头是凉的，边上有一道裂。",
+          "我抓紧了，手上扎进一根木刺。"
+        ],
+        "sleeve": [
+          "我抓住了他的衣角。",
+          "布很薄，是家里织的那种粗布。",
+          "他没有回头。",
+          "我松手的时候，那块布从我手里滑出去。"
+        ],
+        "air": [
+          "什么也没抓住。",
+          "手从中间穿过去。",
+          "像伸进水里，什么都没有。"
+        ]
+      }
+    },
+    "next": "s22_dream_blood_005",
+    "note": "B12 的续接节点。**M12 三分支必须齐**（R14）：door／sleeve／air。三条是三种完全不同的触感——抓住的、走掉的、抓空的。**M12 决定 Ch.7 梦境解释的清晰度，不参与结局判定**（契约原文）。兜底 lines ＝ door 版。"
+  },
+  {
+    "id": "s22_dream_blood_005",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "我转身往回跑。",
+      "脚下绊了一跤。"
+    ],
+    "next": "s22_dream_blood_006"
+  },
+  {
+    "id": "s22_dream_blood_006",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "跑到村口，我回头看。",
+      "那间屋没有灯了。"
+    ],
+    "next": "s22_dream_blood_007"
+  },
+  {
+    "id": "s22_dream_blood_007",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "那个孩子站在坡上。",
+      "他在等我。"
+    ],
+    "present": [
+      {
+        "role": "shian",
+        "mood": "firm"
+      }
+    ],
+    "next": "s22_dream_blood_008"
+  },
+  {
+    "id": "s22_dream_blood_008",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "shock",
+    "lines": [
+      "我问他刚才那是什么地方。",
+      "他没说话，抬手指了指北边。"
+    ],
+    "next": "s22_dream_blood_009"
+  },
+  {
+    "id": "s22_dream_blood_009",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "村北头有间屋。",
+      "门开着一条缝。"
+    ],
+    "next": "s22_dream_blood_010"
+  },
+  {
+    "id": "s22_dream_blood_010",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "narrative",
+    "lines": [
+      "屋里一股酒味，呛了我一下。",
+      "什么也看不见。"
+    ],
+    "next": "s23_uncle_old_house_001",
+    "note": "**梦与现实的接缝**：酒味先在梦里出现，s25 醒来后在家里的西屋闻到同一股味（s25 `_004`）。全章用气味当锚，不靠旁白。"
+  },
+  {
+    "id": "s23_uncle_old_house_001",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "门框上有木刺，扎了我一下。",
+      "屋里比外头还黑。"
+    ],
+    "next": "s23_uncle_old_house_002",
+    "hotspots": true
+  },
+  {
+    "id": "s23_uncle_old_house_002",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "一股酒味，从床底下出来的。"
+    ],
+    "next": "s23_uncle_old_house_003"
+  },
+  {
+    "id": "s23_uncle_old_house_003",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "我趴下去，摸到一排瓶子。",
+      "玻璃的，凉的。"
+    ],
+    "next": "s23_uncle_old_house_004"
+  },
+  {
+    "id": "s23_uncle_old_house_004",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "blank",
+    "lines": [
+      "我数了数，八个。"
+    ],
+    "next": "s23_uncle_old_house_005",
+    "note": "**家满的计量方式**：数东西。Ch.1「墙上五个影子。我数了两遍。」／Ch.5「我一共叠了七件。」／这里「我数了数，八个。」——数目是他的语言。"
+  },
+  {
+    "id": "s23_uncle_old_house_005",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "最后一个还剩一点底。",
+      "瓶口没盖，酒味早就跑光了。"
+    ],
+    "next": "s23_uncle_old_house_006",
+    "note": "与 `items.json` 的 `item_empty_wine_bottle` 原文对齐（「最后一个还剩一点底，瓶口没盖，酒味早就跑光了」）。"
+  },
+  {
+    "id": "s23_uncle_old_house_006",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "炕桌上有个搪瓷缸子，缸底一圈茶锈。"
+    ],
+    "next": "s23_uncle_old_house_007"
+  },
+  {
+    "id": "s23_uncle_old_house_007",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "炕桌上有个相框，玻璃上裂了一道。",
+      "黑的，什么也看不见。"
+    ],
+    "next": "s23_uncle_old_house_008",
+    "note": "**梦里太黑，照片看不见**——所以照片留到 s25 天亮后、在现实里揭晓。这是本章「梦先给形状、现实再给脸」的核心手法。"
+  },
+  {
+    "id": "s23_uncle_old_house_008",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "我把相框抱起来，脸贴上去。",
+      "还是黑的。"
+    ],
+    "next": "s23_uncle_old_house_009"
+  },
+  {
+    "id": "s23_uncle_old_house_009",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "外头有一点光，从门缝进来。",
+      "光里全是灰。"
+    ],
+    "next": "s23_uncle_old_house_010"
+  },
+  {
+    "id": "s23_uncle_old_house_010",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "那个孩子站在门口。",
+      "他不进来。"
+    ],
+    "present": [
+      {
+        "role": "shian",
+        "mood": "firm"
+      }
+    ],
+    "next": "s23_uncle_old_house_011"
+  },
+  {
+    "id": "s23_uncle_old_house_011",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "他冲我抬了一下下巴。",
+      "意思是跟我走。"
+    ],
+    "next": "s24_graveyard_001",
+    "note": "**全章他一句话都没说**，只用下巴、手势和方向。原著：「小伙子也没说啥，只是示意家满跟着他走。」"
+  },
+  {
+    "id": "s24_graveyard_001",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "出了屋，他往坡上走。",
+      "坡上是麦地，麦苗刚过脚踝。"
+    ],
+    "next": "s24_graveyard_002",
+    "note": "章节卡 oneLine 落地：「梦里那个孩子满身尘土，领他上了土坡。」——「土坡」＝这里。全章只在这一屏把坡说成坡，别处都不说。"
+  },
+  {
+    "id": "s24_graveyard_002",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "坡头上有一个土堆。",
+      "堆上的草没割过。"
+    ],
+    "next": "s24_graveyard_003",
+    "note": "**世安的土堆**（Ch.2 立的：田边小土堆，葬于世安）。正文不写是谁的——只写「一个土堆」「草没割过」。"
+  },
+  {
+    "id": "s24_graveyard_003",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "土堆旁边有一座新坟。",
+      "坟是新的，土还没压实。"
+    ],
+    "next": "s24_graveyard_004"
+  },
+  {
+    "id": "s24_graveyard_004",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "grief",
+    "lines": [
+      "这个坟我知道。",
+      "这是大舅的。"
+    ],
+    "next": "s24_graveyard_005"
+  },
+  {
+    "id": "s24_graveyard_005",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "我在坟边蹲下。",
+      "坟边有草，长得很低。"
+    ],
+    "next": "s24_graveyard_006"
+  },
+  {
+    "id": "s24_graveyard_006",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "草中间开着几朵小白花。",
+      "我数了数，五朵。"
+    ],
+    "next": "s24_graveyard_007",
+    "note": "**小白花第一次出现**（梦里的版本）。荠菜花贴地皮开小白花（基准 §5）。Ch.7 结尾的坟边白花由这一屏起头。"
+  },
+  {
+    "id": "s24_graveyard_007",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "我伸手捏了一块土。",
+      "捏一下就散。"
+    ],
+    "next": "s24_graveyard_008"
+  },
+  {
+    "id": "s24_graveyard_008",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "土里混着草根，和一粒没发芽的种子。",
+      "土是黑的，比地里的黑。"
+    ],
+    "next": "s24_graveyard_009",
+    "note": "与 `items.json` 的 `item_grave_clod` 原文对齐。**梦里的土不授予物证**——物证在 s26 现实里真捏到才进记忆册（全章四件物证统一在现实授予）。"
+  },
+  {
+    "id": "s24_graveyard_009",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "那孩子站在我身后。",
+      "他看着我把手插进土里。"
+    ],
+    "present": [
+      {
+        "role": "shian",
+        "mood": "grief"
+      }
+    ],
+    "next": "s24_graveyard_010"
+  },
+  {
+    "id": "s24_graveyard_010",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "风从坡那边过来。",
+      "麦苗倒下去一片，又起来。"
+    ],
+    "next": "s24_graveyard_011"
+  },
+  {
+    "id": "s24_graveyard_011",
+    "chapter": "ch06",
+    "scene": "s24_graveyard",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "grief",
+    "lines": [
+      "他伸手推了一下我的后背。",
+      "我往前一栽，醒了。"
+    ],
+    "next": "s25_empty_house_dawn_001"
+  },
+  {
+    "id": "s25_empty_house_dawn_001",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "我从床上坐起来，满身是汗。",
+      "原来只是梦。",
+      "阳光透进屋里，天气很好。"
+    ],
+    "next": "s25_empty_house_dawn_002",
+    "note": "原著原句照搬：「突然他从床上坐起，满脸都是汗水，原来只是梦。阳光透进屋里，天气很好。」**梦与醒之间不给过渡镜头。**"
+  },
+  {
+    "id": "s25_empty_house_dawn_002",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "我坐在床沿上喘了一会儿。",
+      "手心有一道红印，像木刺扎的。"
+    ],
+    "next": "s25_empty_house_dawn_003",
+    "note": "**梦的物理痕迹**：手心的红印对应 s22 door 变体的「木刺」。醒了还留着——这一屏代替任何「这是不是真的」的解释。"
+  },
+  {
+    "id": "s25_empty_house_dawn_003",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "我去了大舅那间屋。",
+      "就在院子西头，门上挂着锁，锁是开的。"
+    ],
+    "next": "s25_empty_house_dawn_004"
+  },
+  {
+    "id": "s25_empty_house_dawn_004",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "屋里一股酒味，呛了我一下。",
+      "和梦里的一样。"
+    ],
+    "next": "s25_empty_house_dawn_005"
+  },
+  {
+    "id": "s25_empty_house_dawn_005",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "床底下有一排瓶子，玻璃的，凉的。",
+      "我掏出来数了数，八个。",
+      "最后一个还剩一点底，瓶口没盖，酒味早就跑光了。"
+    ],
+    "grants": [
+      "item_empty_wine_bottle"
+    ],
+    "next": "s25_empty_house_dawn_006",
+    "note": "**物证①空酒瓶**（现实授予）。梦里的形状在这里对上：一样是八个，一样是最后一个还剩一点底。"
+  },
+  {
+    "id": "s25_empty_house_dawn_006",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "炕桌上有个相框，玻璃上裂了一道。",
+      "照片里三个人站在地头。",
+      "我妈站在边上，那个男人抱着我。"
+    ],
+    "grants": [
+      "item_old_portrait"
+    ],
+    "next": "s25_empty_house_dawn_007",
+    "note": "**物证②旧照片**（现实授予）。与 `items.json` 原文对齐：「照片里三个人站在地头，最小的那个被抱着。」年份被胶布粘住（见下一屏），所以**正文永远不说这是哪一年**。"
+  },
+  {
+    "id": "s25_empty_house_dawn_007",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "grief",
+    "lines": [
+      "照片上我妈梳着辫子。",
+      "梦里那个女人，梳的就是这种辫子。",
+      "照片上那个男人抱的是我。"
+    ],
+    "next": "s25_empty_house_dawn_008",
+    "note": "**全章的扣子在这里扣上**：辫子对上梦里那个女人（白华），抱着孩子的那个人是抱过他的大舅。**正文只给两个事实的并置，不给一个结论**——「那是我妈」「那是我大舅」这两句一个字都不写，读者自己接。"
+  },
+  {
+    "id": "s25_empty_house_dawn_008",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "地我租出去了，签了三年的字。",
+      "房我没卖。",
+      "宅基地买不了，我留着。"
+    ],
+    "next": "s25_empty_house_dawn_009",
+    "note": "原著：「家满把地租了出去，房子也没卖。他想起来宅基地买不了，就留着空房子了。」**从 s19 的「我回来卖房，卖地」到这一屏的改变，一个字的理由都不给**——不解释，是全章最克制的一处。"
+  },
+  {
+    "id": "s25_empty_house_dawn_009",
+    "chapter": "ch06",
+    "scene": "s25_empty_house_dawn",
+    "type": "narrative",
+    "lines": [
+      "我锁上门，往村口走。"
+    ],
+    "next": "s26_village_001"
+  },
+  {
+    "id": "s26_village_001",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "村口那棵老槐树下坐着两个人。",
+      "井边有人在打水。"
+    ],
+    "next": "s26_village_002",
+    "note": "回扣 s20 `_004` 的老槐树——梦里走过的路，天亮后又走一遍。同一棵树，两个时间。"
+  },
+  {
+    "id": "s26_village_002",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我过去问了个老人。",
+      "我说：我大舅年轻时候，是不是出过什么事。"
+    ],
+    "next": "s26_village_003"
+  },
+  {
+    "id": "s26_village_003",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "老人看了我一眼。",
+      "他说：他年轻时候出过事。",
+      "说完他去挑水了。"
+    ],
+    "next": "s26_village_004",
+    "note": "B11 的引子（决策节点原文：「他年轻时候出过事。」老人这么说过。就这一句，再没有下文。）**老人只说一句就走**——全章不给第二个人补充、不给第二种说法。\n\n**剪影人物不作为说话人**（R7 7.7：说话人必须是立绘角色）——老人没有立绘，所以他的台词走客观镜头写，和 Ch.3 的野孩子头领同一条规矩。"
+  },
+  {
+    "id": "s26_village_004",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "我站在井边，半天没动。",
+      "水桶碰着井壁，响了一下。"
+    ],
+    "next": "B11"
+  },
+  {
+    "id": "s26_village_after_B11",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "grief",
+    "lines": [
+      "那只手。",
+      "梦里从门里冲出来的那只手。",
+      "指节粗，虎口有一道旧疤。",
+      "我认得那只手。"
+    ],
+    "variants": {
+      "M11": {
+        "hand": [
+          "那只手。",
+          "梦里从门里冲出来的那只手。",
+          "指节粗，虎口有一道旧疤。",
+          "我认得那只手。"
+        ],
+        "lamp": [
+          "那盏灯。",
+          "手电的光圈只有一圈，照到哪儿哪儿才有东西。",
+          "圈外头全黑。我一直站在圈外头。"
+        ],
+        "year": [
+          "那年。",
+          "我大舅还没开始喝酒，头发还是黑的。",
+          "那一年他还在村里。"
+        ]
+      }
+    },
+    "next": "s26_village_005",
+    "note": "B11 的续接节点。**M11 三分支必须齐**（R14）。三条是三个不同的记忆对象（承语感基准 §4 的 B01 写法）：手／光圈／年份。**只有「那只手」这一支点出「我认得」**——那是全章唯一一次把梦里的男人接到大舅身上；另两支给的是别的东西，不重复。兜底 lines ＝ hand 版。"
+  },
+  {
+    "id": "s26_village_005",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "老人从兜里掏出一个旧信封，递给我。",
+      "他说：撒下去，明年就有了，不用人管。"
+    ],
+    "grants": [
+      "item_shepherd_seed"
+    ],
+    "next": "s26_village_006",
+    "note": "**物证④荠菜种子**。与 `items.json` 原文对齐（「撒下去，明年就有了，不用人管」）。种子＝荠菜（基准 §5：贴地皮生长、抽薹开白色小花）——全作的题眼在这一枚小小的种子身上。\n\n剪影人物不作为说话人（R7 7.7），老人的话走客观镜头写。"
+  },
+  {
+    "id": "s26_village_006",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "我又去大舅的坟那里看了看。"
+    ],
+    "next": "s26_village_007",
+    "note": "原著原句照搬。"
+  },
+  {
+    "id": "s26_village_007",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "坟边长着几朵小白花。",
+      "风一吹，晃了两下。"
+    ],
+    "next": "s26_village_008",
+    "note": "梦里的五朵 → 现实里的「几朵」。**数字对不上是故意的**：梦里数得清，醒着数不清。"
+  },
+  {
+    "id": "s26_village_008",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "我蹲下去，捏了一块土。",
+      "捏一下就散，里面混着草根，和一粒没发芽的种子。",
+      "土是黑的，比地里的黑。"
+    ],
+    "grants": [
+      "item_grave_clod"
+    ],
+    "next": "ch06_end",
+    "note": "**物证③坟边土块**（现实授予）。梦里的那一块（s24 `_007`–`_008`）只是预告；这一块才是真捏在手里的。土里那粒没发芽的种子＝荠菜种子没长出来——**「不用人管」和「没发芽」是同一种东西**。"
+  },
+  {
+    "id": "ch06_end",
+    "chapter": "ch06",
+    "scene": "s26_village",
+    "type": "chapterEnd",
+    "lines": [
+      "我把那封信放进口袋。",
+      "小白花我没摘。",
+      "我走回空屋，把门关上。",
+      "门轴响了一声。"
+    ],
+    "note": "章末。**用门轴那一声把全章合上**——与 s19 `_008` 开门那声原样对上：进来是那一声，出去还是那一声，中间这一夜是别人的。中间两句是「我把那封信放进口袋」「小白花我没摘」：原著最重的那句是「小白花也没人摘了」，我们不抢它的位置，只留一个「没摘」。**本屏不说破任何事**——大舅是谁、那个男人是谁、母亲那一夜在不在，全部留给 Ch.7。"
+  },
+  {
+    "id": "puzzle_p6_torch",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "手电搁在门槛上，还亮着。",
+      "光柱里有灰在动。"
+    ],
+    "next": "s20_village_entrance_001",
+    "setPuzzles": {
+      "p6": 1
+    }
+  },
+  {
+    "id": "puzzle_p6_stone",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "那块石头还压在原地。",
+      "棱角磨圆了。"
+    ],
+    "next": "s20_village_entrance_001",
+    "setPuzzles": {
+      "p6": 2
+    }
+  },
+  {
+    "id": "puzzle_p6_door",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "门是开的。",
+      "里头黑着，我没进去。"
+    ],
+    "next": "s23_uncle_old_house_011",
+    "setPuzzles": {
+      "p6": 3
+    }
+  },
+  {
+    "id": "puzzle_p6_nothing_20",
+    "chapter": "ch06",
+    "scene": "s20_village_entrance",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "还是那几样。",
+      "没有新东西。"
+    ],
+    "next": "s20_village_entrance_001"
+  },
+  {
+    "id": "puzzle_p6_nothing_22",
+    "chapter": "ch06",
+    "scene": "s22_dream_blood",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "那片血渍在，没别的。"
+    ],
+    "next": "s22_dream_blood_001"
+  },
+  {
+    "id": "puzzle_p6_nothing_23",
+    "chapter": "ch06",
+    "scene": "s23_uncle_old_house",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "屋里就这些了。"
+    ],
+    "next": "s23_uncle_old_house_001"
+  }
+]

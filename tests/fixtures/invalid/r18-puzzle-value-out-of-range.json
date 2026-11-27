@@ -1,0 +1,10 @@
+{
+  "name": "r18-puzzle-value-out-of-range",
+  "rule": "R18",
+  "expect": "error",
+  "why": "p2 只有 0–4 五档（撒肥/挑水/浇水/踩垄四步）。写成 5 的话，玩家把四步排对之后进度到不了 5，解谜永远判不完成，而画面上没有任何异常。",
+  "mutate": [
+    { "path": "nodes.0.setPuzzles", "value": { "p2": 5 } }
+  ],
+  "messageIncludes": "p2"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tianye.local/schema/dossiers.schema.json",
+  "title": "人物档案表 data/dossiers.json",
+  "$comment": "9 份人物档案。解锁靠章节：state.readChapters 里出现某一章，就解锁该档案里对应章的那一段。累积式显示——玩家看到所有已解锁段落，不是只显示最后一段。Schema 只管形状；『characterIds 要对得上 characters.json、portrait 要对得上 manifest.portraits、items 要对得上 items.json、stages 的章不能重复且要递增』这些跨文件一致性交给 tools/validate.ts 的新规则 R17。",
+  "type": "object",
+  "required": ["dossiers"],
+  "additionalProperties": false,
+  "properties": {
+    "_comment": { "type": "string" },
+    "_rules": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "dossiers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "called", "tag", "characterIds", "portrait", "items", "stages"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "https://tianye.local/schema/_defs.json#/definitions/dossierId" },
+          "name": { "type": "string", "minLength": 1, "maxLength": 12 },
+          "called": { "type": "string", "minLength": 1, "maxLength": 12 },
+          "tag": { "type": "string", "minLength": 1, "maxLength": 12 },
+          "characterIds": {
+            "description": "对应 data/characters.json 的角色 id。姥姥姥爷这种一人一页合写的写两个。",
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 32 }
+          },
+          "portrait": {
+            "description": "data/manifest.json 的 portraits 键；null = 剪影人物，页面放墨影占位。",
+            "type": ["string", "null"],
+            "minLength": 1,
+            "maxLength": 32
+          },
+          "items": {
+            "description": "与这个人相关的物证（交叉引用，可跨档案重复）。允许为空数组。",
+            "type": "array",
+            "maxItems": 24,
+            "uniqueItems": true,
+            "items": { "$ref": "https://tianye.local/schema/_defs.json#/definitions/itemId" }
+          },
+          "stages": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 6,
+            "items": {
+              "type": "object",
+              "required": ["chapter", "lines"],
+              "additionalProperties": false,
+              "properties": {
+                "chapter": { "$ref": "https://tianye.local/schema/_defs.json#/definitions/chapterId" },
+                "lines": { "$ref": "https://tianye.local/schema/_defs.json#/definitions/lines" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

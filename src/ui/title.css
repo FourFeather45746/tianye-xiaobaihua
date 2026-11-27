@@ -1,0 +1,338 @@
+﻿/**
+ * 标题与结局图鉴的样式（T10-10）。
+ *
+ * 三条自我约束：
+ * 1. 只用 theme.css 的令牌，不写死颜色（改主题时标题要跟着变）；
+ * 2. 标题不新增图层：它挂在 #overlay 里，底下的宣纸是 Phaser 画的；
+ * 3. 竖排书名用 writing-mode，不用 br 硬折行——换文案时不该重新排版。
+ */
+
+/* ---------------------------------------------------------------- *
+ * 屏幕切换：标题态藏 HUD 按钮，游戏态藏标题
+ * ---------------------------------------------------------------- */
+#ui[data-screen='title'] .settings-open,
+#ui[data-screen='title'] .memory-open,
+#ui[data-screen='title'] .history-open {
+  display: none;
+}
+
+/* ---------------------------------------------------------------- *
+ * 标题
+ * ---------------------------------------------------------------- */
+.title {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 6vh, 64px);
+  z-index: var(--z-title);
+}
+
+.title[data-state='shown'] {
+  display: flex;
+}
+
+/* 92% 的宣纸罩：让 Phaser 那边的纸纹从底下透上来，零资源 */
+.title__paper {
+  position: absolute;
+  inset: 0;
+  background: var(--paper-0, #f2efe6);
+  opacity: 0.92;
+  pointer-events: none;
+}
+
+.title__body {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-4, 16px);
+}
+
+.title__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3, 12px);
+}
+
+.title__title {
+  margin: 0;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: var(--font-serif, 'Songti SC', serif);
+  /*
+   * 竖排书名的字号必须同时看宽度和高度：只按 vw 算，横屏手机 / 768 高的笔记本上
+   * 八行字会顶出视口（实测 640×780 时顶部被裁 21px）。min(vw, vh) 是这一行字的安全上限。
+   */
+  font-size: clamp(24px, min(4.2vw, 4vh), 46px);
+  letter-spacing: 0.16em;
+  line-height: 1.1;
+  color: var(--fg, #2c2b28);
+  font-weight: 500;
+}
+
+.title__subtitle {
+  margin: 0;
+  font-size: var(--fs-sm, 14px);
+  letter-spacing: 0.3em;
+  color: var(--fg-mute, #6b6862);
+}
+
+.title__seal {
+  width: 40px;
+  height: 40px;
+  margin-top: 2px;
+  border-radius: 3px;
+  background: var(--seal, #9b3b2f);
+  opacity: 0.86;
+}
+
+.title__seal[data-asset='image'] {
+  background: transparent;
+}
+
+.title__seal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* ---------------------------------------------------------------- *
+ * 菜单：五条，左边一根细线，选中项一道朱红
+ * ---------------------------------------------------------------- */
+.title__menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.title__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 9px var(--sp-5, 20px);
+  border: 0;
+  border-left: 2px solid transparent;
+  background: transparent;
+  color: var(--fg, #2c2b28);
+  font-family: inherit;
+  font-size: var(--fs-md, 16px);
+  letter-spacing: 0.12em;
+  text-align: center;
+  cursor: pointer;
+  transition: color var(--dur-1, 160ms) var(--ease-out, ease),
+    border-color var(--dur-1, 160ms) var(--ease-out, ease);
+}
+
+.title__item[data-active='true'],
+.title__item:hover:not([data-disabled='true']),
+.title__item:focus-visible {
+  border-left-color: var(--seal, #9b3b2f);
+  color: var(--seal, #9b3b2f);
+  outline: none;
+}
+
+.title__item[data-disabled='true'] {
+  color: var(--fg-faint, #a9a49a);
+  cursor: default;
+}
+
+.title__item-hint {
+  font-size: var(--fs-xs, 12px);
+  letter-spacing: 0.06em;
+  color: var(--fg-faint, #a9a49a);
+}
+
+/* ---------------------------------------------------------------- *
+ * 结局图鉴：没解锁的只有名字，summary 位置真的空着
+ * ---------------------------------------------------------------- */
+.gallery {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-modal-top);
+  background: rgb(44 43 40 / 26%);
+}
+
+.gallery[data-state='shown'] {
+  display: flex;
+}
+
+.gallery__sheet {
+  width: min(860px, 88vw);
+  max-height: 82vh;
+  overflow: auto;
+  padding: var(--sp-6, 32px);
+  background: var(--paper-1, #f7f4ec);
+  border: 1px solid var(--line, #ddd8cc);
+  box-shadow: 0 24px 60px rgb(44 43 40 / 18%);
+}
+
+.gallery__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--sp-4, 16px);
+}
+
+.gallery__title {
+  margin: 0;
+  font-family: var(--font-serif, 'Songti SC', serif);
+  font-size: var(--fs-lg, 20px);
+  letter-spacing: 0.18em;
+  color: var(--fg, #2c2b28);
+}
+
+.gallery__close {
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--fs-sm, 14px);
+  color: var(--fg-mute, #6b6862);
+  cursor: pointer;
+}
+
+.gallery__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-4, 16px);
+}
+
+.gallery__item {
+  min-height: 92px;
+  padding: var(--sp-4, 16px);
+  background: var(--paper-0, #f2efe6);
+  border: 1px solid var(--line, #ddd8cc);
+}
+
+.gallery__item[data-locked='true'] {
+  background: var(--paper-1, #f7f4ec);
+}
+
+.gallery__name {
+  margin: 0 0 6px;
+  font-family: var(--font-serif, 'Songti SC', serif);
+  font-size: var(--fs-md, 16px);
+  letter-spacing: 0.14em;
+  color: var(--fg, #2c2b28);
+}
+
+.gallery__item[data-locked='true'] .gallery__name {
+  color: var(--fg-mute, #6b6862);
+}
+
+.gallery__summary {
+  margin: 0;
+  min-height: 1.6em;
+  font-size: var(--fs-sm, 14px);
+  line-height: 1.7;
+  color: var(--fg-mute, #6b6862);
+}
+
+.gallery__tag {
+  margin: 6px 0 0;
+  font-size: var(--fs-xs, 12px);
+  letter-spacing: 0.14em;
+  color: var(--seal, #9b3b2f);
+}
+
+.gallery__count {
+  margin: var(--sp-4, 16px) 0 0;
+  font-size: var(--fs-xs, 12px);
+  letter-spacing: 0.1em;
+  color: var(--fg-faint, #a9a49a);
+  text-align: right;
+}
+
+@media (max-width: 720px) {
+  .gallery__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /*
+   * 窄屏改横排：竖排八个字在 375px 宽的手机上只能排成一条竖线，
+   * 占满整屏高度、还和菜单抢位置。横排 + 居中是手机上的正解。
+   * 注意：**不要在这里给 .title__body 加 margin-bottom**——flex 居中的容器里加下边距
+   * 会把整组内容往上顶，书名与印章反而被裁出视口（这一条踩过）。
+   */
+  .title__title {
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    letter-spacing: 0.1em;
+    font-size: clamp(22px, 7vw, 34px);
+  }
+
+  .title__subtitle {
+    letter-spacing: 0.22em;
+  }
+
+  .title {
+    gap: clamp(20px, 4vh, 36px);
+  }
+}
+
+/* ---------------------------------------------------------------- *
+ * 设置里的存档分区（T10-6）
+ * ---------------------------------------------------------------- */
+.settings__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2, 8px);
+}
+
+.settings__action {
+  padding: 7px var(--sp-4, 16px);
+  border: 1px solid var(--line, #ddd8cc);
+  background: var(--paper-0, #f2efe6);
+  color: var(--fg, #2c2b28);
+  font-family: inherit;
+  font-size: var(--fs-sm, 14px);
+  letter-spacing: 0.1em;
+  cursor: pointer;
+}
+
+.settings__action:hover:not(:disabled),
+.settings__action:focus-visible {
+  border-color: var(--seal, #9b3b2f);
+  color: var(--seal, #9b3b2f);
+  outline: none;
+}
+
+.settings__action:disabled {
+  color: var(--fg-faint, #a9a49a);
+  cursor: default;
+}
+
+/* ---------------------------------------------------------------- *
+ * 版本行
+ *
+ * 玩家报 bug 时第一句该问的是「你玩的哪个版本」。
+ * 这一行放标题页右下角：小、淡、不吃点击，不跟书名抢视觉重心。
+ * 用绝对定位，别进 flex 流 —— 进流会把居中的那组内容往下顶。
+ * ---------------------------------------------------------------- */
+.title__version {
+  position: absolute;
+  right: var(--sp-4, 16px);
+  bottom: var(--sp-3, 12px);
+  font-size: var(--fs-xs, 11px);
+  letter-spacing: 0.14em;
+  color: var(--fg-faint, #a9a49a);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* 窄屏：版本行往里收一点，别贴到圆角/刘海边上 */
+@media (max-width: 720px) {
+  .title__version {
+    right: calc(var(--sp-3, 12px) + var(--safe-right, 0px));
+    bottom: calc(var(--sp-2, 8px) + var(--safe-bottom, 0px));
+  }
+}

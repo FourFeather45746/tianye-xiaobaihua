@@ -1,0 +1,308 @@
+{
+  "_comment": "9 份人物档案。解锁机制 = 章节：state.readChapters 里出现某一章，就解锁该档案里对应章的那一段。玩家看到的是**所有已解锁段落**（累积式，像一页越写越厚的笔记），不是只显示最后一段。stages[0].chapter 即档案首次解锁的章节。portrait 为 null = 剪影人物（野孩子头领、归乡的司机），页面上放一块墨影占位，不出立绘。文本守《语感基准 v1》：单行 ≤ 40 字、每段 ≤ 140 字、禁用词 0 命中、不解释情绪与因果、不出现阿拉伯数字年份。",
+  "_rules": [
+    "characterIds 必须逐字对上 data/characters.json 的 id；portrait 必须对上 data/manifest.json 的 portraits 键",
+    "stages[].chapter 必须是合法章 id；同一份档案的 stages 按章序排列，不允许重复章",
+    "items 里列的是与这个人相关的物证（交叉引用，可跨档案重复）；允许为空数组 —— 第九份档案就是空的",
+    "档案文本不解释因果、不给证据链：第九份只转述村里人说的话，不给名字、不给血缘、不给死状"
+  ],
+  "dossiers": [
+    {
+      "id": "dossier_jiaman",
+      "name": "张家满",
+      "called": "家满",
+      "tag": "回村的人",
+      "characterIds": ["jiaman", "jiaman_11"],
+      "portrait": "jiaman",
+      "items": ["item_shepherd_seed", "item_lease_contract", "item_grave_clod", "item_empty_bowl"],
+      "stages": [
+        {
+          "chapter": "ch05",
+          "lines": [
+            "十一岁那年在城里念书。",
+            "中秋前两天，他坐大舅的车回村。",
+            "母亲坐在副驾，他在后座。"
+          ]
+        },
+        {
+          "chapter": "ch06",
+          "lines": [
+            "他考上大学就走了，村里少回来。",
+            "再回来时，房子空了，地撂下了。"
+          ]
+        },
+        {
+          "chapter": "ch07",
+          "lines": [
+            "三亩地租出去，一亩一年三百。",
+            "他蹲在坟边，把脚边的土按了按。",
+            "手上沾了一层。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_shiping",
+      "name": "世平",
+      "called": "大哥",
+      "tag": "大舅",
+      "characterIds": ["shiping", "shiping_2018"],
+      "portrait": "shiping",
+      "items": [
+        "item_empty_wine_bottle",
+        "item_small_mound",
+        "item_faded_photo",
+        "item_hand_torch",
+        "item_stone_edge",
+        "item_old_portrait",
+        "item_older_bro_hand",
+        "item_distant_siren"
+      ],
+      "stages": [
+        {
+          "chapter": "ch01",
+          "lines": [
+            "大哥挑着水桶从地头过来。",
+            "一句话没说，把扁担靠在了垄上。",
+            "歇下来也不坐，就蹲着抽烟。"
+          ]
+        },
+        {
+          "chapter": "ch04",
+          "lines": [
+            "那一夜他去了地那头。",
+            "有人喊了一声。",
+            "拳头落下去的时候，他没数。"
+          ]
+        },
+        {
+          "chapter": "ch05",
+          "lines": [
+            "车是他那辆旧的，挡风玻璃上有一条裂纹。",
+            "油门踩得很轻。",
+            "那一段路，车越开越快。"
+          ]
+        },
+        {
+          "chapter": "ch07",
+          "lines": [
+            "他抱着小土堆躺下的。",
+            "坟就在那个土堆旁边。",
+            "床底下一排空瓶子，八个。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_baihua",
+      "name": "白华",
+      "called": "二姐",
+      "tag": "母亲",
+      "characterIds": ["baihua", "baihua_2018"],
+      "portrait": "baihua_2018",
+      "items": ["item_mothers_scarf", "item_lantern", "item_old_portrait"],
+      "stages": [
+        {
+          "chapter": "ch01",
+          "lines": [
+            "排行老二，念到初中就帮着干活。",
+            "草绳往腰上一别，两手一扯。",
+            "白华的手是读书的手。她一边说，一边自己也拔草。"
+          ]
+        },
+        {
+          "chapter": "ch04",
+          "lines": [
+            "那一夜她在回来的路上。",
+            "有人拦在路边。",
+            "她哥来了。"
+          ]
+        },
+        {
+          "chapter": "ch05",
+          "lines": [
+            "上车前她摸了一下口袋。",
+            "确认糖还在。",
+            "围巾从包里拿出来，围在脖子上。"
+          ]
+        },
+        {
+          "chapter": "ch07",
+          "lines": [
+            "灯笼还挂在阳台上，没点过。",
+            "她说过等回来再点。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_shian",
+      "name": "世安",
+      "called": "三弟",
+      "tag": "三舅",
+      "characterIds": ["shian", "shian_child"],
+      "portrait": "shian",
+      "items": ["item_corn_stalk", "item_cracked_soil", "item_small_mound", "item_shoulder_pole"],
+      "stages": [
+        {
+          "chapter": "ch01",
+          "lines": [
+            "家里排行老三。",
+            "哥哥姐姐下地，他就在垄沟边蹲着。",
+            "扁担压上肩的那一下，吱呀一声。"
+          ]
+        },
+        {
+          "chapter": "ch02",
+          "lines": [
+            "那年春天地旱得很。",
+            "他在后面浇水，腰一直就不起来。",
+            "他们把他埋在田边。土是新翻的。"
+          ]
+        },
+        {
+          "chapter": "ch06",
+          "lines": [
+            "那天夜里，有个孩子来敲门。",
+            "一句话不说，只用手势。",
+            "他领着他上了一道土坡。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_shiyi",
+      "name": "世遗",
+      "called": "世遗",
+      "tag": "村里人",
+      "characterIds": ["shiyi", "shiyi_young"],
+      "portrait": "shiyi",
+      "items": [
+        "item_half_basket_eggs",
+        "item_old_mans_pipe",
+        "item_torn_textbook",
+        "item_one_shoe",
+        "item_egg_shoulder_pole",
+        "item_stone_edge"
+      ],
+      "stages": [
+        {
+          "chapter": "ch03",
+          "lines": [
+            "名字不是爹娘起的，是老头起的。",
+            "他娘生他的时候没了，他爹当夜就走了。",
+            "六岁去大集卖土鸡蛋。",
+            "有一回发烧，老头没带他去大夫那儿。"
+          ]
+        },
+        {
+          "chapter": "ch04",
+          "lines": [
+            "那一夜他出门，手电拿在手里。",
+            "他倒下去，后脑磕在石头棱角上。",
+            "血渗进土里，黑了一片。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_oldman",
+      "name": "养父",
+      "called": "老头",
+      "tag": "养父",
+      "characterIds": ["oldman"],
+      "portrait": "oldman",
+      "items": ["item_old_mans_pipe", "item_egg_shoulder_pole", "item_half_basket_eggs"],
+      "stages": [
+        {
+          "chapter": "ch03",
+          "lines": [
+            "一辈子守两亩地，四十年。",
+            "烟锅里的灰从来不倒干净。",
+            "他不抽的时候，攥着烟杆。",
+            "他说：你是我儿子。"
+          ]
+        },
+        {
+          "chapter": "ch04",
+          "lines": [
+            "老头死在一个冬天。",
+            "锄靠在门后，柄上裂了一道。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_grandparents",
+      "name": "姥姥姥爷",
+      "called": "姥姥 · 姥爷",
+      "tag": "长辈",
+      "characterIds": ["grandma", "grandpa"],
+      "portrait": "grandma",
+      "items": ["item_faded_photo", "item_shepherd_purse", "item_fertilizer_bag"],
+      "stages": [
+        {
+          "chapter": "ch01",
+          "lines": [
+            "姥姥洗衣裳，讲的都是吃和天。",
+            "药瓶藏在柜子最上层。",
+            "姥爷不常说话。"
+          ]
+        },
+        {
+          "chapter": "ch06",
+          "lines": [
+            "这几年，两个先后都没了。",
+            "屋里的灯一盏一盏少了。"
+          ]
+        },
+        {
+          "chapter": "ch07",
+          "lines": [
+            "地是他们的，三亩。",
+            "现在租出去了，一亩一年三百。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_wild_kid_leader",
+      "name": "野孩子头领",
+      "called": "领头的",
+      "tag": "村里人",
+      "characterIds": ["wild_kid_leader"],
+      "portrait": null,
+      "items": ["item_half_basket_eggs"],
+      "stages": [
+        {
+          "chapter": "ch03",
+          "lines": [
+            "一群野孩子，个头都高他半头。",
+            "「你爹妈都没了，你给那操蛋老头卖什么命？」",
+            "「我有爹娘啊。」",
+            "「你真是傻子啊哈哈哈。」"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dossier_driver",
+      "name": "归乡的司机",
+      "called": "听来的",
+      "tag": "本村的",
+      "characterIds": ["driver"],
+      "portrait": null,
+      "items": [],
+      "stages": [
+        {
+          "chapter": "ch07",
+          "lines": [
+            "村里人说，那年还有一辆车。",
+            "车上的人是本村的，在外头飘了几十年。",
+            "回来找儿子。也没活过来。"
+          ]
+        }
+      ]
+    }
+  ]
+}

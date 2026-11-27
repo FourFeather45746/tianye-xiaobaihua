@@ -1,0 +1,173 @@
+{
+  "_comment": "24 件物证。顺序按章节（Ch1 4 / Ch2 3 / Ch3 4 / Ch4 5 / Ch5 2 / Ch6 4 / Ch7 2），与 data/script/chapters.json 的 items 数组一一对应。name/year 取自任务书 §4.3 权威表；text 是 T2 占位文案，由编剧在 P1 阶段替换（长度已按 ≤140 字校验过）。",
+  "items": [
+    {
+      "id": "item_shepherd_purse",
+      "name": "荠菜花",
+      "year": 1985,
+      "text": "只有一朵，长在地头上。母亲把它别在门框边，说明年还会开。后来门框朽了，花还在。",
+      "icon": "icon_shepherd_purse"
+    },
+    {
+      "id": "item_shoulder_pole",
+      "name": "扁担",
+      "year": 1985,
+      "text": "枣木的，中间被肩膀磨出一道浅槽。父亲挑水，大哥挑煤，最后是它挑着两个人。",
+      "icon": "icon_shoulder_pole"
+    },
+    {
+      "id": "item_fertilizer_bag",
+      "name": "化肥袋",
+      "year": 1985,
+      "text": "印着红字，早就空了。母亲把它裁开，垫在面缸底下——袋子上的字朝下，谁也看不见。",
+      "icon": "icon_fertilizer_bag"
+    },
+    {
+      "id": "item_faded_photo",
+      "name": "褪色全家福",
+      "year": 1985,
+      "text": "五个人挤在门框里，最小的那个闭着眼。背面写着一个没写完的年份，笔迹被水洇开了。",
+      "icon": "icon_faded_photo"
+    },
+    {
+      "id": "item_cracked_soil",
+      "name": "龟裂土块",
+      "year": 1990,
+      "text": "干得能立起来。掰开，里面还是干的。水浇下去，顺着裂缝跑得无影无踪。",
+      "icon": "icon_cracked_soil"
+    },
+    {
+      "id": "item_older_bro_hand",
+      "name": "大哥的手",
+      "year": 1990,
+      "text": "裂着口子，指甲缝里全是泥，掌心的茧硬得像块皮。他从来不肯把手伸出来给人看。",
+      "icon": "icon_older_bro_hand"
+    },
+    {
+      "id": "item_small_mound",
+      "name": "小土堆",
+      "year": 1990,
+      "text": "没有碑。土是新翻的，上面压着石头，怕被狗刨开。第二年草长满了，看不出是新的。",
+      "icon": "icon_small_mound"
+    },
+    {
+      "id": "item_half_basket_eggs",
+      "name": "半筐鸡蛋",
+      "year": 1969,
+      "text": "六个。摔碎的那两个，蛋黄渗进筐底的草里，一路走一路滴。他没敢回头去捡。",
+      "icon": "icon_half_basket_eggs"
+    },
+    {
+      "id": "item_old_mans_pipe",
+      "name": "老头的烟杆",
+      "year": 1969,
+      "text": "铜嘴含得发亮，烟锅里的灰从来不倒干净。他不抽的时候攥在手里，像攥着一根拐杖。",
+      "icon": "icon_old_mans_pipe"
+    },
+    {
+      "id": "item_egg_shoulder_pole",
+      "name": "卖蛋的扁担",
+      "year": 1969,
+      "text": "比人还高，一头挂着筐，走起来一沉一轻。老头说，这扁担比你大二十岁。",
+      "icon": "icon_egg_shoulder_pole"
+    },
+    {
+      "id": "item_torn_textbook",
+      "name": "被撕破的课本",
+      "year": 1969,
+      "text": "撕掉的那几页是语文。别人说傻子念什么书，他没还手，只是把书按在胸口一路走回家。",
+      "icon": "icon_torn_textbook"
+    },
+    {
+      "id": "item_hand_torch",
+      "name": "手电",
+      "year": 1990,
+      "text": "铁壳的，光柱里全是飞虫。电池快没了，光圈只剩中间一圈黄，照不出三步远。",
+      "icon": "icon_hand_torch"
+    },
+    {
+      "id": "item_stone_edge",
+      "name": "石棱角",
+      "year": 1990,
+      "text": "棱上有一小块颜色深。洗不掉，也没人想去洗。它就那么搁在地头，谁路过都能看见。",
+      "icon": "icon_stone_edge"
+    },
+    {
+      "id": "item_one_shoe",
+      "name": "一只鞋",
+      "year": 1990,
+      "text": "塑料的，鞋帮裂了，鞋底还沾着湿泥。另一只不知道去哪了——也许根本就没穿过两只。",
+      "icon": "icon_one_shoe"
+    },
+    {
+      "id": "item_corn_stalk",
+      "name": "玉米茬",
+      "year": 1990,
+      "text": "割过一茬，剩下的根扎在土里，踩上去会响。风一吹，整片地都在低声说话。",
+      "icon": "icon_corn_stalk"
+    },
+    {
+      "id": "item_distant_siren",
+      "name": "远处的警灯",
+      "year": 1990,
+      "text": "红蓝的光打在麦叶上，一会儿有，一会儿没有。响不响，取决于风往哪边吹。",
+      "icon": "icon_distant_siren"
+    },
+    {
+      "id": "item_lantern",
+      "name": "中秋灯笼",
+      "year": 2018,
+      "text": "纸糊的，里面一支小蜡烛。她说等回来再点，别浪费。后来它一直挂在阳台上，没点过。",
+      "icon": "icon_lantern"
+    },
+    {
+      "id": "item_mothers_scarf",
+      "name": "母亲的围巾",
+      "year": 2018,
+      "text": "灰蓝的，副驾上捡到的，叠得整整齐齐。上面还有一点她的味道，闻久了就没有了。",
+      "icon": "icon_mothers_scarf"
+    },
+    {
+      "id": "item_empty_wine_bottle",
+      "name": "空酒瓶",
+      "year": 2025,
+      "text": "大舅床底下一排，八个。最后一个还剩一点底，瓶口没盖，酒味早就跑光了。",
+      "icon": "icon_empty_wine_bottle"
+    },
+    {
+      "id": "item_old_portrait",
+      "name": "旧照片",
+      "year": 2026,
+      "text": "照片里三个人站在地头，最小的那个被抱着。背面有字，被胶带粘过，看不清了。",
+      "icon": "icon_old_portrait"
+    },
+    {
+      "id": "item_grave_clod",
+      "name": "坟边土块",
+      "year": 2026,
+      "text": "捏一下就散，里面混着草根，和一粒没发芽的种子。土是黑的，比地里的黑。",
+      "icon": "icon_grave_clod"
+    },
+    {
+      "id": "item_shepherd_seed",
+      "name": "荠菜种子",
+      "year": 2026,
+      "text": "装在旧信封里，是村里老人给的。他说撒下去，明年就有了，不用人管。",
+      "icon": "icon_shepherd_seed"
+    },
+    {
+      "id": "item_lease_contract",
+      "name": "租地合同",
+      "year": 2026,
+      "text": "一亩一年三百，三亩。最后一行留着签字的地方。笔是别人搁下的，还带着体温。",
+      "icon": "icon_lease_contract"
+    },
+    {
+      "id": "item_empty_bowl",
+      "name": "空碗",
+      "year": 2026,
+      "text": "供在坟前，碗底有一层干了的米汤印。不知道是谁放的，也不知道放了多久。",
+      "icon": "icon_empty_bowl"
+    }
+  ]
+}

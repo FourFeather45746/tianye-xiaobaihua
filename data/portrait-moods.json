@@ -1,0 +1,136 @@
+{
+  "_comment": "全局情绪标签 → 立绘文件的映射。编剧只认 8 个全局标签，不需要记每个角色的专属表情名。",
+  "_rules": [
+    "tags 是全局枚举，剧本里只允许写这 8 个标签",
+    "roles[角色][标签] = 该角色 manifest.portraits 条目里的哪个键（front / expr_2 / expr_3 / back）",
+    "标签未命中该角色时，用 moods.fallback 指定的槽位（front），不报错、不缺图",
+    "角色的专属表情名（guilt / drunk / blank…）只存在于美术规范，不进入剧本",
+    "映射以**已入库的实图**为准，不以文字规范为准：同一张脸被写成什么语义，以图上画的是什么为准（2026-11-16 按 24 张实图逐张核对，改了 oldman 与 shiping 两处）",
+    "shiyi_young（世遗少年 13–17 岁）已出 front（2026-11-16）：blank→front、calm→expr_2、wild→expr_3；expr_2/expr_3/back 到齐前，映射以 front 兜底",
+    "jiaman_11（11 岁的家满，Ch.5）立绘 4 张 2026-11-19 已入库：calm→front、shock→expr_2、grief→expr_3、back 备用。**aliases 里把 jiaman_11 指回自己**——core 内置的 jiaman_11→jiaman 会把 19 岁的脸用到 2018 年，这里必须覆盖掉",
+    "同一角色的 front/expr_2/expr_3 必须是同一裁切线（腰下一刀）、同一张脸的大小，否则切表情时人物会跳。豆包出的全身构图要先按头宽放大对齐才入库，规则见 tools/_ingest_doubao_out.py 的 HEAD_ALIGN"
+  ],
+  "tags": [
+    "calm",
+    "warm",
+    "firm",
+    "tired",
+    "grief",
+    "shock",
+    "wild",
+    "blank"
+  ],
+  "tagDescriptions": {
+    "calm": "平静 / 默认状态",
+    "warm": "温柔 / 笑意",
+    "firm": "坚定 / 挺直",
+    "tired": "疲惫 / 喘气",
+    "grief": "哀伤 / 愧疚 / 沉思",
+    "shock": "震动 / 惊恐",
+    "wild": "失控 / 醉态 / 狂乱",
+    "blank": "木然 / 空洞"
+  },
+  "fallback": "front",
+  "aliases": {
+    "jiaman_11": "jiaman_11"
+  },
+  "roles": {
+    "jiaman": {
+      "default": "calm",
+      "map": {
+        "calm": "front",
+        "shock": "expr_2",
+        "grief": "expr_3"
+      }
+    },
+    "jiaman_11": {
+      "default": "calm",
+      "map": {
+        "calm": "front",
+        "shock": "expr_2",
+        "grief": "expr_3"
+      }
+    },
+    "shiping": {
+      "default": "calm",
+      "map": {
+        "calm": "front",
+        "wild": "expr_2",
+        "grief": "expr_3"
+      }
+    },
+    "baihua": {
+      "default": "warm",
+      "map": {
+        "warm": "front",
+        "firm": "expr_2",
+        "shock": "expr_3"
+      }
+    },
+    "shian": {
+      "default": "firm",
+      "map": {
+        "firm": "front",
+        "tired": "expr_2",
+        "grief": "expr_3"
+      }
+    },
+    "shian_child": {
+      "default": "warm",
+      "map": {
+        "warm": "front",
+        "calm": "expr_2",
+        "shock": "expr_3"
+      }
+    },
+    "shiyi": {
+      "default": "warm",
+      "map": {
+        "warm": "front",
+        "blank": "expr_2",
+        "wild": "expr_3"
+      }
+    },
+    "oldman": {
+      "default": "calm",
+      "map": {
+        "calm": "front",
+        "grief": "expr_2",
+        "firm": "expr_3"
+      }
+    },
+    "grandma": {
+      "default": "calm",
+      "map": {
+        "calm": "front",
+        "grief": "expr_2",
+        "firm": "expr_3"
+      }
+    },
+    "shiyi_young": {
+      "default": "blank",
+      "map": {
+        "blank": "front",
+        "calm": "expr_2",
+        "wild": "expr_3"
+      }
+    },
+    "baihua_2018": {
+      "default": "warm",
+      "map": {
+        "warm": "front",
+        "firm": "expr_2",
+        "shock": "expr_3"
+      }
+    },
+    "shiping_2018": {
+      "default": "calm",
+      "map": {
+        "calm": "front",
+        "wild": "expr_2",
+        "grief": "expr_3"
+      }
+    }
+  },
+  "note": "立绘角色为 10 个（世安含幼年/少年两套，家满含 11 岁/19 岁两套），合计 10 × 4 = 40 张。**已入库 40 张，全齐**（家满 19 岁 4、家满 11 岁 4、世遗少年 4、其余 6 角色各 4）。"
+}

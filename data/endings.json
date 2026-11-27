@@ -1,0 +1,35 @@
+{
+  "_comment": "结局元数据。id 与 src/core/ending.ts 的 EndingId 一一对应；文案是定稿，改字要主策划签字。E5 是隐藏结局，hidden=true 时列表里不显示，达成后才揭示。",
+  "endings": [
+    {
+      "id": "E1",
+      "name": "春信",
+      "hidden": false,
+      "summary": "立了块无字的石头，地重新种上荠菜。"
+    },
+    {
+      "id": "E2",
+      "name": "荒地",
+      "hidden": false,
+      "summary": "地转了手，荠菜被拔干净，人再没回来。"
+    },
+    {
+      "id": "E3",
+      "name": "守碑",
+      "hidden": false,
+      "summary": "什么都知道，什么也没说，留在村里守着那个土堆。"
+    },
+    {
+      "id": "E4",
+      "name": "还债",
+      "hidden": false,
+      "summary": "四十年前的事写进了县志，两座坟并排，然后离开村子。"
+    },
+    {
+      "id": "E5",
+      "name": "麦浪",
+      "hidden": true,
+      "summary": "他没找到儿子，也不知道自己撞死的是谁。"
+    }
+  ]
+}

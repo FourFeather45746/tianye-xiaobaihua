@@ -1,0 +1,21 @@
+{
+  "name": "r15-narrative-has-mood",
+  "rule": "R15",
+  "expect": "error",
+  "why": "客观镜头（narrative）没有 speaker，mood 挂了也没有立绘可换。编剧写这一条时心里想的是「给这一屏定个调」，看上去完全合理，但运行时它不会有任何效果——而且 Schema 也不会拦，因为字段本身合法。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r15_narrative",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "narrative",
+        "lines": ["（客观镜头探针）月亮在楼与楼之间。"],
+        "mood": "grief"
+      }
+    }
+  ],
+  "messageIncludes": "没有说话人"
+}

@@ -1,0 +1,290 @@
+{
+  "_comment": "章节骨架契约。由主策划/设计侧提供，T2 直接消费；编剧只填 lines 文本，不改结构。场景 id 与 data/manifest.json 完全一致。",
+  "chapters": {
+    "prologue": {
+      "id": "prologue",
+      "title": "空屋",
+      "year": 2026,
+      "era": "2026",
+      "playable": "jiaman",
+      "scenes": [
+        "s01_empty_house"
+      ],
+      "entryNode": "prologue_entry",
+      "endNode": "prologue_end",
+      "decisionNodes": [],
+      "items": [],
+      "puzzle": null,
+      "subtitle": "2026 · 空屋 —— 这一年的事，已经发生过了。",
+      "oneLine": "钥匙在门缝里转了半圈，没转开。",
+      "coverScene": "s01_empty_house",
+      "note": "5 分钟序章：推开大舅留下的空屋 → 桌上旧册子 → 翻开 1985 年的照片 → 进入 Ch1。建立『你在翻一本旧册子』的框架，全作唯一一次出现册子实物。"
+    },
+    "ch01": {
+      "id": "ch01",
+      "title": "欢",
+      "year": 1985,
+      "era": "1985",
+      "playable": "shian_child",
+      "scenes": [
+        "s02_three_mu_field",
+        "s03_main_hall"
+      ],
+      "entryNode": "ch01_entry",
+      "endNode": "ch01_end",
+      "decisionNodes": [
+        "B01",
+        "B02"
+      ],
+      "items": [
+        "item_shepherd_purse",
+        "item_shoulder_pole",
+        "item_fertilizer_bag",
+        "item_faded_photo"
+      ],
+      "puzzle": "P1_find_shepherd",
+      "subtitle": "1985 · 欢 —— 这一年的事，已经发生过了。",
+      "oneLine": "那年的麦子长得比人腰还高，谁也没想到要出事。",
+      "coverScene": "s02_three_mu_field",
+      "note": "童年世安视角。1985 的春夏，荠菜花开，兄妹三人与长兄的沉默。解谜①：找荠菜（采满 5 朵即过关，无失败）。B01 在 s02 收工时，B02 在 s03 兄妹分物时。"
+    },
+    "ch02": {
+      "id": "ch02",
+      "title": "默",
+      "year": 1990,
+      "era": "1990",
+      "playable": "shian",
+      "scenes": [
+        "s04_wheat_field",
+        "s05_drought_field",
+        "s06_small_mound"
+      ],
+      "entryNode": "ch02_entry",
+      "endNode": "ch02_end",
+      "decisionNodes": [
+        "B03",
+        "B04"
+      ],
+      "items": [
+        "item_cracked_soil",
+        "item_older_bro_hand",
+        "item_small_mound"
+      ],
+      "puzzle": "P2_water_order",
+      "subtitle": "1990 · 默 —— 这一年的事，已经发生过了。",
+      "oneLine": "他还在说话，说明天要去看电影。",
+      "coverScene": "s04_wheat_field",
+      "note": "少年世安视角。旱年、返青麦田与扁担、力竭倒地、白事从简、孤坟。解谜②：浇水顺序。s06_small_mound 是全作最重要的静帧，章末『静默段落』——没有人再提起世安。B03 在 s05，B04 在 s04。"
+    },
+    "ch03": {
+      "id": "ch03",
+      "title": "遗",
+      "year": 1969,
+      "era": "1969",
+      "playable": "shiyi",
+      "scenes": [
+        "s07_old_mans_hall",
+        "s08_egg_road",
+        "s09_shiyi_field"
+      ],
+      "entryNode": "ch03_entry",
+      "endNode": "ch03_end",
+      "decisionNodes": [
+        "B05",
+        "B06"
+      ],
+      "items": [
+        "item_half_basket_eggs",
+        "item_old_mans_pipe",
+        "item_egg_shoulder_pole",
+        "item_torn_textbook"
+      ],
+      "puzzle": "P3_avoid_kids",
+      "subtitle": "1969 · 遗 —— 这一年的事，已经发生过了。",
+      "oneLine": "他问过自己是谁，没人回答他。",
+      "coverScene": "s07_old_mans_hall",
+      "note": "少年世遗视角。弃养、养父、卖蛋被抢、烧傻、老头之死。解谜③：躲避野孩子（失败仅回到起点）。B05 在 s07，B06 在 s08。"
+    },
+    "ch04": {
+      "id": "ch04",
+      "title": "罪",
+      "year": 1990,
+      "era": "1990",
+      "playable": "shiyi_then_shiping",
+      "scenes": [
+        "s10_spring_ridge_night",
+        "s11_fist_stone",
+        "s12_night_road",
+        "s13_highschool_gate",
+        "s14_shiping_hall_night"
+      ],
+      "entryNode": "ch04_entry",
+      "endNode": "ch04_end",
+      "decisionNodes": [
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "items": [
+        "item_hand_torch",
+        "item_stone_edge",
+        "item_one_shoe",
+        "item_corn_stalk",
+        "item_distant_siren"
+      ],
+      "puzzle": "P4_torch_night",
+      "subtitle": "1990 · 罪 —— 这一年的事，已经发生过了。",
+      "oneLine": "玉米茬在风里响，像有人一直低声说话。",
+      "coverScene": "s10_spring_ridge_night",
+      "note": "双视角：s10–s11 世遗视角（施暴必须间接化，影与声，不呈现正面），s12 起切到世平视角，s13 是白华视角插入，s14 是兄妹夜谈与警察到来。解谜④：手电视野。B07/B08 在 s12，B09 在 s14。"
+    },
+    "ch05": {
+      "id": "ch05",
+      "title": "离",
+      "year": 2018,
+      "era": "2018",
+      "playable": "jiaman_11",
+      "scenes": [
+        "s15_midautumn_yard",
+        "s16_stairwell",
+        "s17_in_car",
+        "s18_after_crash"
+      ],
+      "entryNode": "ch05_entry",
+      "endNode": "ch05_end",
+      "decisionNodes": [
+        "B10"
+      ],
+      "items": [
+        "item_lantern",
+        "item_mothers_scarf"
+      ],
+      "puzzle": "P5_crash_qte",
+      "subtitle": "2018 · 离 —— 这一年的事，已经发生过了。",
+      "oneLine": "十一岁的孩子不懂死亡，他去翻妈妈的包找糖。",
+      "coverScene": "s15_midautumn_yard",
+      "note": "11 岁家满视角。中秋前夜、母亲的死、装作没事的少年、包袱与朋友。解谜⑤：车祸反应 QTE（减速失败即演出，无难度）。B10 在 s16。"
+    },
+    "ch06": {
+      "id": "ch06",
+      "title": "梦",
+      "year": 2026,
+      "era": "2026",
+      "playable": "jiaman",
+      "scenes": [
+        "s19_empty_house_night",
+        "s20_village_entrance",
+        "s21_dream_ridge",
+        "s22_dream_blood",
+        "s23_uncle_old_house",
+        "s24_graveyard",
+        "s25_empty_house_dawn",
+        "s26_village"
+      ],
+      "entryNode": "ch06_entry",
+      "endNode": "ch06_end",
+      "decisionNodes": [
+        "B11",
+        "B12"
+      ],
+      "items": [
+        "item_empty_wine_bottle",
+        "item_old_portrait",
+        "item_grave_clod",
+        "item_shepherd_seed"
+      ],
+      "puzzle": "P6_dream_observe",
+      "subtitle": "2026 · 梦 —— 这一年的事，已经发生过了。",
+      "oneLine": "梦里那个孩子满身尘土，领他上了土坡。",
+      "coverScene": "s24_graveyard",
+      "note": "19 岁家满视角。s19 夜晚敲门 → s20–s22 梦（三个观察点：门、男人、尸体）→ s23 大舅旧屋回忆 → s24 坟地 → s25 梦醒 → s26 村里追问。解谜⑥：梦中观察顺序（顺序错误只换文本，不判失败）。B11 在 s26，B12 在 s22。"
+    },
+    "ch07": {
+      "id": "ch07",
+      "title": "归",
+      "year": 2026,
+      "era": "2026",
+      "playable": "jiaman",
+      "scenes": [
+        "s27_field_decision",
+        "s28_ending_flower"
+      ],
+      "entryNode": "ch07_entry",
+      "endNode": "ch07_end",
+      "decisionNodes": [
+        "B13",
+        "B14"
+      ],
+      "items": [
+        "item_lease_contract",
+        "item_empty_bowl"
+      ],
+      "puzzle": null,
+      "subtitle": "2026 · 归 —— 这一年的事，已经发生过了。",
+      "oneLine": "坟边的白花开得跟那年一样。",
+      "coverScene": "s28_ending_flower",
+      "note": "梦醒、租地或卖地、坟边的小白花。B13 在 s27，B14 在 s28；s28 承载 5 个结局的定镜演出。"
+    },
+    "ending": {
+      "id": "ending",
+      "title": "结局",
+      "year": 2026,
+      "era": "2026",
+      "playable": "jiaman",
+      "scenes": [
+        "s27_field_decision",
+        "s28_ending_flower",
+        "s24_graveyard",
+        "s26_village",
+        "s23_uncle_old_house",
+        "s19_empty_house_night",
+        "s20_village_entrance",
+        "s29_mai_wave"
+      ],
+      "entryNode": "ending_entry",
+      "endNode": "ending_final",
+      "decisionNodes": [],
+      "items": [],
+      "puzzle": null,
+      "subtitle": "",
+      "oneLine": "",
+      "coverScene": "s28_ending_flower",
+      "hidden": true,
+      "note": "结局章。**entryNode 是给校验器用的锚点，运行时不会播到它**——实际路径是 ch07_end → resolveEnding → 直接跳 ending_E?_001。"
+    }
+  },
+  "eraPalettes": {
+    "1985": {
+      "key": "era_1985",
+      "desc": "暖绿 + 土黄，柔暖春光"
+    },
+    "1969": {
+      "key": "era_1969",
+      "desc": "冷灰 + 墨，几乎无暖色"
+    },
+    "1990": {
+      "key": "era_1990",
+      "desc": "焦褐 + 干黄 + 灰白，压抑缺水"
+    },
+    "2018": {
+      "key": "era_2018",
+      "desc": "冷蓝 + 暖灯对比"
+    },
+    "2026": {
+      "key": "era_2026",
+      "desc": "素白 + 极淡青，小白花为唯一亮点"
+    }
+  },
+  "rules": {
+    "immutablePast": "所有 1990 年及以前的事已经发生过了；除 B13/B14 外，选项只改变『记住什么』，不改变事件本身。",
+    "chapterSubtitle": "每章开场固定字幕：{year} · {title} —— 这一年的事，已经发生过了。",
+    "sceneCountTotal": 29,
+    "decisionNodeCount": 14,
+    "itemCount": 24,
+    "cardCount": 6,
+    "puzzleCount": 6,
+    "endingCount": 5,
+    "portraitRoles": 12,
+    "portraitFilesTotal": 48
+  }
+}

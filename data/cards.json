@@ -1,0 +1,41 @@
+{
+  "_comment": "6 张真相卡。pair 的两件物证都进记忆册后才解锁（T3 的 unlockCards() 实现）。text 来自任务书 §4.3 的定稿短句，不超 120 字；由编剧在 P1 阶段决定是否扩写。",
+  "cards": [
+    {
+      "id": "card_white_flower",
+      "name": "白花",
+      "pair": ["item_shepherd_purse", "item_small_mound"],
+      "text": "春日的礼物，是给活着的人的。坟边那几朵不是谁种的——是风把种子带过来的，跟四十年前地头上那一朵一样。"
+    },
+    {
+      "id": "card_exhaustion",
+      "name": "力竭",
+      "pair": ["item_shoulder_pole", "item_cracked_soil"],
+      "text": "没有人问他累不累，只有地问他。他答不上来，就把自己埋进了答话里。"
+    },
+    {
+      "id": "card_abandoned",
+      "name": "弃养",
+      "pair": ["item_half_basket_eggs", "item_torn_textbook"],
+      "text": "“有娘生没娘养的”——他们说的是事实。事实比骂人更疼，因为没法还嘴。"
+    },
+    {
+      "id": "card_that_night",
+      "name": "那一夜",
+      "pair": ["item_hand_torch", "item_stone_edge"],
+      "text": "两下拳头的间隔，和石头棱角的角度。一个记得太清楚，一个记不太清——两个人记的不是同一夜。"
+    },
+    {
+      "id": "card_hidden",
+      "name": "藏",
+      "pair": ["item_one_shoe", "item_corn_stalk"],
+      "text": "玉米茬能盖住一只鞋，盖不住一句话。那年冬天雪大，开春化得也快。"
+    },
+    {
+      "id": "card_graveside",
+      "name": "守碑",
+      "pair": ["item_empty_wine_bottle", "item_faded_photo"],
+      "text": "他抱了一冬的小土堆，是他唯一认得的亲人。照片上五个人，到最后只剩一个人还在数。"
+    }
+  ]
+}

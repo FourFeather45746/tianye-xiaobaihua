@@ -1,0 +1,22 @@
+{
+  "name": "r12-bad-mark-name",
+  "rule": "R12",
+  "expect": "error",
+  "why": "变体挂在 M13 上。情感标记只有 M01–M12——名字写错或写了不存在的标记，这段文本是死代码，编剧以为写了，玩家一辈子读不到。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_bad_mark",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（兜底）这一段谁都会读到。"],
+        "variants": { "M13": { "pole": ["（死代码）这一段永远不该被读到。"] } },
+        "next": "t_r12_bad_mark"
+      }
+    }
+  ],
+  "messageIncludes": "M13"
+}

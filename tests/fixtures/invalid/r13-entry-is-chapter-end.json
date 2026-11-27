@@ -1,0 +1,21 @@
+{
+  "name": "r13-entry-is-chapter-end",
+  "rule": "R13",
+  "expect": "error",
+  "why": "entryNode 指向 chapterEnd，玩家点一下「继续」就直接跳过整章——而数据里这个节点看着完全正常，R1/R9/R10 没有一条会响。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_entry_end",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "chapterEnd",
+        "lines": ["（章首探针）一进章就结束了。"]
+      }
+    },
+    { "op": "set", "path": "chapters.chapters.ch05.entryNode", "value": "t_r12_entry_end" }
+  ],
+  "messageIncludes": "一进章就结束"
+}

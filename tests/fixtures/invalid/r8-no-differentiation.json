@@ -1,0 +1,12 @@
+{
+  "name": "r8-no-differentiation",
+  "rule": "R8",
+  "expect": "error",
+  "why": "B13 的三个选项决定地怎么处置（留/卖/空），若三条都写 F6=keep，玩家点哪个都一样，结局判定却以为他做了选择。这正是 T2 评审前 8 个节点犯的错。",
+  "mutate": [
+    { "path": "decisionNodes.nodes.12.choices.0.set", "value": { "F6": "keep" } },
+    { "path": "decisionNodes.nodes.12.choices.1.set", "value": { "F6": "keep" } },
+    { "path": "decisionNodes.nodes.12.choices.2.set", "value": { "F6": "keep" } }
+  ],
+  "messageIncludes": "都不变"
+}

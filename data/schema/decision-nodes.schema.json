@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tianye.local/schema/decision-nodes.schema.json",
+  "title": "决策节点表 data/script/decision-nodes.json",
+  "$comment": "14 个记忆选择节点。相比通用节点收紧三点：type 固定 memory、必须有 prompt/choices/timed、选项 2–3 条。memoryMarks 是情感标记的『词表』——节点 set 里写的 M 值必须在这里声明过（由校验规则 R2 检查）。",
+  "type": "object",
+  "required": ["nodes", "memoryMarks"],
+  "additionalProperties": false,
+  "properties": {
+    "_comment": { "type": "string" },
+    "_rules": { "type": "array", "items": { "type": "string" } },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": {
+        "allOf": [
+          { "$ref": "https://tianye.local/schema/_defs.json#/definitions/node" },
+          {
+            "type": "object",
+            "required": ["prompt", "choices", "timed"],
+            "properties": {
+              "type": { "const": "memory" },
+              "prompt": true,
+              "choices": { "type": "array", "maxItems": 3 },
+              "timed": true
+            }
+          }
+        ]
+      }
+    },
+    "derivedVars": {
+      "description": "派生值登记表：由 derive() 算出、节点不得写入的值（R4）。校验器会拿它和代码里的算法对账，防止两边说法不一致。",
+      "type": "object",
+      "properties": {
+        "_comment": { "type": "string" }
+      },
+      "patternProperties": {
+        "^F[0-9]$": {
+          "type": "object",
+          "required": ["expr", "range", "desc"],
+          "properties": {
+            "expr": { "type": "string", "minLength": 1 },
+            "range": { "type": "string", "pattern": "^[0-9]+[–-][0-9]+$" },
+            "desc": { "type": "string", "minLength": 1 }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "memoryMarks": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "_comment": { "type": "string" },
+        "_note": { "type": "string" }
+      },
+      "patternProperties": {
+        "^M(0[1-9]|1[0-9])$": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 24 }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

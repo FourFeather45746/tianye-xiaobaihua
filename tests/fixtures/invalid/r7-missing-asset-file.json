@@ -1,0 +1,8 @@
+{
+  "name": "r7-missing-asset-file",
+  "rule": "R7",
+  "expect": "warning",
+  "why": "清单里写了一个 public/assets 下并不存在的文件。这类错不会在校验时报红，只会在浏览器里变成一张 404 的破图——而那时你正在看的是对话，不会注意右下角少了个角标。所以这里先汇总告警一声。",
+  "mutate": [{ "path": "manifest.ui.ghost", "value": "ui/not_delivered_yet.webp" }],
+  "messageIncludes": "缺"
+}

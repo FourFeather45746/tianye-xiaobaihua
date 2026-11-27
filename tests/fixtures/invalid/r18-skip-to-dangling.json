@@ -1,0 +1,11 @@
+{
+  "name": "r18-skip-to-dangling",
+  "rule": "R18",
+  "expect": "error",
+  "why": "skipTo 指到不存在的节点，玩家一点「跳过解谜」就 white screen（enter() 会抛 ScriptDataError）。这条与 R1 的 next 断链是同一类，但 skipTo 是 T8 新字段，R1 不查它。",
+  "mutate": [
+    { "path": "nodes.0.skipTo", "value": "no_such_node" },
+    { "path": "nodes.0.skipLines", "value": ["算了，先不挖了。"] }
+  ],
+  "messageIncludes": "no_such_node"
+}

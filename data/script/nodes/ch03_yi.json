@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "ch03_entry",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "narrative",
+    "lines": [
+      "十一月里，村里没有电，屋里点的是煤油灯。",
+      "那一夜灯亮到后半夜，灯芯爆了两次。",
+      "接生的婆子走了以后，屋里剩一个人哭。"
+    ],
+    "next": "s07_old_mans_hall_001",
+    "note": "全章唯一的客观镜头段（出生那夜）。婴儿不能说话，这一段只能由镜头讲。写法照 Ch.2 s06：只写发生什么，不写谁在想什么。"
+  },
+  {
+    "id": "s07_old_mans_hall_001",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "narrative",
+    "lines": [
+      "炕上两床被子，一床压在身下，一床卷在炕头。",
+      "男人看了一眼，没说话。",
+      "他姓杨。"
+    ],
+    "next": "s07_old_mans_hall_002"
+  },
+  {
+    "id": "s07_old_mans_hall_002",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "narrative",
+    "lines": [
+      "门响了一下，冷风进来。",
+      "男人走了，门没关严。",
+      "孩子哭到后半夜，没了力气。"
+    ],
+    "next": "s07_old_mans_hall_003"
+  },
+  {
+    "id": "s07_old_mans_hall_003",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "narrative",
+    "lines": [
+      "隔壁婆子天亮来看了一眼。",
+      "她回了自己的屋，没再过来。",
+      "孩子还在哭。"
+    ],
+    "next": "s07_old_mans_hall_004"
+  },
+  {
+    "id": "s07_old_mans_hall_004",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "narrative",
+    "lines": [
+      "村北头有一个人，六十多，没儿无女。",
+      "婆子把孩子抱过去，放在门槛上。",
+      "他蹲下来，看了很久。"
+    ],
+    "next": "s07_old_mans_hall_005",
+    "note": "原著：老头一辈子守着那两亩地，到六十多才收养了一个干儿子。"
+  },
+  {
+    "id": "s07_old_mans_hall_005",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "narrative",
+    "lines": [
+      "他没问是谁生的。",
+      "他把孩子抱进屋，炕上铺的是麦秸。",
+      "村里男娃排世字，他想了一天。",
+      "他说：就叫世遗吧。"
+    ],
+    "next": "s07_old_mans_hall_006",
+    "note": "原著：「按照村里的字辈来讲，孩子应该叫世什么。老头想着，这孩子就这么被撂下了，就姑且叫世遗吧。」名字的来历就是被撂下这件事——这是全章的题眼。"
+  },
+  {
+    "id": "s07_old_mans_hall_006",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我记事的时候，屋里养着三只鸡。",
+      "老头下地，我在灶间添柴。",
+      "他一进院，先看鸡窝。"
+    ],
+    "next": "s07_old_mans_hall_007",
+    "note": "养三只鸡＝当时社员养禽的上限量级（1969「割资本主义尾巴」时期，山西有每户只准养三只鸡的记载）。老头的两亩地是自留地性质，鸡下的蛋归他。"
+  },
+  {
+    "id": "s07_old_mans_hall_007",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "鸡蛋攒起来，换灯油，换盐。",
+      "老头数蛋的时候我在旁边看。",
+      "他数完就把筐挂到梁上。"
+    ],
+    "next": "s07_old_mans_hall_008",
+    "note": "「买灯油和盐要靠自家养鸡下的蛋换」是那个年代华北农村的普遍活法（乡村回忆史料）。这一句同时给后面「数蛋」「六个蛋」埋了数。"
+  },
+  {
+    "id": "s07_old_mans_hall_008",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "老头的烟杆，铜嘴，杆是竹的。",
+      "他吸烟锅里的灰从来不倒干净。",
+      "他不抽的时候，把烟杆攥在手里。",
+      "像攥着一根拐杖。"
+    ],
+    "grants": [
+      "item_old_mans_pipe"
+    ],
+    "next": "s07_old_mans_hall_009",
+    "note": "物证①老头的烟杆。章末这根杆子要传给世遗（s09），前后闭环。"
+  },
+  {
+    "id": "s07_old_mans_hall_009",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "灯油不够，一晚上点不了半个钟头。",
+      "我蹲在灯边等它灭。",
+      "灭了也不睡，数房梁上的椽子。"
+    ],
+    "next": "s07_old_mans_hall_010",
+    "note": "「数椽子」——这孩子的世界只有数目：鸡、蛋、椽子、影子。Ch.1 的「数两遍」、Ch.2 的「墙上四个人」是同一种写法，这里是他的第一回。"
+  },
+  {
+    "id": "s07_old_mans_hall_010",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "村里的小学在村东头，一里地。",
+      "老头说：念书要钱。",
+      "他说完就没再说。"
+    ],
+    "next": "s07_old_mans_hall_011"
+  },
+  {
+    "id": "s07_old_mans_hall_011",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "村里人见了我就绕路。",
+      "有的小孩追着我喊。",
+      "我不跑。跑起来他们追得更远。"
+    ],
+    "next": "s07_old_mans_hall_012"
+  },
+  {
+    "id": "s07_old_mans_hall_012",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "老头一辈子守两亩地。",
+      "他没儿没女，那两亩地没人跟他争。",
+      "每年春他都自己修一遍垄。"
+    ],
+    "next": "s07_old_mans_hall_013"
+  },
+  {
+    "id": "s07_old_mans_hall_013",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "屋里有他的东西，有我的东西。",
+      "他的：一杆烟。",
+      "我的：我。"
+    ],
+    "next": "s07_old_mans_hall_014"
+  },
+  {
+    "id": "s07_old_mans_hall_014",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "老头说：你是我儿子。",
+      "这句话他说过好几回。",
+      "我问他那我爹呢。",
+      "他不吭声。"
+    ],
+    "next": "s07_old_mans_hall_015",
+    "note": "原著：「老头总对他说自己是他的再生父母，没有他你就活不下去之类的」。B05 之前先把这句话铺上，决策点才是逼问，不是发问。"
+  },
+  {
+    "id": "s07_old_mans_hall_015",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我想不通一件事。",
+      "爹和娘不是两个人吗。",
+      "怎么就剩一个了。"
+    ],
+    "next": "s07_old_mans_hall_016",
+    "note": "原著：「可父母不都是两个人吗，为啥自己就一个爹娘？」——这是全章最笨、也最重的一句。写法：只陈述他的困惑，不给答案。"
+  },
+  {
+    "id": "s07_old_mans_hall_016",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "六岁那年，老头让我去大集卖蛋。",
+      "扁担比我还高，一头挂着筐。",
+      "他说：这扁担比你大二十岁。"
+    ],
+    "grants": [
+      "item_egg_shoulder_pole"
+    ],
+    "next": "s07_old_mans_hall_017",
+    "note": "物证③卖蛋的扁担。老头唯一一句带数的话，和老天的「二十岁」——这根杆子比世遗大二十岁。"
+  },
+  {
+    "id": "s07_old_mans_hall_017",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "老头交代过三回：蛋不能摔。",
+      "他没说摔了会怎么样。",
+      "我把筐底的草铺厚了一层。"
+    ],
+    "next": "s07_old_mans_hall_018"
+  },
+  {
+    "id": "s07_old_mans_hall_018",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "出门要过三道土坡。",
+      "我走最上面那道，绕得远。",
+      "远一点没人看见我。"
+    ],
+    "next": "s07_old_mans_hall_019"
+  },
+  {
+    "id": "s07_old_mans_hall_019",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "大集是逢三逢八。",
+      "去早了人家还没出摊。",
+      "去了先把筐放在卖布的摊子边上。"
+    ],
+    "next": "s07_old_mans_hall_020"
+  },
+  {
+    "id": "s07_old_mans_hall_020",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "那天晚上他话多。",
+      "他把烟锅在鞋底上磕了磕。",
+      "烟灰落在炕沿上。",
+      "他忽然不说了。"
+    ],
+    "next": "s07_old_mans_hall_021"
+  },
+  {
+    "id": "s07_old_mans_hall_021",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "煤油灯的火苗歪着。",
+      "炕沿上的烟灰还在原地。",
+      "我走过去。"
+    ],
+    "next": "B05",
+    "note": "接 B05。决策节点本身在 decision-nodes.json（已冻结），本章不改一字。"
+  },
+  {
+    "id": "s07_old_mans_hall_after_B05",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "他没接话。",
+      "烟锅里的火亮了一下，又灭了。"
+    ],
+    "variants": {
+      "M05": {
+        "mother": [
+          "「你娘呢？」我问。",
+          "「没了。」老头说。",
+          "「我娘？」我又问了一遍。",
+          "「没了。」他把烟锅摁在炕沿上。"
+        ],
+        "father": [
+          "「你不是我爹。」我说。",
+          "老头把烟锅在炕沿上按灭了。",
+          "「那你是我啥。」他说。",
+          "说完他睡了。"
+        ],
+        "none": [
+          "我张了张嘴，没出声。",
+          "老头等了一会儿。",
+          "他把烟锅在炕沿上按灭，睡了。"
+        ]
+      }
+    },
+    "next": "s07_old_mans_hall_022",
+    "note": "B05 的续接节点。id 被 decision-nodes.json 钉死，不可改。M05 三个取值与 F2 一一对应：问出口（mother/father）= true，没出声 = false。章末 ch03_end 按 M05 给不同闪回。"
+  },
+  {
+    "id": "s07_old_mans_hall_022",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "第二天早上，他没提昨天的话。",
+      "我也没提。",
+      "锅里的粥照旧烧糊了一锅。"
+    ],
+    "next": "s07_old_mans_hall_023"
+  },
+  {
+    "id": "s07_old_mans_hall_023",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "夜里鸡叫第一遍的时候，我醒了。",
+      "第二遍的时候，村里还有狗。",
+      "第三遍的时候，天还没亮。"
+    ],
+    "next": "s07_old_mans_hall_024"
+  },
+  {
+    "id": "s07_old_mans_hall_024",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "三只鸡，两只下蛋，一只不下蛋。",
+      "老头叫它哑巴。",
+      "哑巴也下蛋，壳上带一点血。"
+    ],
+    "next": "s07_old_mans_hall_025"
+  },
+  {
+    "id": "s07_old_mans_hall_025",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "又一年秋天，老头又让我去卖蛋。",
+      "这回筐里有六个。",
+      "他把筐挂到扁担上，挂了两回才挂直。"
+    ],
+    "next": "s07_old_mans_hall_026"
+  },
+  {
+    "id": "s07_old_mans_hall_026",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "出门前，老头站在门口。",
+      "他没说路上小心。",
+      "他问：还去吗。"
+    ],
+    "next": "s07_old_mans_hall_027"
+  },
+  {
+    "id": "s07_old_mans_hall_027",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我说：去。",
+      "他就进屋了。",
+      "我走的时候回头看了一眼。"
+    ],
+    "next": "s07_old_mans_hall_028"
+  },
+  {
+    "id": "s07_old_mans_hall_028",
+    "chapter": "ch03",
+    "scene": "s07_old_mans_hall",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "村北头那两间屋子还在。",
+      "烟囱冒烟，很细的一股。",
+      "我背着筐上了路。"
+    ],
+    "next": "s08_egg_road_001",
+    "note": "换场景：s07 → s08。物证①烟杆、③扁担已授予；半筐鸡蛋要等 s08 抢完才给（物证文案写的是「摔碎的那两个」）。"
+  },
+  {
+    "id": "s08_egg_road_001",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "扁担压上肩，绳筐往一边坠。",
+      "筐里六个蛋，我走两步就得停一下。",
+      "停的时候不敢晃。"
+    ],
+    "next": "s08_egg_road_002"
+  },
+  {
+    "id": "s08_egg_road_002",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "土路两边堆着麦秸垛。",
+      "垛上的麦秸让露水打湿了，一碰就掉。",
+      "我绕着垛走，不蹭。",
+      "走到头一个坡，我回头看了一眼。"
+    ],
+    "next": "s08_egg_road_003",
+    "note": "卖蛋定在秋末（第二年秋天）——麦秸垛是麦收后垛的，和「晾麦秸」的农时对得上。"
+  },
+  {
+    "id": "s08_egg_road_003",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "日头爬到树梢上，地上的影子缩成一团。",
+      "影子缩了，人就藏不住了。"
+    ],
+    "next": "s08_egg_road_004",
+    "note": "解谜③的动机埋点：影子藏不住人 → 下面三段躲避成立。"
+  },
+  {
+    "id": "s08_egg_road_004",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "大集要过一片苇塘。",
+      "苇塘边上常有孩子。",
+      "筐里的蛋要是让他们看见，就没了。"
+    ],
+    "next": "s08_egg_road_005",
+    "note": "解谜③入口。**热点层的 4 个热点（苇塘的缺口／旧磨盘／干沟／小土桥）统一进 puzzle_p3_r1** —— 位置选择发生在 r1/r2/r3 的选项界面里，热点层只负责让玩家知道「这里有地方可以躲」。**失败回流是 puzzle_p3_caught_N → puzzle_p3_rN**，不是回到本节点。",
+    "hotspots": true,
+    "skipTo": "s08_egg_road_016",
+    "skipLines": [
+      "我绕了远路，从苇塘背面过去。",
+      "鞋上全是泥。"
+    ]
+  },
+  {
+    "id": "s08_egg_road_005",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "苇塘有个缺口，土软。",
+      "我踩下去，鞋里灌了泥。",
+      "我把筐举过头顶，念过去的。"
+    ],
+    "next": "s08_egg_road_006",
+    "note": "躲避热点①（9 个热点之一）。9 个热点分三段：① _006–_008 ② _010–_012 ③ _014–_016。段起点分别是 _005 / _009 / _013。"
+  },
+  {
+    "id": "s08_egg_road_006",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "场院有个旧磨盘，底座比人高。",
+      "我贴着磨盘站住，筐贴着腿。",
+      "磨盘不动。"
+    ],
+    "next": "s08_egg_road_007",
+    "note": "躲避热点②。"
+  },
+  {
+    "id": "s08_egg_road_007",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "草垛后面有个洞，是拿出来的。",
+      "洞里有人蹲过，烟头还在。",
+      "我蹲进去，等。"
+    ],
+    "next": "s08_egg_road_008",
+    "note": "躲避热点③。"
+  },
+  {
+    "id": "s08_egg_road_008",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "第一拨走了。",
+      "第二拨从地那头过来，边走边踢石子。",
+      "石子声比人声先到。"
+    ],
+    "next": "s08_egg_road_009",
+    "note": "**第二拨人**。失败回流是 puzzle_p3_caught_N → puzzle_p3_rN，不是回到本节点。"
+  },
+  {
+    "id": "s08_egg_road_009",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "路西边有一道干沟，沟里全是玉米茬。",
+      "我顺着沟走，筐不露。",
+      "茬子扎脚，我没敢慢下来。"
+    ],
+    "next": "s08_egg_road_010",
+    "note": "躲避热点④。秋收后的玉米茬留在地里，正是这个季节的样子。"
+  },
+  {
+    "id": "s08_egg_road_010",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "村口有口井，井台是圆的。",
+      "井台挡着，绕过去看不见人。",
+      "我把扁担横过来，慢慢挪。"
+    ],
+    "next": "s08_egg_road_011",
+    "note": "躲避热点⑤。"
+  },
+  {
+    "id": "s08_egg_road_011",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "河堤上有一棵歪柳树。",
+      "树后面能站一个人。",
+      "我等他们过去。"
+    ],
+    "next": "s08_egg_road_012",
+    "note": "躲避热点⑥。"
+  },
+  {
+    "id": "s08_egg_road_012",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "第三拨人最少。",
+      "他们抬着一根木头，两个人一头。",
+      "木头压得他们走得慢。"
+    ],
+    "next": "s08_egg_road_013",
+    "note": "**第三拨人**（人最少，抬着木头走得慢）。失败回流是 puzzle_p3_caught_N → puzzle_p3_rN，不是回到本节点。"
+  },
+  {
+    "id": "s08_egg_road_013",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "麦秸垛边上裂了一道缝。",
+      "我侧着身子塞进去。",
+      "草刺了我一脸。"
+    ],
+    "next": "s08_egg_road_014",
+    "note": "躲避热点⑦。"
+  },
+  {
+    "id": "s08_egg_road_014",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "路东头有一个沤肥坑，坑边全是干土。",
+      "土是干的，踩上去不响。",
+      "我蹲在土后头。"
+    ],
+    "next": "s08_egg_road_015",
+    "note": "躲避热点⑧。沤肥坑＝生产队积肥的地方，1969 年村口路边常见。"
+  },
+  {
+    "id": "s08_egg_road_015",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "水渠上有个过路的小土桥。",
+      "桥下能过人。",
+      "我趴下去，筐先放平。"
+    ],
+    "next": "s08_egg_road_016",
+    "note": "躲避热点⑨。三段躲完，还是被看见了——躲避没能救他。"
+  },
+  {
+    "id": "s08_egg_road_016",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "他们还是看见了我。",
+      "六七个，都比我高半个头。",
+      "领头的那个手里攥着一根柳条。"
+    ],
+    "next": "s08_egg_road_017"
+  },
+  {
+    "id": "s08_egg_road_017",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "narrative",
+    "lines": [
+      "「你爹妈都没了，你给那操蛋老头卖什么命？」",
+      "「我有爹娘啊。」",
+      "「你真是傻子啊哈哈哈。」"
+    ],
+    "next": "s08_egg_road_018",
+    "note": "三句台词照原著原文。野孩子头领没有立绘（设计基线：剪影），所以用客观镜头写。"
+  },
+  {
+    "id": "s08_egg_road_018",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "narrative",
+    "lines": [
+      "另一个说：有娘生没娘养的。",
+      "他说完就伸手来够筐。"
+    ],
+    "next": "s08_egg_road_019",
+    "note": "「有娘生没娘养的」——真相卡「弃养」的题眼，原著原话。"
+  },
+  {
+    "id": "s08_egg_road_019",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "他们把筐倒过来抖。",
+      "蛋在草里滚，有的滚到土里去了。",
+      "两个碎了。蛋黄渗进筐底的草里。"
+    ],
+    "next": "s08_egg_road_020"
+  },
+  {
+    "id": "s08_egg_road_020",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我站着没动。",
+      "他们走了，蛋也拿走了。",
+      "地上剩两个碎的。"
+    ],
+    "grants": [
+      "item_half_basket_eggs"
+    ],
+    "next": "s08_egg_road_021",
+    "note": "物证②半筐鸡蛋（六个，摔碎两个）。原著：「他没敢回头去捡」——所以这里不写捡。"
+  },
+  {
+    "id": "s08_egg_road_021",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "筐是空的，肩膀还是酸的。",
+      "一路上我没想别的。"
+    ],
+    "next": "B06",
+    "note": "接 B06（决策节点在 decision-nodes.json，已冻结）。"
+  },
+  {
+    "id": "s08_egg_road_after_B06",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我把空筐捡起来。",
+      "筐底的草上有点湿。"
+    ],
+    "variants": {
+      "M06": {
+        "shout": [
+          "领头的那个喊：别让他跟上来。",
+          "喊完他们就跑了。",
+          "我站在原地，听着筐里的草响。"
+        ],
+        "laugh": [
+          "他们笑了一路。",
+          "笑到岔气，咳了两声。",
+          "我也跟着笑了一声。"
+        ],
+        "silence": [
+          "我一直没出声。",
+          "他们喊我，我张了张嘴。",
+          "没喊出来。"
+        ]
+      }
+    },
+    "next": "s08_egg_road_022",
+    "note": "B06 的续接节点。id 被 decision-nodes.json 钉死，不可改。三条分支＝记住的声音不同，认不认这口气不同。"
+  },
+  {
+    "id": "s08_egg_road_022",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我拎着空筐往回走。",
+      "走到第一个坡，我停了一下。",
+      "又走下去了。"
+    ],
+    "next": "s08_egg_road_023"
+  },
+  {
+    "id": "s08_egg_road_023",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "老头在门口抽烟。",
+      "他看见空筐，把烟锅在鞋底磕了磕。",
+      "一个巴掌就呼上来了。"
+    ],
+    "next": "s09_shiyi_field_001",
+    "note": "原著：「回家后，'父母'知道了，一个巴掌就呼了上去。」这一巴掌是爱也是伤——不解释，事实自己会说话。",
+    "unlockCards": []
+  },
+  {
+    "id": "s09_shiyi_field_001",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "十二岁那年，老头让我下地。",
+      "两亩地，一亩种麦，一亩种豆。",
+      "锄头比他的腰还高。"
+    ],
+    "next": "s09_shiyi_field_002"
+  },
+  {
+    "id": "s09_shiyi_field_002",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "他刨坑，我撒种。",
+      "他刨一个，我撒一个。",
+      "他慢，我更慢。",
+      "他没说话，我也不说。"
+    ],
+    "next": "s09_shiyi_field_003",
+    "note": "「他慢，我更慢」＝手法 3.5 孩子视角写大人；后半句是这一段的转折。"
+  },
+  {
+    "id": "s09_shiyi_field_003",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "村里的小学开了，门口贴着红纸。",
+      "有个孩子把课本扔到墙根。",
+      "我捡起来，书皮是牛皮纸的。"
+    ],
+    "next": "s09_shiyi_field_004",
+    "note": "1969 起学校「复课闹革命」，门口贴红纸是那个时期的常态。"
+  },
+  {
+    "id": "s09_shiyi_field_004",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "narrative",
+    "lines": [
+      "「傻子念什么书。」一个孩子说。",
+      "他抢过去，撕了几页。",
+      "撕的是语文。"
+    ],
+    "next": "s09_shiyi_field_005",
+    "note": "旧教材被当「大毒草」、用浆糊纸糊起来的年代，语文课本本来就是破的——这个孩子只是把已经糊住的几页撕了下来。"
+  },
+  {
+    "id": "s09_shiyi_field_005",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我没还手。",
+      "我把剩下那半本按在胸口。",
+      "一路走回家。"
+    ],
+    "grants": [
+      "item_torn_textbook"
+    ],
+    "next": "s09_shiyi_field_006",
+    "note": "物证④被撕破的课本。他不认字（原著：没上过学），所以「按在胸口」是他对书唯一的用法。"
+  },
+  {
+    "id": "s09_shiyi_field_006",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "那年夏天我发了一场烧。",
+      "烧到第三天，我说胡话。",
+      "老头用烧酒给我擦身子。"
+    ],
+    "next": "s09_shiyi_field_007"
+  },
+  {
+    "id": "s09_shiyi_field_007",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "大队部有个赤脚医生。",
+      "老头说：不用去。",
+      "他用被子把我捂了两夜。"
+    ],
+    "next": "s09_shiyi_field_008",
+    "note": "原著：「老头不愿带他看医生」。赤脚医生 1969 年已在农村铺开，但「不愿带他看」是老头自己的选择——不写理由。"
+  },
+  {
+    "id": "s09_shiyi_field_008",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "烧退了，人也傻了一半。",
+      "村里人叫我傻子。",
+      "我听见的时候，笑一下。"
+    ],
+    "next": "s09_shiyi_field_009",
+    "note": "原著：「烧傻了，从此看起来和一个傻子一样」。最后一句是全章共情的支点：他不知道那是在说他。"
+  },
+  {
+    "id": "s09_shiyi_field_009",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "两亩地，老头种了四十年。",
+      "他抽了四十年的烟。",
+      "烟锅里的灰从来不倒干净。"
+    ],
+    "next": "s09_shiyi_field_010",
+    "note": "蒙太奇。回扣物证①的烟锅。"
+  },
+  {
+    "id": "s09_shiyi_field_010",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "八十岁那年，他走不动了。",
+      "我扶他到门口，坐着晒太阳。",
+      "他把烟杆递给我。"
+    ],
+    "next": "s09_shiyi_field_011",
+    "note": "烟杆过手。物证①从老头转到世遗手里，章末再收一次。"
+  },
+  {
+    "id": "s09_shiyi_field_011",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "冬天，他躺下了，没起来。",
+      "我在他身边守了三天。",
+      "第三天早上，我去叫生产队的人。"
+    ],
+    "next": "s09_shiyi_field_012"
+  },
+  {
+    "id": "s09_shiyi_field_012",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "人走了，屋还是那间屋。",
+      "两亩地没人种，荒了一冬。",
+      "村里没人管我。"
+    ],
+    "next": "s09_shiyi_field_013",
+    "note": "原著：「可老头死后，就没人管他了。」"
+  },
+  {
+    "id": "s09_shiyi_field_013",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "我把烟杆揣在怀里。",
+      "烟锅里的灰，我也没倒。"
+    ],
+    "next": "ch03_end"
+  },
+  {
+    "id": "ch03_end",
+    "chapter": "ch03",
+    "scene": "s09_shiyi_field",
+    "type": "chapterEnd",
+    "lines": [
+      "两亩地，一间屋。",
+      "没有人问我是谁。"
+    ],
+    "variants": {
+      "M05": {
+        "mother": [
+          "有一年我开口问过：我娘呢。",
+          "老头说：没了。",
+          "两亩地，一间屋。没有人问我是谁。"
+        ],
+        "father": [
+          "有一年我开口问过：你不是我爹。",
+          "老头说：那你是我啥。",
+          "两亩地，一间屋。没有人问我是谁。"
+        ],
+        "none": [
+          "有一年我张了张嘴，没问出来。",
+          "那句话我记到今天。",
+          "两亩地，一间屋。没有人问我是谁。"
+        ]
+      }
+    },
+    "unlockCards": [
+      "card_abandoned"
+    ],
+    "note": "章末按 M05 给三种闪回＝F2 的落地：问出口（mother/father）就给出那一问，没出声（none）就给出那句没问出来的话。真相卡「弃养」在此解锁（半筐鸡蛋＋被撕破的课本都已入册）。"
+  },
+  {
+    "id": "puzzle_p3_caught_1",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "他们往这边看了一眼。",
+      "我趴在苇子底下没动。"
+    ],
+    "next": "puzzle_p3_r1"
+  },
+  {
+    "id": "puzzle_p3_caught_2",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "脚步声近了，又远了。",
+      "我把脸贴在土上。"
+    ],
+    "next": "puzzle_p3_r2"
+  },
+  {
+    "id": "puzzle_p3_caught_3",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "有人在沟沿上停下来。",
+      "他看了很久，才走。"
+    ],
+    "next": "puzzle_p3_r3"
+  },
+  {
+    "id": "puzzle_p3_r1",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "他们过来了。往哪儿躲？",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "苇塘的缺口",
+        "next": "puzzle_p3_r2"
+      },
+      {
+        "text": "旧磨盘",
+        "next": "puzzle_p3_caught_1"
+      },
+      {
+        "text": "干沟",
+        "next": "puzzle_p3_caught_1"
+      },
+      {
+        "text": "小土桥",
+        "next": "puzzle_p3_caught_1"
+      }
+    ],
+    "timed": {
+      "seconds": 20,
+      "defaultChoice": 3
+    }
+  },
+  {
+    "id": "puzzle_p3_r2",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "他们绕到场院那边去了。",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "苇塘的缺口",
+        "next": "puzzle_p3_caught_2"
+      },
+      {
+        "text": "旧磨盘",
+        "next": "puzzle_p3_caught_2"
+      },
+      {
+        "text": "干沟",
+        "next": "puzzle_p3_r3"
+      },
+      {
+        "text": "小土桥",
+        "next": "puzzle_p3_caught_2"
+      }
+    ],
+    "timed": {
+      "seconds": 20,
+      "defaultChoice": 0
+    }
+  },
+  {
+    "id": "puzzle_p3_r3",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "memory",
+    "speaker": "shian",
+    "prompt": "这一回，他们散开找了。",
+    "lines": [
+      "（回忆）"
+    ],
+    "choices": [
+      {
+        "text": "苇塘的缺口",
+        "next": "puzzle_p3_caught_3"
+      },
+      {
+        "text": "旧磨盘",
+        "next": "puzzle_p3_done"
+      },
+      {
+        "text": "干沟",
+        "next": "puzzle_p3_caught_3"
+      },
+      {
+        "text": "小土桥",
+        "next": "puzzle_p3_caught_3"
+      }
+    ],
+    "timed": {
+      "seconds": 20,
+      "defaultChoice": 0
+    }
+  },
+  {
+    "id": "puzzle_p3_done",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "我在磨盘后头蹲了很久。",
+      "等没声了才出来。"
+    ],
+    "next": "s08_egg_road_016"
+  },
+  {
+    "id": "puzzle_p3_nothing",
+    "chapter": "ch03",
+    "scene": "s08_egg_road",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "那片苇塘藏不住人。",
+      "水太浅。"
+    ],
+    "next": "s08_egg_road_004"
+  }
+]

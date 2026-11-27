@@ -1,0 +1,233 @@
+[
+  {
+    "id": "prologue_entry",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "大舅是去年冬天没的。开春我回来办他的事。",
+      "屋在村东头，三间瓦房，院墙塌了半边。",
+      "我把车停在村口，走过去。"
+    ],
+    "next": "s01_empty_house_002"
+  },
+  {
+    "id": "s01_empty_house_002",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "天黑透了。村里没有路灯，家家户户都黑着。",
+      "大舅那扇门上贴着一张春联，红纸褪成了粉。",
+      "我摸出钥匙。"
+    ],
+    "next": "s01_empty_house_003"
+  },
+  {
+    "id": "s01_empty_house_003",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "钥匙插在锁孔里，转了半圈，转不动。",
+      "我以为锁死了，用力推了一下。",
+      "门开了。锁早就不管用了。"
+    ],
+    "next": "s01_empty_house_004"
+  },
+  {
+    "id": "s01_empty_house_004",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "一股灰味。还有酒味，散了很久，淡淡的。",
+      "堂屋中间一张桌，两把椅子。",
+      "桌上落了一层灰，厚得能写字。"
+    ],
+    "next": "s01_empty_house_005"
+  },
+  {
+    "id": "s01_empty_house_005",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "灰上有一道印子，方方的，是册子压出来的。",
+      "旁边还有一个圆圈，杯底那么大。",
+      "他最后那几个月，每天晚上都坐在这儿。"
+    ],
+    "next": "s01_empty_house_006"
+  },
+  {
+    "id": "s01_empty_house_006",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "墙根一排空酒瓶，四个，都空着。",
+      "我扶正了两个，又把它们码齐。",
+      "有一只滚了半圈才停。"
+    ],
+    "next": "s01_empty_house_007"
+  },
+  {
+    "id": "s01_empty_house_007",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "灶间的锅还扣着，锅底一层黑。",
+      "碗柜里倒扣着几只碗，摞得整整齐齐。",
+      "碗柜玻璃上贴着一张年画，边角翘起来了。"
+    ],
+    "next": "s01_empty_house_008"
+  },
+  {
+    "id": "s01_empty_house_008",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "门后挂着一件褂子，深色的。",
+      "肩上落了一层灰，是一整年的灰。",
+      "我把它往里推了推。"
+    ],
+    "next": "s01_empty_house_009"
+  },
+  {
+    "id": "s01_empty_house_009",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "墙上钉着一个相框，框里是空的。",
+      "钉子周围有一圈浅色，别的都褪了，它没有。",
+      "相片被人取走了。"
+    ],
+    "next": "s01_empty_house_010",
+    "note": "相框就是 1985 年挂全家福的那个位置——钉子周围的浅印是几十年遮出来的。"
+  },
+  {
+    "id": "s01_empty_house_010",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "桌上压着一个牛皮纸封皮的册子。",
+      "封皮上没有字。"
+    ],
+    "next": "s01_empty_house_011"
+  },
+  {
+    "id": "s01_empty_house_011",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "我翻开。第一页是一九八五年三月。",
+      "底下是一笔一笔的账：化肥、水、煤。",
+      "字迹很正，一笔一画。"
+    ],
+    "next": "s01_empty_house_012"
+  },
+  {
+    "id": "s01_empty_house_012",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "大舅连小学都没念完。",
+      "他记账记了四十年。",
+      "四十年，每一笔都写得这么正。"
+    ],
+    "next": "s01_empty_house_013"
+  },
+  {
+    "id": "s01_empty_house_013",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "中间有几十页是空的。",
+      "空页上落着灰，灰上有折痕。",
+      "他翻过这些页。很多次。"
+    ],
+    "next": "s01_empty_house_014"
+  },
+  {
+    "id": "s01_empty_house_014",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "有一张东西从册子里滑出来，掉在地上。",
+      "是一张照片。",
+      "五个人。"
+    ],
+    "next": "s01_empty_house_015"
+  },
+  {
+    "id": "s01_empty_house_015",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "五个人挤在一扇门框里。",
+      "门框外面是一片麦田，绿的。",
+      "最小的那个闭着眼。"
+    ],
+    "next": "s01_empty_house_016"
+  },
+  {
+    "id": "s01_empty_house_016",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "站在边上那个女孩是我妈。",
+      "她那年七岁，梳着辫子，没笑。",
+      "我妈没跟我说过这张照片。"
+    ],
+    "next": "s01_empty_house_017"
+  },
+  {
+    "id": "s01_empty_house_017",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "line",
+    "speaker": "jiaman",
+    "lines": [
+      "我翻过来。背面有一行字，被水洇开了。",
+      "只认得出一个“八”字。",
+      "照片里最小的那个孩子，我没见过。"
+    ],
+    "next": "prologue_end"
+  },
+  {
+    "id": "prologue_end",
+    "chapter": "prologue",
+    "scene": "s01_empty_house",
+    "type": "chapterEnd",
+    "lines": [
+      "我翻到照片后面那一页。",
+      "上面只写着一行字：三月十七。"
+    ]
+  }
+]

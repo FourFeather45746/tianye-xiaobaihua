@@ -1,0 +1,94 @@
+name: 玩家反馈 / Bug 报告
+description: 报 bug 请一定填上"版本号"和"玩到哪一章"，能省掉一轮问答
+title: "[Bug] "
+labels: ["bug", "玩家反馈"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你玩《田野里的小白花》。
+
+        **请务必填下面两项**，它们能省掉一轮来回问答：
+        1. **版本号** —— 标题界面右下角那一行，形如 `v0.1.0 · 2026-11-26`
+        2. **你玩到哪一章** —— 标题界面「继续」下面会显示上次在哪
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      description: 标题界面右下角那一行，照抄即可
+      placeholder: "v0.1.0 · 2026-11-26"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: 你玩到哪一章
+      options:
+        - 标题界面（还没开始）
+        - 序章
+        - 1985 欢
+        - 1990 默
+        - 1969 遗
+        - 1990 罪
+        - 2018 离
+        - 2026 梦
+        - 2026 归
+        - 结局（不知道算哪一章）
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 在哪儿玩的
+      options:
+        - 网页版（GitHub Pages 或其他链接）
+        - 下载的离线版（解压后双击 play.cmd / play.sh）
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 设备与浏览器
+      description: 例如 "Windows 11 + Chrome 130" / "iPhone 13 + Safari"
+      placeholder: "Windows 11 + Chrome 130"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: 问题类型
+      options:
+        - 页面打不开 / 白屏
+        - 卡住 / 点不动
+        - 画面显示不对
+        - 声音有问题
+        - 存档丢了 / 进度不对
+        - 文字 / 剧情读着别扭
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 怎么复现
+      description: 一步一步说。写清楚你点了哪里、期望发生什么、实际发生了什么
+      placeholder: |
+        1. 打开游戏，点「开始新游戏」
+        2. 往前走了大约二十屏
+        3. 期望：出现章节卡；实际：直接黑屏了
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他想说的
+      description: 报错截图、控制台里的红字，都可以贴在这里
+    validations:
+      required: false

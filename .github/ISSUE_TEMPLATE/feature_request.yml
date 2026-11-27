@@ -1,0 +1,35 @@
+name: 建议 / 想法
+description: 剧情、玩法、体验上的任何想法
+title: "[建议] "
+labels: ["enhancement", "玩家反馈"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 你想聊什么
+      description: 想到哪儿写到哪儿，不用组织语言
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 大概是哪一类
+      options:
+        - 剧情 / 文本
+        - 玩法 / 解谜
+        - 界面 / 操作
+        - 音乐 / 音效
+        - 美术 / 画面
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 你玩的版本号
+      description: 标题界面右下角那一行
+      placeholder: "v0.1.0 · 2026-11-26"
+    validations:
+      required: false

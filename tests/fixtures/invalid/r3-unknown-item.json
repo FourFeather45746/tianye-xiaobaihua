@@ -1,0 +1,8 @@
+{
+  "name": "r3-unknown-item",
+  "rule": "R3",
+  "expect": "error",
+  "why": "grants 里写了一个物证表里没有的 id。这类错在运行时表现为『捡不到东西』，很难查，必须在构建期拦住。",
+  "mutate": [{ "path": "decisionNodes.nodes.0.grants", "value": ["item_not_in_table"] }],
+  "messageIncludes": "item_not_in_table"
+}

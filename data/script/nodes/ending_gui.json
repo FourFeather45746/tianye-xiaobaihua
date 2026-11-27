@@ -1,0 +1,933 @@
+[
+  {
+    "id": "ending_entry",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "终。"
+    ],
+    "next": "ending_router",
+    "note": "**锚点，运行时不会播到。**存在的唯一理由是让 validate 的 R1 能从 entryNode 出发 BFS 到全部结局节点。"
+  },
+  {
+    "id": "ending_router",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "memory",
+    "speaker": "jiaman",
+    "prompt": "结局",
+    "lines": [
+      "（路由节点）"
+    ],
+    "choices": [
+      {
+        "text": "春信",
+        "next": "ending_E1_001"
+      },
+      {
+        "text": "荒地",
+        "next": "ending_E2_001"
+      },
+      {
+        "text": "守碑",
+        "next": "ending_E3_001"
+      },
+      {
+        "text": "还债",
+        "next": "ending_E4_001"
+      },
+      {
+        "text": "麦浪",
+        "next": "ending_E5_001"
+      }
+    ],
+    "timed": {
+      "seconds": 15,
+      "defaultChoice": 0
+    },
+    "note": "**锚点，运行时不会播到。**五个选项是给 R1 的 BFS 提供多出口（next 是单值，走不到另外四个结局入口）。玩家永远看不到这一屏。"
+  },
+  {
+    "id": "ending_E1_001",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "田埂上的草被鞋底压倒，又慢慢起来。",
+      "坟那边没有声音。"
+    ],
+    "next": "ending_E1_002"
+  },
+  {
+    "id": "ending_E1_002",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "秋天我把三亩地翻了一遍。",
+      "荠菜籽撒在翻过的土上。",
+      "盖一层干草。"
+    ],
+    "variants": {
+      "M16": {
+        "planted": [
+          "秋天我把三亩地翻了一遍。",
+          "荠菜籽撒在翻过的土上。",
+          "盖一层干草。"
+        ],
+        "notPlanted": [
+          "秋天我回学校去了。",
+          "地翻了一遍，没种。",
+          "到春天还是空的。"
+        ]
+      }
+    },
+    "next": "ending_E1_003",
+    "note": "荠菜秋播越冬，合法。**M16 切的是有没有种**——荠菜不是每年都能种上的。"
+  },
+  {
+    "id": "ending_E1_003",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "timeCard": "第二年清明",
+    "lines": [
+      "坟边的草长到脚踝。"
+    ],
+    "next": "ending_E1_004"
+  },
+  {
+    "id": "ending_E1_004",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "土堆边上立着一块石头。",
+      "没有字。"
+    ],
+    "next": "ending_E1_005",
+    "note": "**不说是给谁的**（见施工图 §3.2）。这块石头紧挨着 s24 近景层里那块歪着的旧碑。"
+  },
+  {
+    "id": "ending_E1_005",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "搬了两趟。",
+      "第二趟差点滑下去。"
+    ],
+    "next": "ending_E1_006"
+  },
+  {
+    "id": "ending_E1_006",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "那块石头是从夜里的地里搬来的。",
+      "棱角上有一小块颜色深。"
+    ],
+    "variants": {
+      "M18": {
+        "stone": [
+          "那块石头是从夜里的地里搬来的。",
+          "棱角上有一小块颜色深。"
+        ],
+        "light": [
+          "手电我放在坟前了。",
+          "电池早没了。",
+          "玻璃上蒙着一层雾。"
+        ],
+        "hand": [
+          "坟前的土是湿的。",
+          "上面有一个手印。",
+          "按得很实。"
+        ]
+      }
+    },
+    "next": "ending_E1_007",
+    "note": "**stone 分支是物证 item_stone_edge 的原文回声**（「棱上有一小块颜色深」）。不解释那块颜色为什么深。"
+  },
+  {
+    "id": "ending_E1_007",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "三亩地的荠菜开了。",
+      "贴着地皮。",
+      "开得比原来少。"
+    ],
+    "next": "ending_E1_008"
+  },
+  {
+    "id": "ending_E1_008",
+    "chapter": "ending",
+    "scene": "s26_village",
+    "type": "narrative",
+    "timeCard": "清明，一年一回",
+    "lines": [
+      "上山就我一个。",
+      "路上碰见几个挑担的。"
+    ],
+    "variants": {
+      "M17": {
+        "together": [
+          "上山有人陪着。",
+          "路窄，要前后走。"
+        ],
+        "alone": [
+          "上山就我一个。",
+          "路上碰见几个挑担的。"
+        ]
+      }
+    },
+    "next": "ending_E1_009"
+  },
+  {
+    "id": "ending_E1_009",
+    "chapter": "ending",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "村口那棵老树还在。",
+      "有人跟我打招呼。"
+    ],
+    "next": "ending_E1_010"
+  },
+  {
+    "id": "ending_E1_010",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "地是家里的了。",
+      "我每年种一次。"
+    ],
+    "next": "ending_E1_011"
+  },
+  {
+    "id": "ending_E1_011",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "坟边的白花开了一片。",
+      "碗是新的。"
+    ],
+    "next": "ending_E1_012"
+  },
+  {
+    "id": "ending_E1_012",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "小白花还是开着。"
+    ],
+    "next": "ending_final",
+    "note": "**E1 末句，写死在第七章施工图 §6.4。**不解释。"
+  },
+  {
+    "id": "ending_E2_001",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "我没回头看坟。"
+    ],
+    "next": "ending_E2_002"
+  },
+  {
+    "id": "ending_E2_002",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "合同签了字。",
+      "按的是我的手印。"
+    ],
+    "variants": {
+      "M15": {
+        "keep": [
+          "合同签了字。",
+          "按的是我的手印。"
+        ],
+        "sell": [
+          "合同签了字。",
+          "按的是我的手印。"
+        ],
+        "idle": [
+          "合同还在兜里。",
+          "没人来收。"
+        ]
+      }
+    },
+    "next": "ending_E2_003",
+    "note": "E2 只在 F6=sell / idle 时出现，keep 分支写不到；**但 variants 的三个取值必须都填**，否则 schema 的 minProperties 与校验会拦。keep 与 sell 同文是因为 E2 与 keep 不同路。"
+  },
+  {
+    "id": "ending_E2_003",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "timeCard": "秋天",
+    "lines": [
+      "荠菜连根被拔出来。",
+      "根上带着土。",
+      "拔的人手很快。"
+    ],
+    "next": "ending_E2_004"
+  },
+  {
+    "id": "ending_E2_004",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "地翻了一遍。",
+      "耙子过去，一道一道的垄。",
+      "麦种撒下去。"
+    ],
+    "next": "ending_E2_005",
+    "note": "**农事**：华北冬小麦九、十月播种。这屏的时间卡是「秋天」，合法。"
+  },
+  {
+    "id": "ending_E2_005",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "土是干的。",
+      "再没有别的东西从土里长出来。"
+    ],
+    "next": "ending_E2_006"
+  },
+  {
+    "id": "ending_E2_006",
+    "chapter": "ending",
+    "scene": "s01_empty_house",
+    "type": "narrative",
+    "timeCard": "第二年",
+    "lines": [
+      "房子空着。",
+      "门框上的钉子还在。"
+    ],
+    "next": "ending_E2_007"
+  },
+  {
+    "id": "ending_E2_007",
+    "chapter": "ending",
+    "scene": "s01_empty_house",
+    "type": "narrative",
+    "lines": [
+      "没有人来。",
+      "窗台的灰厚了一层。"
+    ],
+    "next": "ending_E2_008"
+  },
+  {
+    "id": "ending_E2_008",
+    "chapter": "ending",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "timeCard": "后来",
+    "lines": [
+      "我没再回来。"
+    ],
+    "next": "ending_E2_009"
+  },
+  {
+    "id": "ending_E2_009",
+    "chapter": "ending",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "行李在背包里。",
+      "走的时候天已经黑了。"
+    ],
+    "next": "ending_E2_010",
+    "note": "**s20 是夜景**，所以是「天已经黑了」，不是早上。"
+  },
+  {
+    "id": "ending_E2_010",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "三亩地是麦子。",
+      "麦子比荠菜高。",
+      "过路的人看不见地皮。"
+    ],
+    "next": "ending_E2_011",
+    "note": "**小白花消失**——不写「消失了」，写「看不见地皮」。"
+  },
+  {
+    "id": "ending_E2_011",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "地是空的。",
+      "这回是真的空。"
+    ],
+    "next": "ending_final",
+    "note": "**E2 末句。写空地，不写「荒凉」**（第七章施工图 §6.4 明令）。"
+  },
+  {
+    "id": "ending_E3_001",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "站在坟边没有出声。"
+    ],
+    "next": "ending_E3_002"
+  },
+  {
+    "id": "ending_E3_002",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "手电我放在坟前了。",
+      "电池早没了。"
+    ],
+    "variants": {
+      "M18": {
+        "stone": [
+          "那块石头是从夜里的地里搬来的。",
+          "棱角上有一小块颜色深。"
+        ],
+        "light": [
+          "手电我放在坟前了。",
+          "电池早没了。",
+          "玻璃上蒙着一层雾。"
+        ],
+        "hand": [
+          "坟前的土是湿的。",
+          "上面有一个手印。",
+          "按得很实。"
+        ]
+      }
+    },
+    "next": "ending_E3_003"
+  },
+  {
+    "id": "ending_E3_003",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "碗底那层米汤印干了。"
+    ],
+    "next": "ending_E3_004"
+  },
+  {
+    "id": "ending_E3_004",
+    "chapter": "ending",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "timeCard": "过了一个冬天",
+    "lines": [
+      "大舅那间屋我住下了。"
+    ],
+    "next": "ending_E3_005"
+  },
+  {
+    "id": "ending_E3_005",
+    "chapter": "ending",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "床底那排空酒瓶还在。",
+      "我没扔。"
+    ],
+    "next": "ending_E3_006",
+    "note": "s23 近景层就是「床底下一排空酒瓶」——**这是那个空酒瓶物证的来处**，不解释。"
+  },
+  {
+    "id": "ending_E3_006",
+    "chapter": "ending",
+    "scene": "s23_uncle_old_house",
+    "type": "narrative",
+    "lines": [
+      "灶是冷的。",
+      "我换了个煤球炉。"
+    ],
+    "next": "ending_E3_007"
+  },
+  {
+    "id": "ending_E3_007",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "土堆上的草我年年割。",
+      "割完压一层土。"
+    ],
+    "next": "ending_E3_008",
+    "note": "**代替大舅守在小土堆旁**——只写动作，不写「我接替他」。"
+  },
+  {
+    "id": "ending_E3_008",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "这话我不跟人说。"
+    ],
+    "next": "ending_E3_009"
+  },
+  {
+    "id": "ending_E3_009",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "大舅的坟在另一边。",
+      "两座坟挨着。"
+    ],
+    "next": "ending_E3_010"
+  },
+  {
+    "id": "ending_E3_010",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "三亩地是我的了。",
+      "种什么，我自己说了算。"
+    ],
+    "next": "ending_E3_011"
+  },
+  {
+    "id": "ending_E3_011",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "荠菜自己长起来。",
+      "开得不多。"
+    ],
+    "variants": {
+      "M16": {
+        "planted": [
+          "荠菜自己长起来。",
+          "开得不多。"
+        ],
+        "notPlanted": [
+          "地翻了一遍。",
+          "种的是麦子。"
+        ]
+      }
+    },
+    "next": "ending_E3_012"
+  },
+  {
+    "id": "ending_E3_012",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "碗还是那只碗。"
+    ],
+    "next": "ending_final",
+    "note": "**E3 末句，写死在第七章施工图 §6.4。**"
+  },
+  {
+    "id": "ending_E4_001",
+    "chapter": "ending",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "那一夜的事我写下来了。"
+    ],
+    "next": "ending_E4_002",
+    "note": "**敏感题材红线**（T4 契约 §5）：只写「写下来了」这一事实，不复述过程。Ch.4 已经演过了，这里不复演。"
+  },
+  {
+    "id": "ending_E4_002",
+    "chapter": "ending",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "写了三千多字，删掉一半。"
+    ],
+    "next": "ending_E4_003"
+  },
+  {
+    "id": "ending_E4_003",
+    "chapter": "ending",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "不写名字。",
+      "写的是「杨家村一户」。"
+    ],
+    "next": "ending_E4_004"
+  },
+  {
+    "id": "ending_E4_004",
+    "chapter": "ending",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "timeCard": "两个月后",
+    "lines": [
+      "县志馆来电话。",
+      "问我要原稿。"
+    ],
+    "next": "ending_E4_005"
+  },
+  {
+    "id": "ending_E4_005",
+    "chapter": "ending",
+    "scene": "s19_empty_house_night",
+    "type": "narrative",
+    "lines": [
+      "稿子寄走了。"
+    ],
+    "next": "ending_E4_006"
+  },
+  {
+    "id": "ending_E4_006",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "两座坟并排了。",
+      "中间隔着半步。"
+    ],
+    "next": "ending_E4_007"
+  },
+  {
+    "id": "ending_E4_007",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "手电我放在坟前了。",
+      "电池早没了。"
+    ],
+    "variants": {
+      "M18": {
+        "stone": [
+          "那块石头是从夜里的地里搬来的。",
+          "棱角上有一小块颜色深。"
+        ],
+        "light": [
+          "手电我放在坟前了。",
+          "电池早没了。",
+          "玻璃上蒙着一层雾。"
+        ],
+        "hand": [
+          "坟前的土是湿的。",
+          "上面有一个手印。",
+          "按得很实。"
+        ]
+      }
+    },
+    "next": "ending_E4_008"
+  },
+  {
+    "id": "ending_E4_008",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "碗我留在坟前了。"
+    ],
+    "next": "ending_E4_009"
+  },
+  {
+    "id": "ending_E4_009",
+    "chapter": "ending",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "我没跟村里人说。",
+      "稿子寄出去就走了。"
+    ],
+    "variants": {
+      "M19": {
+        "say": [
+          "我跟村里人说了。",
+          "说完还是没人接话。"
+        ],
+        "write": [
+          "我没跟村里人说。",
+          "稿子寄出去就走了。"
+        ],
+        "silent": [
+          "我没跟村里人说。",
+          "稿子寄出去就走了。"
+        ]
+      }
+    },
+    "next": "ending_E4_010",
+    "note": "**M19 切的是「说没说」。**E4 不会在 F7=silent 时出现，silent 分支与 write 同文只是占位。"
+  },
+  {
+    "id": "ending_E4_010",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "地卖了。",
+      "价钱写在纸上。"
+    ],
+    "variants": {
+      "M15": {
+        "keep": [
+          "地契上还是我的名字。",
+          "没有转手。"
+        ],
+        "sell": [
+          "地卖了。",
+          "价钱写在纸上。"
+        ],
+        "idle": [
+          "地空着。",
+          "文书上写着「暂不流转」。"
+        ]
+      }
+    },
+    "next": "ending_E4_011"
+  },
+  {
+    "id": "ending_E4_011",
+    "chapter": "ending",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "三亩地有人种上了荠菜。",
+      "开得很密。"
+    ],
+    "variants": {
+      "M16": {
+        "planted": [
+          "三亩地有人种上了荠菜。",
+          "开得很密。"
+        ],
+        "notPlanted": [
+          "三亩地翻过了。",
+          "土是平的。"
+        ]
+      }
+    },
+    "next": "ending_E4_012"
+  },
+  {
+    "id": "ending_E4_012",
+    "chapter": "ending",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "timeCard": "开春",
+    "lines": [
+      "行李在背包里。",
+      "走的时候天已经黑了。"
+    ],
+    "next": "ending_E4_013"
+  },
+  {
+    "id": "ending_E4_013",
+    "chapter": "ending",
+    "scene": "s20_village_entrance",
+    "type": "narrative",
+    "lines": [
+      "村口那条路通到国道。",
+      "回头看不见房子。"
+    ],
+    "next": "ending_E4_014",
+    "note": "**写离开，不写后悔**（第七章施工图 §6.4 明令）。全屏没有出现任何情绪词。"
+  },
+  {
+    "id": "ending_E4_014",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "小白花还有。",
+      "开在别人家的地里。"
+    ],
+    "next": "ending_final"
+  },
+  {
+    "id": "ending_E5_001",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "碗还供在坟前。",
+      "米汤印是干的。"
+    ],
+    "next": "ending_E5_002"
+  },
+  {
+    "id": "ending_E5_002",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "我不知道是谁放的。",
+      "也不知道放了多久。"
+    ],
+    "next": "ending_E5_003",
+    "note": "**并置点①：碗。**不许暗示是谁。"
+  },
+  {
+    "id": "ending_E5_003",
+    "chapter": "ending",
+    "scene": "s26_village",
+    "type": "narrative",
+    "lines": [
+      "村口那棵树下又说起那辆车。",
+      "开车的是本村的。",
+      "在外头飘了几十年。"
+    ],
+    "next": "ending_E5_004",
+    "note": "**并置点②：村里人说的话。**Ch.7 s28_005 已经摆过一次，这里是村里人又说了一遍——**措辞不许与 Ch.7 那三行相同**。不给名字、不给血缘。"
+  },
+  {
+    "id": "ending_E5_004",
+    "chapter": "ending",
+    "scene": "s26_village",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "他回来找儿子。"
+    ],
+    "next": "ending_E5_005",
+    "note": "**就这一句。**不接「找了很久」「没找到」——那是 Ch.7 村民的话，不是家满的。"
+  },
+  {
+    "id": "ending_E5_005",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "白花今年开得早。"
+    ],
+    "next": "ending_E5_006",
+    "note": "**并置点③：白花。**Ch.7 s28_006 已经写过「坟边一丛白花开得正好」，这里换个说法，**不许说破「跟四十年前一样」**。"
+  },
+  {
+    "id": "ending_E5_006",
+    "chapter": "ending",
+    "scene": "s24_graveyard",
+    "type": "narrative",
+    "lines": [
+      "小土堆上的草没有割。",
+      "旁边那座新坟压着石头。"
+    ],
+    "next": "ending_E5_007"
+  },
+  {
+    "id": "ending_E5_007",
+    "chapter": "ending",
+    "scene": "s29_mai_wave",
+    "type": "narrative",
+    "timeCard": "第二年五月",
+    "lines": [
+      "地里的麦子黄了。",
+      "风一过，整片地翻过去。"
+    ],
+    "next": "ending_E5_008",
+    "note": "**农事**：去年秋播的冬小麦，第二年五月灌浆泛黄。合法。s29 是新场景，见 §7。"
+  },
+  {
+    "id": "ending_E5_008",
+    "chapter": "ending",
+    "scene": "s29_mai_wave",
+    "type": "narrative",
+    "lines": [
+      "翻过去是一片黄。",
+      "再翻回来，还是一片。"
+    ],
+    "next": "ending_E5_009"
+  },
+  {
+    "id": "ending_E5_009",
+    "chapter": "ending",
+    "scene": "s29_mai_wave",
+    "type": "narrative",
+    "lines": [
+      "麦穗擦过去，响。"
+    ],
+    "next": "ending_E5_010"
+  },
+  {
+    "id": "ending_E5_010",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "白花开在坟边。",
+      "开得跟麦子一个方向。"
+    ],
+    "next": "ending_E5_011"
+  },
+  {
+    "id": "ending_E5_011",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "手电我放在坟前了。",
+      "电池早没了。"
+    ],
+    "variants": {
+      "M18": {
+        "stone": [
+          "那块石头是从夜里的地里搬来的。",
+          "棱角上有一小块颜色深。"
+        ],
+        "light": [
+          "手电我放在坟前了。",
+          "电池早没了。",
+          "玻璃上蒙着一层雾。"
+        ],
+        "hand": [
+          "坟前的土是湿的。",
+          "上面有一个手印。",
+          "按得很实。"
+        ]
+      }
+    },
+    "next": "ending_E5_012",
+    "note": "**E5 的 F3 必然是 light**，所以实际读到的是 light 分支。三个分支都写，是为了 schema 与二周目的完整性。"
+  },
+  {
+    "id": "ending_E5_012",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "他没找到儿子。",
+      "也不知道自己撞死的是谁。"
+    ],
+    "next": "ending_final",
+    "note": "**E5 末句，写死在第七章施工图 §6.2。一个字都不要多。**"
+  },
+  {
+    "id": "ending_final",
+    "chapter": "ending",
+    "scene": "s28_ending_flower",
+    "type": "chapterEnd",
+    "lines": [
+      "（结局卡）"
+    ],
+    "note": "**五个结局的末节点都指向这里。**结局卡显示哪个结局，由 state.ending 决定——本节点不知道自己在演哪个结局。chapter === 'ending' 时不推进下一章，改为弹结局卡。"
+  }
+]

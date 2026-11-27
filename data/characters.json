@@ -1,0 +1,221 @@
+{
+  "_comment": "角色名录。剧本里 speaker / present 用的角色 id 必须在这份名录里；R16 查它，不查立绘表。",
+  "_rules": [
+    "characters[].id 是全作角色 id 的唯一权威。写进剧本的 id 必须逐字对得上",
+    "portrait 指向立绘角色 id（对应 data/manifest.json 的 portraits 键）；null = 剪影人物，只活在背景层与叙述里",
+    "剪影人物可以写进 present（在场但不说话）。运行时没有立绘就静默跳过，并警告一次——不报错、不阻断",
+    "aliases 里的 id 是别名，运行时归一到主 id。剧本写别名，校验按主 id 判",
+    "shiyi_young 的 portrait 为 null：少年套还没出图（等额度）。出图后由设计侧改成 'shiyi_young' 并在 manifest 登记"
+  ],
+  "characters": [
+    {
+      "id": "jiaman",
+      "name": "张家满",
+      "portrait": "jiaman",
+      "chapters": [
+        "ch06",
+        "ch07"
+      ],
+      "note": "主 playable。白华之子，11 岁丧母，19 岁回村处理遗产。**2018 年（Ch.5）他 11 岁，那一段用 jiaman_11**——19 岁的立绘不能拿来演 11 岁"
+    },
+    {
+      "id": "jiaman_11",
+      "name": "家满",
+      "portrait": "jiaman_11",
+      "chapters": [
+        "ch05"
+      ],
+      "note": "11 岁的家满，Ch.5 全章的叙述者。立绘 4 张（front/expr_2/expr_3/back）2026-11-19 已入库：front 半身、expr_2 睁眼张嘴（shock）、expr_3 低头闭眼（grief）、back 背面全身；三张半身已统一到同一裁切线与同一张脸的大小（规则见 tools/_ingest_doubao_out.py 的 HEAD_ALIGN）。**别名 jiaman_11→jiaman_11 保持**：core 内置的 jiaman_11→jiaman 会把 19 岁的脸用到 2018 年"
+    },
+    {
+      "id": "shiping",
+      "name": "世平",
+      "portrait": "shiping",
+      "chapters": [
+        "ch01",
+        "ch04",
+        "ch05",
+        "ch06"
+      ],
+      "note": "家满的大舅，不是父亲。失手打死世遗后终生酗酒独居，2025 冬夜死于世安坟旁。Ch.5：中秋前夜开夜车送妹妹和家满回村，车祸中活下来，捡起妹妹的围巾叠好。**罪章（Ch.4）里他不具名也不出画**——那一夜的男人只是「一个来打人的人」。2018 年那段见 shiping_2018。"
+    },
+    {
+      "id": "shiping_2018",
+      "name": "大舅",
+      "portrait": "shiping_2018",
+      "chapters": [
+        "ch05"
+      ],
+      "note": "世平 2018 年的样子，五十一岁。**ch05 不显名**：名牌写「大舅」，不露「世平」。立绘已于 2026-11-25 重出（front / expr_2 / expr_3 / back 四张，51 岁），manifest 指向 portraits/shiping_2018/，不再复用 1990 那张。"
+    },
+    {
+      "id": "baihua",
+      "name": "白华",
+      "portrait": "baihua",
+      "chapters": [
+        "ch01",
+        "ch04",
+        "ch05",
+        "ch06"
+      ],
+      "note": "家满的母亲。2018 年车祸去世。**罪章（Ch.4）里她不再出声也不出画**——那一夜的事要等 Ch.5 的「母亲」和 Ch.6 的旧照片才认人。1990 年那段见 ch04（不出画）；2018 年那段见 baihua_2018。"
+    },
+    {
+      "id": "baihua_2018",
+      "name": "母亲",
+      "portrait": "baihua_2018",
+      "chapters": [
+        "ch05"
+      ],
+      "note": "白华 2018 年的样子，四十六岁。**ch05 不显名**：名牌写「母亲」。立绘已于 2026-11-25 重出（front / expr_2 / expr_3 / back 四张，46 岁），manifest 指向 portraits/baihua_2018/，不再复用 1990 那张。"
+    },
+    {
+      "id": "shian",
+      "name": "世安（少年）",
+      "portrait": "shian",
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch06"
+      ],
+      "note": "全作象征。旱年力竭身亡，葬于田边小土堆。**Ch.6（2026）里以「梦里那个孩子」的身份领家满走一遍那一夜**：满身尘土、十来岁、笑得很灿烂、**全章一句话不说，只用手势**（原著：「小伙子也没说啥，只是示意家满跟着他走」）。梦里的世安领家满上土坡（s24），那里有一个土堆和一个新坟"
+    },
+    {
+      "id": "shian_child",
+      "name": "世安（幼年）",
+      "portrait": "shian_child",
+      "chapters": [
+        "ch01"
+      ],
+      "note": "八岁"
+    },
+    {
+      "id": "shiyi",
+      "name": "世遗（成年）",
+      "portrait": "shiyi",
+      "chapters": [
+        "ch03",
+        "ch04"
+      ],
+      "note": "脸上两处烧伤疤。现有立绘是 16 岁以后的形象，Ch.3 幼年段不出立绘"
+    },
+    {
+      "id": "shiyi_young",
+      "name": "世遗（少年 13–17 岁）",
+      "portrait": "shiyi_young",
+      "chapters": [
+        "ch03"
+      ],
+      "note": "少年套已出 front（2026-11-16）。expr_2/expr_3/back 待出；图未到位的槽位运行时回落到 front，不报错。"
+    },
+    {
+      "id": "oldman",
+      "name": "养父（老头）",
+      "portrait": "oldman",
+      "chapters": [
+        "ch03"
+      ],
+      "note": "只活在 Ch.3，1989 冬死。台词全嵌在世遗的叙述里 → 只作 present 在场者出现"
+    },
+    {
+      "id": "grandma",
+      "name": "姥姥",
+      "portrait": "grandma",
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch06"
+      ],
+      "note": "洗衣、藏药瓶、白事从简。按改编取舍，Ch.6 戏份被砍成环境 → 靠 present 保住出场"
+    },
+    {
+      "id": "grandpa",
+      "name": "姥姥姥爷",
+      "portrait": null,
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch06"
+      ],
+      "note": "剪影。画进背景层，不由立绘层承担"
+    },
+    {
+      "id": "wild_kid_leader",
+      "name": "野孩子头领",
+      "portrait": null,
+      "chapters": [
+        "ch03"
+      ],
+      "note": "抢走半筐鸡蛋、点破有娘生没娘养的。剪影，台词用客观镜头写"
+    },
+    {
+      "id": "wild_kids",
+      "name": "野孩子（几个）",
+      "portrait": null,
+      "chapters": [
+        "ch03"
+      ],
+      "note": "剪影"
+    },
+    {
+      "id": "midwife",
+      "name": "接生的婆子",
+      "portrait": null,
+      "chapters": [
+        "ch03"
+      ],
+      "note": "1969 十一月接生，把孩子抱到老头门槛上。剪影"
+    },
+    {
+      "id": "villagers",
+      "name": "村里人",
+      "portrait": null,
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch06"
+      ],
+      "note": "群众，不是个体。剪影"
+    },
+    {
+      "id": "neighbor",
+      "name": "村中旧邻",
+      "portrait": null,
+      "chapters": [
+        "ch06"
+      ],
+      "note": "B11 追问的对象。剪影"
+    },
+    {
+      "id": "classmate",
+      "name": "同学",
+      "portrait": null,
+      "chapters": [
+        "ch05"
+      ],
+      "note": "B10 问起母亲的同学。剪影"
+    },
+    {
+      "id": "jiaman_father",
+      "name": "家满之父",
+      "portrait": null,
+      "chapters": [
+        "ch05",
+        "ch06"
+      ],
+      "note": "白华的丈夫，念过大学，早出晚归。仅提及。剪影"
+    },
+    {
+      "id": "driver",
+      "name": "归乡的司机",
+      "portrait": null,
+      "chapters": [
+        "ch06",
+        "ch07"
+      ],
+      "note": "漂泊数十年返乡寻子，车祸身亡。伏笔 / 彩蛋。剪影"
+    }
+  ],
+  "aliases": {}
+}

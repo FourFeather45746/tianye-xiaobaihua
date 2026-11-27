@@ -1,0 +1,8 @@
+{
+  "name": "r8-two-sources",
+  "rule": "R8",
+  "expect": "error",
+  "why": "F1 只应由 B03 写。若 B04 也写一次 F1，玩家在 B04 的选择会把 B03 的选择整个盖掉——「世安的质疑」从此不再反映玩家做过什么。这类覆盖不会有任何报错，只会在通关时表现为「我明明选过，怎么没影响」。",
+  "mutate": [{ "path": "decisionNodes.nodes.1.choices.0.set.F1", "value": true }],
+  "messageIncludes": "覆盖"
+}

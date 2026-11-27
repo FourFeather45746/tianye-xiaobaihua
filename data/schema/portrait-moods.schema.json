@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tianye.local/schema/portrait-moods.schema.json",
+  "title": "情绪标签翻译表 data/portrait-moods.json",
+  "$comment": "剧本只写 8 个全局标签（calm/warm/firm/tired/grief/shock/wild/blank）；这里把『角色 + 标签』翻成 manifest 里的表情键（front/expr_2/expr_3/back）。缺标签回落 default，default 再缺就回落 fallback。角色 id 必须在 manifest.portraits 里存在（校验规则 R7）。",
+  "type": "object",
+  "required": ["tags", "fallback", "roles"],
+  "additionalProperties": false,
+  "properties": {
+    "_comment": { "type": "string" },
+    "_rules": { "type": "array", "items": { "type": "string" } },
+    "note": { "type": "string" },
+    "tags": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": { "$ref": "https://tianye.local/schema/_defs.json#/definitions/moodTag" }
+    },
+    "tagDescriptions": { "type": "object" },
+    "fallback": { "const": "front" },
+    "aliases": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" }
+    },
+    "roles": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["default", "map"],
+        "additionalProperties": false,
+        "properties": {
+          "default": { "$ref": "https://tianye.local/schema/_defs.json#/definitions/moodTag" },
+          "map": {
+            "type": "object",
+            "propertyNames": {
+              "enum": ["calm", "warm", "firm", "tired", "grief", "shock", "wild", "blank"]
+            },
+            "additionalProperties": { "enum": ["front", "expr_2", "expr_3", "back"] }
+          }
+        }
+      }
+    }
+  }
+}

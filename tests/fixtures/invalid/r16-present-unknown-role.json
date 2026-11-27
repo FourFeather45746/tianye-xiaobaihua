@@ -1,0 +1,22 @@
+{
+  "name": "r16-present-unknown-role",
+  "rule": "R16",
+  "expect": "error",
+  "why": "角色名打错一个字母（oldman 写成 oldmam），那一屏就少一个人。渲染层是「查不到就静默跳过」，所以画面依然成立、剧情依然能走，只有对照分镜才发现少了个老头。这条必须是错误而不是警告。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r16_present_typo",
+        "chapter": "ch03",
+        "scene": "s07_old_mans_hall",
+        "type": "line",
+        "speaker": "shiyi",
+        "lines": ["（在场者错名探针）老头坐在门槛上。"],
+        "present": [{ "role": "oldmam" }]
+      }
+    }
+  ],
+  "messageIncludes": "不是已知角色"
+}

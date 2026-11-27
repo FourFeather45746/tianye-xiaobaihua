@@ -1,0 +1,9 @@
+# pnpm 11 起，本文件同时承担工作区声明与设置承载（package.json 的 "pnpm" 字段已不再被读取）。
+# packages 必须显式声明，否则单包目录不会被识别为工作区根。
+packages:
+  - '.'
+
+# esbuild 需要执行 postinstall 才会链接平台二进制；pnpm 11 用 allowBuilds 显式授权，
+# 不授权则 vite build 无法运行（install 也会以 ERR_PNPM_IGNORED_BUILDS 退出）。
+allowBuilds:
+  esbuild: true

@@ -1,0 +1,8 @@
+{
+  "name": "r2-mood-not-in-wordlist",
+  "rule": "R2",
+  "expect": "error",
+  "why": "M 标记写了一个 memoryMarks 词表里没有的值。词表是编剧和程序员的契约：值必须是词表里声明过的字符串，否则 T3 的文本变体匹配不到任何一行。",
+  "mutate": [{ "path": "decisionNodes.nodes.0.choices.0.set.M01", "value": "not_declared" }],
+  "messageIncludes": "M01"
+}

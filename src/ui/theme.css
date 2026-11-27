@@ -1,0 +1,381 @@
+/* ==========================================================================
+   田野里的小白花 · 设计令牌（T1）
+   本文件是全部视觉参数的唯一来源。任何组件不得硬编码颜色/字号/时长，
+   一律引用这里的 var(--*)。美术与 UI 调参只改本文件。
+   ========================================================================== */
+
+:root {
+  /* —— 纸与墨（宣纸底 + 墨色文字，5 级明度）—— */
+  --paper-0: #f6f2e7;
+  --paper-1: #edeae0; /* 基准纸色，canvas 背景与 body 同色，避免接缝 */
+  --paper-2: #e2dccb;
+  --paper-3: #d2c9b2;
+  --ink-0: #12110f;
+  --ink-1: #1c1b19; /* 正文墨色 */
+  --ink-2: #3a3733;
+  --ink-3: #6b655c;
+  --ink-4: #96907f;
+
+  /* —— 章节卡专用深底（黑场/书册/卡片）——
+     为什么不复用 --ink-0/--ink-1：那两级是"墨"，带一点纸的暖调；
+     章节卡是关灯后的场景，需要的是"没有光"，比墨更冷更沉。两套黑混用会在调色时打架。 */
+  --card-ink-0: #14130f;
+  --card-ink-1: #1d1b16;
+
+  /* —— 朱红点缀（印章、强调、焦点）—— 全片唯一的高饱和色 —— */
+  --seal: #9e3b2e;
+  --seal-light: #b8584a;
+  --seal-veil: rgba(158, 59, 46, 0.12);
+
+  /* —— 小白花 —— 只在"记住"的瞬间出现 —— */
+  --flower: #ffffff;
+
+  /* —— 年代色：每章切换 data-era 即换肤，不改组件 —— */
+  --era-1969-a: #8c8c88;
+  --era-1969-b: #4a4a46;
+  --era-1985-a: #8fa86b;
+  --era-1985-b: #d9c89a;
+  --era-1990-a: #b98b5e;
+  --era-1990-b: #7a4b2a;
+  --era-2018-a: #5c7a99;
+  --era-2018-b: #e8b36b;
+  --era-2026-a: #edeae0;
+  --era-2026-b: #5f7a6b;
+  --era-a: var(--era-2026-a);
+  --era-b: var(--era-2026-b);
+
+  /* —— 语义别名：组件只认这几个 —— */
+  --bg: var(--paper-1);
+  --fg: var(--ink-1);
+  --fg-mute: var(--ink-3);
+  --fg-faint: var(--ink-4);
+  --accent: var(--seal);
+  --line: rgba(28, 27, 25, 0.14);
+  --line-strong: rgba(28, 27, 25, 0.28);
+  --surface: rgba(246, 242, 231, 0.92);
+  --surface-solid: #f6f2e7;
+
+  /* —— 字体：T5 会替换为子集化的宋体（首包预算所限，先走系统字体）—— */
+  --font-serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  /* —— 字号：正文跟视口走，避免 1080p 上字太小、手机上字太大 —— */
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: clamp(14px, 0.95vw, 17px);
+  --fs-md: clamp(16px, 1.1vw, 20px);
+  --fs-lg: clamp(19px, 1.35vw, 25px);
+  --fs-xl: clamp(24px, 1.9vw, 36px);
+  --fs-2xl: clamp(30px, 2.6vw, 52px);
+  --fs-dialogue: clamp(17px, 1.35vw, 26px); /* 对话框正文专用 */
+  --lh-dialogue: 1.75;
+  --ls-dialogue: 0.02em;
+
+  /* —— 间距（4 的倍数）—— */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  --shadow-soft: 0 2px 10px rgba(28, 27, 25, 0.08);
+  --shadow-lift: 0 8px 28px rgba(28, 27, 25, 0.14);
+
+  /* —— 动效：一切过渡只用这三个时长 —— */
+  --dur-1: 120ms;
+  --dur-2: 280ms;
+  --dur-3: 420ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* —— 层级：数字写死，禁止组件自定义 z-index —— */
+  --z-world: 0;
+  --z-ui: 10;
+  --z-dialogue: 20;
+  --z-overlay: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+  /* 标题页（含那层 92% 半透明宣纸罩）。它比任何模态面板都高，
+     所以在标题页上再开的面板必须用 --z-modal-top，否则会被这张纸盖住。 */
+  --z-title: 60;
+  /* 盖在标题页之上的模态面板：存档 / 设置 / 结局图鉴 */
+  --z-modal-top: 70;
+
+  /* —— 版式度量：桌面 16:9 与移动 9:16 的差异全部集中在这里 —— */
+  /* 25%：四行正文按 1.75 行距排得下的下限。22% 时 1080 档四行会吃掉上下 padding，
+     纸的呼吸感没了——这个数是量出来的，不要凭感觉调小。 */
+  --dialogue-height: 25%;
+  --dialogue-pad: var(--sp-6) var(--sp-7);
+  --portrait-height: 72%;
+  --portrait-offset-y: 6%;
+  /* 在场者（T5.2 §F2）：淡墨——86% / 去饱和 60% / 略提亮 108% / 不透明度 92%。
+     这几个数是任务单定的，不要随手改：改强了会变成"两个人在抢戏"，
+     改弱了（尤其是往暗里改）在场者的脸就糊成黑块，present[].mood 等于白写。 */
+  --portrait-present-scale: 0.86;
+  --portrait-present-opacity: 0.92;
+  --portrait-present-filter: grayscale(0.6) brightness(1.08) contrast(0.95);
+  --portrait-present-inset: 8%;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* 移动端竖屏：对话框吃 38%，立绘更高更居中，选项全宽堆叠 */
+@media (orientation: portrait) {
+  :root {
+    --dialogue-height: 38%;
+    --dialogue-pad: var(--sp-4) var(--sp-4) calc(var(--sp-4) + var(--safe-bottom));
+    --portrait-height: 58%;
+    --portrait-offset-y: 14%;
+  }
+}
+
+/* 短屏（1366×768 这类笔记本）：纸面 25% 已经够高，只把字号压一档、行距收到 1.65。
+   注意行距只在短屏收，桌面保持 1.75——压行距会把文学向正文压成网页正文的密度（11-16 裁决）。 */
+@media (max-height: 900px) and (min-width: 700px) {
+  :root {
+    --fs-dialogue: clamp(15px, 1.15vw, 18px);
+    --lh-dialogue: 1.65;
+  }
+}
+
+/* 减少动效：设置项与系统偏好共用同一套变量，组件无需分支判断 */
+:root[data-reduce-motion="true"] {
+  --dur-1: 0ms;
+  --dur-2: 0ms;
+  --dur-3: 0ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 1ms;
+    --dur-2: 1ms;
+    --dur-3: 1ms;
+  }
+}
+
+/* ==========================================================================
+   基础重置
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--seal-veil);
+  color: var(--ink-0);
+}
+
+:focus-visible {
+  outline: 2px solid var(--seal);
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   三层结构：世界（canvas）/ 界面（DOM）/ 覆盖（模态）
+   界面层默认 pointer-events: none，只有可交互元素自己打开，
+   否则 canvas 上的热点永远点不到。
+   ========================================================================== */
+
+.app {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.world {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-world);
+  background: var(--paper-1);
+}
+
+.world canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* 宣纸暗角：成本为零的一层"材质"，让 canvas 与纸色衔接不突兀 */
+.world::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(115% 95% at 50% 42%, transparent 52%, rgba(96, 82, 58, 0.16) 100%),
+    linear-gradient(180deg, rgba(96, 82, 58, 0.05), transparent 18%);
+  mix-blend-mode: multiply;
+}
+
+.layer-ui,
+.layer-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.layer-ui {
+  z-index: var(--z-ui);
+}
+
+.layer-overlay {
+  z-index: var(--z-overlay);
+}
+
+.layer-ui > *,
+.layer-overlay > * {
+  pointer-events: auto;
+}
+
+/* ==========================================================================
+   立绘层（DOM，T5 前置）
+   ==========================================================================
+   尺寸全部来自 --portrait-* 变量，桌面 16:9 与移动 9:16 的差异在变量里消化，
+   这里不写任何 px 高度。位置先给一个能看的默认（底部居中），T5 做对话框时再挪。
+   ========================================================================== */
+
+.portrait-layer {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: var(--portrait-height);
+  padding-bottom: var(--portrait-offset-y);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(1.5%);
+  transition:
+    opacity var(--dur-3) var(--ease-out),
+    transform var(--dur-3) var(--ease-out);
+}
+
+.portrait-layer.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.portrait {
+  max-height: 100%;
+  width: auto;
+  object-fit: contain;
+  /* 立绘是"印"在纸上的一层，不与背景抢墨色 */
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 6px 14px rgb(60 50 40 / 12%));
+  user-select: none;
+}
+
+/* 主立绘始终居中：在场者出场时它不该被挤动（一挤，两个人的相对位置每屏都变） */
+.portrait--main {
+  position: relative;
+  z-index: 1;
+}
+
+/* --------------------------------------------------------------------------
+   在场者（T5.1 §F2，T5.2 §F2 改版）
+   --------------------------------------------------------------------------
+   只承担"在场"，不承担情绪的方式是**淡墨**，不是压黑：
+   水墨的远近靠浓淡——远山是淡墨、近石是浓墨。所以这里去饱和 60%、
+   略提亮 8%、缩到 86%、整体 92% 不透明，读起来是"退到后面一层"；
+   压暗（brightness < 1）会把本来就大面积浓黑的立绘直接糊成黑块，
+   那样 present[].mood 写什么脸都看不见，这个字段就白设计了。
+   -------------------------------------------------------------------------- */
+
+.portrait-present {
+  position: absolute;
+  /* 和主立绘同一块可用高度（整层减去底部留白），再整体缩 86%：
+     "在场者比说话者小一圈"必须恒定，不能跟着视口比例漂 */
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: var(--sp-2);
+  padding-bottom: var(--portrait-offset-y);
+  padding-left: var(--portrait-present-inset);
+  transform: scale(var(--portrait-present-scale));
+  transform-origin: bottom left;
+  opacity: var(--portrait-present-opacity);
+  filter: var(--portrait-present-filter);
+  z-index: 0;
+}
+
+.portrait-present:empty {
+  display: none;
+}
+
+.portrait--present {
+  max-height: 100%;
+  width: auto;
+}
+
+/* 回落到 front 时轻微提示"这张脸不是本节点要的表情"，只在开发期看得见 */
+img.portrait.is-fallback {
+  outline: 1px dashed var(--seal-veil);
+  outline-offset: -2px;
+}
+
+/* —— 供 T5–T7 复用的通用原子类 —— */
+.u-ink {
+  color: var(--ink-1);
+}
+
+.u-mute {
+  color: var(--fg-mute);
+}
+
+.u-seal {
+  color: var(--seal);
+}
+
+.u-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.u-hidden {
+  display: none !important;
+}

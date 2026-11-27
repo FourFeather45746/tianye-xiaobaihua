@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tianye.local/schema/endings.schema.json",
+  "title": "结局表 data/endings.json",
+  "$comment": "5 个结局（E1–E5）。判定式不在这里——判定只有一处真源 src/core/ending.ts。这张表只管元数据（名字 / 是否隐藏 / 一句话）。数组这一层由 core 的 indexEndings() 转成 Record，与 cards.json 同一套惯例。",
+  "type": "object",
+  "required": ["endings"],
+  "additionalProperties": false,
+  "properties": {
+    "_comment": { "type": "string" },
+    "endings": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "hidden", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "enum": ["E1", "E2", "E3", "E4", "E5"] },
+          "name": { "type": "string", "minLength": 1, "maxLength": 8 },
+          "hidden": { "type": "boolean" },
+          "summary": { "type": "string", "minLength": 1, "maxLength": 60 }
+        }
+      }
+    }
+  }
+}

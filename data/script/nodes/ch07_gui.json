@@ -1,0 +1,455 @@
+[
+  {
+    "id": "ch07_entry",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "present": [
+      {
+        "role": "jiaman",
+        "mood": "calm"
+      }
+    ],
+    "lines": [
+      "早上的天白得没有一处云。",
+      "田埂上一片小白花，贴着地皮开。",
+      "这三亩地撂了快一年。"
+    ],
+    "next": "s27_field_decision_001",
+    "note": "章首。承接 Ch.6 章末那声门轴。三个信息：天白、荠菜贴地开、地撂了一年。按施工图 §4-A 第 1 行，`present` 里放家满（远景在场），**不写年份数字、不写\"我想通了\"**。"
+  },
+  {
+    "id": "s27_field_decision_001",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "我用鞋尖蹭了一下土。",
+      "土是松的，一年没让人踩硬。"
+    ],
+    "next": "s27_field_decision_002",
+    "note": "「撂了一年」的**触觉证据**：土松。不写麦苗——这地是空地（施工图 §2.2）。"
+  },
+  {
+    "id": "s27_field_decision_002",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "荠菜贴着地皮开，一朵一朵的小白花。",
+      "我蹲下去，伸手，又站起来。"
+    ],
+    "next": "s27_field_decision_003",
+    "hotspots": true,
+    "note": "呼应 Ch.1 挖荠菜。**摘不摘的犹豫用动作写**（蹲下／伸手／站起），narrative 里不写心理。"
+  },
+  {
+    "id": "s27_field_decision_003",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "地头上摊着一张纸。",
+      "纸上没有字。只有两道折痕。"
+    ],
+    "next": "s27_field_decision_004",
+    "hotspots": true,
+    "note": "**空纸**：画面里纸上确实没有字（施工图 §3.1），正文必须把这件事说出来，否则玩家以为是反光。这两道折痕＝这张纸被折过、又摊开过。"
+  },
+  {
+    "id": "s27_field_decision_004",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "纸边上搁着一支笔。",
+      "笔尖朝下，没人动过。"
+    ],
+    "next": "s27_field_decision_005",
+    "hotspots": true,
+    "note": "讲笔的屏必须是 narrative——主立绘居中会挡住 s27 正中的笔（施工图 §9.3）。**不写谁留下的**。"
+  },
+  {
+    "id": "s27_field_decision_005",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "土里有一双鞋印，布鞋，踩得很实。",
+      "人已经走了。"
+    ],
+    "next": "s27_field_decision_006",
+    "note": "**一双（两只）不是两双**。施工图 §3.1 特别标了这一条。"
+  },
+  {
+    "id": "s27_field_decision_006",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "我把纸的一个角按平。",
+      "手指顺着折痕划下去，纸是软的。"
+    ],
+    "next": "s27_field_decision_007",
+    "note": "只用手指和纸接触，不写想法。"
+  },
+  {
+    "id": "s27_field_decision_007",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "来了个人，把纸放下就走了。",
+      "笔也搁在旁边。"
+    ],
+    "next": "s27_field_decision_008",
+    "note": "家满的第一句。19 岁的语气：短、实、有点包袱味。**只描述看见的**，不猜是谁。"
+  },
+  {
+    "id": "s27_field_decision_008",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "一亩一年三百，三亩就是九百。",
+      "卖了，够我撑到毕业。"
+    ],
+    "next": "s27_field_decision_009",
+    "note": "卖的账。地价按施工图 §7 的合同锚点「一亩一年三百」推。**不写官样条款**。"
+  },
+  {
+    "id": "s27_field_decision_009",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "不卖，就租出去。",
+      "地租、种子、化肥，明年秋再种。"
+    ],
+    "next": "s27_field_decision_010",
+    "note": "不卖的账。**「明年秋」是关键**——华北冬小麦 9–10 月播，三月中旬不能种（施工图 §2.2、§8.3）。"
+  },
+  {
+    "id": "s27_field_decision_010",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "风把纸掀起来一下，又落回去。",
+      "太阳在我后背上。"
+    ],
+    "next": "B13",
+    "note": "谁留下的纸和笔——**不解释**。把话头递到「地得有个着落」，不替 B13 把话说满。"
+  },
+  {
+    "id": "s27_field_decision_after_B13",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我把纸拿在手里，站了一会儿。"
+    ],
+    "variants": {
+      "M13": {
+        "keep": [
+          "在最后一行空白处按了手印。",
+          "手在裤子上蹭了两下，墨是黑的。",
+          "我把纸折好，装进兜里。"
+        ],
+        "sell": [
+          "没签。把纸折起来，装进兜里。",
+          "笔没动。走的时候我没回头。"
+        ],
+        "idle": [
+          "什么也没签。",
+          "我把纸拿起来看了一眼，又放回土上。",
+          "风吹过来，纸没动。笔还搁在原处。"
+        ]
+      }
+    },
+    "next": "s27_field_decision_011",
+    "note": "B13 三分支的第一次落地。**三条互不重叠**：keep 有字、sell 纸离开手、idle 纸留在土上。**每条都要能独立成立**（二周目会全看到），不写「上一条提过这里」。兜底 lines 是中性物理句。"
+  },
+  {
+    "id": "s27_field_decision_011",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "风把荠菜压下去，又抬起来。"
+    ],
+    "next": "s27_field_decision_012",
+    "note": "呼应 Ch.6 麦苗那一屏（风过、倒下去又起来）。**这地没有麦苗，只有荠菜**。"
+  },
+  {
+    "id": "s27_field_decision_012",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "我把合同从头到尾看了一遍。"
+    ],
+    "grants": [
+      "item_lease_contract"
+    ],
+    "next": "s27_field_decision_013",
+    "note": "**物证①租地合同**的授予点（施工图 §7）。三个分支都要拿到——物证是世界里的东西，不是选择的产物，所以挂在这一屏而不是分支屏。"
+  },
+  {
+    "id": "s27_field_decision_013",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "一亩一年三百，三亩。",
+      "最后一行留着签字的地方。"
+    ],
+    "next": "s27_field_decision_014",
+    "note": "合同上的字（物证文案锚点）。**只读这两行**，不展开条款、不写年份。"
+  },
+  {
+    "id": "s27_field_decision_014",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "大舅是去年冬天走的。",
+      "这地他种了四十年。"
+    ],
+    "next": "s27_field_decision_015",
+    "note": "想起大舅。**这一屏是心理活动，所以必须是 line**（narrative 不许写心理）。大舅没有台词——他 2025 年冬天已经死了。"
+  },
+  {
+    "id": "s27_field_decision_015",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "兜里那个旧信封还在。",
+      "里面是村里老人给的荠菜种子。"
+    ],
+    "next": "s27_field_decision_016",
+    "note": "旧信封是 Ch.6 的物证（`item_seed_envelope`）。**E1 春信的种子上线**：只说种子在兜里，不说「明年就开花了」。"
+  },
+  {
+    "id": "s27_field_decision_016",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "太阳偏到西边去了。"
+    ],
+    "next": "s27_field_decision_017",
+    "note": "光变了。一句就够。"
+  },
+  {
+    "id": "s27_field_decision_017",
+    "chapter": "ch07",
+    "scene": "s27_field_decision",
+    "type": "narrative",
+    "lines": [
+      "我顺着田埂往坡上走。",
+      "天开始发白。"
+    ],
+    "next": "s28_ending_flower_001",
+    "note": "转场到 s28。**不提前说出坟的事**——玩家此刻只知道「往坡上走」。"
+  },
+  {
+    "id": "s28_ending_flower_001",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "present": [
+      {
+        "role": "jiaman",
+        "mood": "calm"
+      }
+    ],
+    "lines": [
+      "坡不高，走上去风就轻了。",
+      "天白得像一张纸。"
+    ],
+    "next": "s28_ending_flower_002",
+    "note": "黄昏。`present` 放家满（远景在场，看不见表情细节）。**还没到天黑**。"
+  },
+  {
+    "id": "s28_ending_flower_002",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "坡上有个小土堆。",
+      "堆上的草没割过，长到脚踝。"
+    ],
+    "next": "s28_ending_flower_003",
+    "note": "世安的小土堆。呼应 Ch.6 `s24_graveyard_002`（草没割过）。**没有碑、没有名字**。"
+  },
+  {
+    "id": "s28_ending_flower_003",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "土堆旁边有一座新坟。",
+      "坟是新的，土还没压实。"
+    ],
+    "hotspots": true,
+    "next": "s28_ending_flower_004",
+    "note": "大舅的新坟（Ch.6：土还没压实）。**不写悼词之外的任何东西**——不提死因、不提名字以外的身份。"
+  },
+  {
+    "id": "s28_ending_flower_004",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "present": [
+      {
+        "role": "jiaman",
+        "mood": "shock"
+      }
+    ],
+    "lines": [
+      "坟前摆着一只碗。",
+      "碗口朝上，碗底一层干了的米汤印。",
+      "不知道是谁放的，也不知道放了多久。"
+    ],
+    "grants": [
+      "item_empty_bowl"
+    ],
+    "next": "s28_ending_flower_005",
+    "note": "**物证②空碗**＋E5 并置点①。全章唯一一次 `shock`（看见碗的一瞬）。**不许暗示是谁放的**——这是 E5 的原料，解释一句就废。"
+  },
+  {
+    "id": "s28_ending_flower_005",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "村里人说，那年还有一辆车。",
+      "车上的人是本村的，在外头飘了几十年。",
+      "回来找儿子。也没活过来。"
+    ],
+    "next": "s28_ending_flower_006",
+    "note": "**E5 并置点②**：必须是「村里人说」的转述。**不给名字、不给血缘、不写死状、不写年份**——把三件事摆齐，让玩家自己并。"
+  },
+  {
+    "id": "s28_ending_flower_006",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "坟边一丛白花开得正好。",
+      "花很干净。"
+    ],
+    "next": "s28_ending_flower_007",
+    "note": "**E5 并置点③**。**不许说破「跟四十年前一样」**——章首 subtitle 里已经有「跟那年一样」，正文不再重复。"
+  },
+  {
+    "id": "s28_ending_flower_007",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "grief",
+    "lines": [
+      "我把手放在土上。",
+      "土是凉的。"
+    ],
+    "next": "B14",
+    "note": "B14 前的临界点。全章唯一一次 `grief`（expr_3）。**只写动作与触感，不解释自己**。"
+  },
+  {
+    "id": "s28_ending_flower_after_B14",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "line",
+    "speaker": "jiaman",
+    "mood": "calm",
+    "lines": [
+      "我在坟边站了一会儿。"
+    ],
+    "variants": {
+      "M14": {
+        "say": [
+          "我开口，第一遍没出声。",
+          "第二遍出来了，嗓子是干的。"
+        ],
+        "write": [
+          "我找了张纸，写了几行。",
+          "没写名字。"
+        ],
+        "silent": [
+          "我什么也没说。",
+          "把碗摆正了一点，站起来就走。"
+        ]
+      }
+    },
+    "next": "s28_ending_flower_008",
+    "note": "B14 三分支的第一次落地。**只写「决定」这个动作**：谁听见了、写到哪儿去、谁陪他走，全部留给 T9 的结局定镜（施工图 §5.2）。`silent` 分支动的是那只碗——呼应 §5.2 的注。"
+  },
+  {
+    "id": "s28_ending_flower_008",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "我把脚边的土按了按。",
+      "手上沾了一层。"
+    ],
+    "next": "s28_ending_flower_009",
+    "note": "做完之后的一个物理动作。**与上面三条分支都不冲突**（三条都没占「按土」这个动作）。"
+  },
+  {
+    "id": "s28_ending_flower_009",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "天要黑了。",
+      "风停了。"
+    ],
+    "next": "s28_ending_flower_010",
+    "note": "两个短句。**不写月亮、不写星星**（天黑前后那一段是灰的）。"
+  },
+  {
+    "id": "s28_ending_flower_010",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "白花在坟边一动不动。"
+    ],
+    "next": "s28_ending_flower_011",
+    "note": "白花最后一屏。风停了，所以它不动——「坟边长了几朵小白花」是自然长的，不是人种的。"
+  },
+  {
+    "id": "s28_ending_flower_011",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "narrative",
+    "lines": [
+      "我站起来，把兜里的纸按了按。",
+      "然后迈了一步。"
+    ],
+    "next": "ch07_end",
+    "note": "「走」这个动作，**不写方向**——往村里走／往车站走由结局演出决定（施工图 §4-F 第 31 行）。"
+  },
+  {
+    "id": "ch07_end",
+    "chapter": "ch07",
+    "scene": "s28_ending_flower",
+    "type": "chapterEnd",
+    "lines": [
+      "碗还在坟前。",
+      "我往前走。",
+      "身后的土堆矮下去。"
+    ],
+    "note": "章末三行。**必须同时对 5 个结局成立**：不写死结局、不写「从那以后」、不给家满下结论。三行分别是「留下的东西（碗）／我的动作（走）／退远的东西（土堆）」——比原来那版少了「风停了」（与 `_009` 重复）和「天还没黑透」（与 `_009`「天要黑了」矛盾）。换一个动作收：门轴那一声 Ch.6 已经用过了。"
+  }
+]

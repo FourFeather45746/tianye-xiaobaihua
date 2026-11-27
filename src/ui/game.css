@@ -1,0 +1,1838 @@
+/* ==========================================================================
+   T5 界面层：对话框 / 选项 / 回顾 / 章节卡 / 设置
+   ==========================================================================
+   规矩（来自任务单 §视觉规格）：
+   - 只用 theme.css 里的令牌，组件里不写死颜色、尺寸与 z-index；
+   - 不写实照片框、不圆角卡片、不堆阴影——这一页是"纸上落墨"，不是"手机 App"；
+   - 朱红一屏不超过两处（右下"继续"不算，它只在章节卡上出现一次）。
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 对话框
+   --------------------------------------------------------------------------
+   它是"纸的一条"，不是"卡片"：上沿一道细线把它和画面分开，
+   底色是纸色加一点透明度，让下面的背景隐约透上来看得见"外面还在下雨"。
+   -------------------------------------------------------------------------- */
+
+.dialogue {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: var(--z-dialogue);
+  display: flex;
+  justify-content: center;
+  height: var(--dialogue-height);
+  pointer-events: auto;
+  transition: opacity var(--dur-2) var(--ease-out);
+}
+
+.dialogue[data-state='hidden'] {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.dialogue__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 1180px);
+  padding: var(--dialogue-pad);
+  padding-right: calc(var(--sp-7) + var(--safe-right));
+  padding-left: calc(var(--sp-7) + var(--safe-left));
+  background: rgb(246 242 231 / 86%);
+  border-top: 1px solid var(--line);
+}
+
+.dialogue__plate {
+  position: absolute;
+  top: 0;
+  left: calc(var(--sp-7) + var(--safe-left));
+  display: flex;
+  gap: var(--sp-2);
+  align-items: baseline;
+  padding: 2px var(--sp-3) 3px;
+  background: var(--paper-0);
+  border-bottom: 1px solid var(--seal-veil);
+  transform: translateY(-100%);
+}
+
+.dialogue__name {
+  color: var(--ink-0);
+  font-family: var(--font-serif);
+  font-size: var(--fs-md);
+  letter-spacing: 0.18em;
+}
+
+.dialogue__year {
+  color: var(--fg-mute);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+}
+
+/* 行距与纸面高度都来自 theme.css 的令牌，本文件不覆盖：
+   2026-11-16 设计裁决——纸面 25%、行距 1.75，短屏只压字号（见 theme.css 的 max-height:900px 段）。 */
+
+.dialogue__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.2em;
+  justify-content: center;
+  min-height: 0;
+}
+
+/* 短屏（1366×768 这类笔记本）只调整纸内留白；字号与行距在 theme.css 里统一定，不在这里改令牌 */
+@media (max-height: 900px) and (min-width: 700px) {
+  .dialogue__inner {
+    padding-block: var(--sp-4);
+  }
+}
+
+.dialogue__line {
+  margin: 0;
+  color: var(--ink-1);
+  font-family: var(--font-serif);
+  font-size: var(--fs-dialogue);
+  line-height: var(--lh-dialogue);
+  letter-spacing: var(--ls-dialogue);
+  /* 一行字太长不好读：宽度交给容器，行数交给编剧（≤4 行） */
+  text-wrap: pretty;
+}
+
+/* 旁白：没有姓名牌、居中、墨色淡一档。
+   刻意不用斜体——中文字体没有真斜体，浏览器会做伪斜体，笔画会糊。 */
+.dialogue[data-narration='true'] .dialogue__body {
+  text-align: center;
+}
+
+.dialogue[data-narration='true'] .dialogue__line {
+  color: var(--fg-mute);
+}
+
+.dialogue__more {
+  position: absolute;
+  right: calc(var(--sp-6) + var(--safe-right));
+  bottom: var(--sp-2);
+  color: var(--seal);
+  font-size: var(--fs-sm);
+  opacity: 0;
+  transition: opacity var(--dur-1) var(--ease-out);
+}
+
+.dialogue__more[data-on='true'] {
+  opacity: 0.75;
+  animation: more-bob 1.4s var(--ease-in-out) infinite;
+}
+
+@keyframes more-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+/* 读屏用：视觉上不可见，但内容完整（打字机不会让它一个字一个字地念） */
+.dialogue__sr {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  white-space: nowrap;
+  border: 0;
+  clip-path: inset(50%);
+}
+
+/* --------------------------------------------------------------------------
+   2. 选项面板
+   --------------------------------------------------------------------------
+   浮在对话框上沿之上，像"从纸里抽出来的一小叠纸条"。
+   不给序号：三条路是三种活法，不是三选一的题号。
+   -------------------------------------------------------------------------- */
+
+.choice-panel {
+  position: absolute;
+  bottom: calc(var(--dialogue-height) + var(--sp-4));
+  left: 50%;
+  z-index: var(--z-dialogue);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: min(680px, calc(100vw - var(--sp-7)));
+  pointer-events: auto;
+  transform: translateX(-50%);
+}
+
+.choice-panel[data-state='hidden'] {
+  display: none;
+}
+
+/* 问句也要有纸：它压在立绘上，纯文字在浅色衣服上根本读不清。
+   样式跟选项对齐（同宽、同边），读起来是"一张递上来的纸"而不是浮字。 */
+.choice-panel__prompt {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-5);
+  color: var(--ink-1);
+  font-family: var(--font-serif);
+  font-size: var(--fs-md);
+  letter-spacing: 0.06em;
+  background: rgb(246 242 231 / 92%);
+  border: 1px solid var(--line-strong);
+  border-left: 2px solid var(--seal-veil);
+}
+
+.choice-panel__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.choice {
+  display: flex;
+  gap: var(--sp-4);
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: var(--sp-3) var(--sp-5);
+  color: var(--ink-1);
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  letter-spacing: 0.04em;
+  text-align: left;
+  background: rgb(246 242 231 / 92%);
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  transition:
+    border-color var(--dur-1) var(--ease-out),
+    background-color var(--dur-1) var(--ease-out),
+    color var(--dur-1) var(--ease-out);
+}
+
+.choice:hover:not(:disabled) {
+  border-color: var(--seal);
+  background: var(--paper-0);
+}
+
+.choice:focus-visible {
+  outline: 2px solid var(--seal);
+  outline-offset: 2px;
+}
+
+/* 点不动的选项：灰下去，但**必须说清楚为什么**——
+   只说"不可选"的那种界面，玩家会以为是坏了 */
+.choice[data-locked='true'] {
+  opacity: 0.45;
+  pointer-events: none;
+  border-style: dashed;
+}
+
+.choice__text {
+  flex: 1 1 auto;
+}
+
+.choice__hint {
+  flex: 0 0 auto;
+  color: var(--fg-mute);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.02em;
+}
+
+/* 倒计时环：镜像 core 的计时器，不自己判超时。
+   归零后不再动——闪一下再选，玩家会以为自己点中了。 */
+.choice-panel__timer {
+  position: absolute;
+  top: var(--sp-2);
+  right: var(--sp-2);
+  width: 26px;
+  height: 26px;
+  opacity: 0;
+  transition: opacity var(--dur-1) var(--ease-out);
+}
+
+.choice-panel[data-timed='true'] .choice-panel__timer {
+  opacity: 1;
+}
+
+.choice-panel__ring {
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(var(--seal) calc(var(--p) * 360deg), rgb(28 27 25 / 12%) 0);
+  border-radius: 50%;
+}
+
+/* 中间挖空：一圈朱红在走，里面是纸色 */
+.choice-panel__ring::after {
+  position: absolute;
+  inset: 3px;
+  content: '';
+  background: var(--paper-0);
+  border-radius: 50%;
+}
+
+.choice-panel__seconds {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--seal);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+}
+
+/* --------------------------------------------------------------------------
+   3. 回顾
+   -------------------------------------------------------------------------- */
+
+.history-open,
+.settings-open,
+.memory-open {
+  position: absolute;
+  top: calc(var(--sp-4) + var(--safe-top));
+  z-index: var(--z-dialogue);
+  min-width: 56px;
+  min-height: 40px;
+  padding: 0 var(--sp-4);
+  color: var(--ink-2);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.12em;
+  background: rgb(246 242 231 / 72%);
+  border: 1px solid transparent;
+  border-radius: 2px;
+  transition:
+    color var(--dur-1) var(--ease-out),
+    border-color var(--dur-1) var(--ease-out);
+}
+
+.history-open {
+  right: calc(var(--sp-4) + var(--safe-right));
+}
+
+.settings-open {
+  right: calc(var(--sp-4) + var(--safe-right) + 76px);
+}
+
+/*
+ * 记忆册按钮是右上角第三个。偏移 = 76（自己宽度 + 间距）× 2：
+ * 回顾在 0、设置 +76、记忆册 +152。窄屏三个一起收窄到 44，
+ * 否则 390 宽下三颗按钮会压到中间的对话框上去。
+ */
+.memory-open {
+  right: calc(var(--sp-4) + var(--safe-right) + 152px);
+}
+
+@media (max-width: 560px) {
+  .history-open,
+  .settings-open,
+  .memory-open {
+    min-width: 44px;
+    padding: 0 var(--sp-3);
+    letter-spacing: 0.06em;
+  }
+
+  .settings-open {
+    right: calc(var(--sp-4) + var(--safe-right) + 48px);
+  }
+
+  .memory-open {
+    right: calc(var(--sp-4) + var(--safe-right) + 96px);
+  }
+}
+
+.history-open:hover,
+.settings-open:hover,
+.memory-open:hover {
+  color: var(--seal);
+  border-color: var(--seal-veil);
+}
+
+.history {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-modal-top);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--sp-5) var(--sp-4) 0;
+  background: rgb(28 27 25 / 26%);
+}
+
+.history[data-state='hidden'] {
+  display: none;
+}
+
+.history__sheet {
+  display: flex;
+  flex-direction: column;
+  width: min(760px, 100%);
+  max-height: 78vh;
+  margin-top: calc(var(--sp-6) + var(--safe-top));
+  background: var(--paper-0);
+  border: 1px solid var(--line);
+}
+
+.history__head {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: baseline;
+  padding: var(--sp-4) var(--sp-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.history__title {
+  margin: 0;
+  color: var(--ink-0);
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.history__count {
+  flex: 1;
+  color: var(--fg-mute);
+  font-size: var(--fs-xs);
+}
+
+.history__close,
+.history__copy {
+  min-height: 32px;
+  padding: 0 var(--sp-3);
+  color: var(--fg-mute);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.history__close:hover,
+.history__copy:hover {
+  color: var(--seal);
+  border-color: var(--seal-veil);
+}
+
+.history__copy[data-state='copied'] {
+  color: var(--seal);
+}
+
+.history__scroll {
+  overflow-y: auto;
+  padding: var(--sp-3) var(--sp-5) var(--sp-5);
+  overscroll-behavior: contain;
+}
+
+.history__group + .history__group {
+  margin-top: var(--sp-5);
+}
+
+.history__chapter {
+  margin: var(--sp-3) 0 var(--sp-2);
+  color: var(--seal);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  letter-spacing: 0.14em;
+}
+
+.history__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.history__item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--sp-1) var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.history__row {
+  display: flex;
+  gap: var(--sp-2);
+  align-items: baseline;
+}
+
+.history__who {
+  flex: 0 0 auto;
+  color: var(--seal);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+}
+
+.history__text {
+  color: var(--ink-1);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+}
+
+.history__choice {
+  grid-column: 1;
+  margin: 0;
+  font-size: var(--fs-xs);
+}
+
+.history__empty {
+  padding: var(--sp-6) 0;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   4. 章节卡
+   --------------------------------------------------------------------------
+   1.5 秒里做三件事：黑场 → 合册（书影缩下去）→ 年代卡（字浮上来）。
+   没有淡入淡出的"渐隐"，是"合上"——这本书已经写完了，翻不了。
+   -------------------------------------------------------------------------- */
+
+.chapter-card {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: grid;
+  place-items: center;
+  background: var(--card-ink-0);
+  opacity: 1;
+  transition: opacity var(--dur-2) var(--ease-out);
+}
+
+.chapter-card[data-state='hidden'] {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chapter-card__book {
+  position: absolute;
+  width: min(420px, 52vw);
+  height: min(560px, 62vh);
+  background: var(--card-ink-1);
+  border: 1px solid rgb(237 234 224 / 16%);
+  box-shadow: inset 12px 0 0 rgb(237 234 224 / 5%);
+}
+
+.chapter-card__bookimg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.chapter-card[data-phase='enter'] .chapter-card__book {
+  animation: book-close 1.5s var(--ease-in-out) both;
+}
+
+.chapter-card[data-phase='leave'] .chapter-card__book {
+  animation: book-open 1.5s var(--ease-in-out) both;
+}
+
+@keyframes book-close {
+  0% {
+    opacity: 0;
+    transform: scale(1.08) rotate(-1.5deg);
+  }
+
+  30% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+
+  100% {
+    opacity: 0.18;
+    transform: scale(0.86) rotate(0deg);
+  }
+}
+
+@keyframes book-open {
+  0% {
+    opacity: 0.18;
+    transform: scale(0.86);
+  }
+
+  70% {
+    opacity: 0.5;
+    transform: scale(1.02);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+
+.chapter-card__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  align-items: center;
+  color: var(--paper-0);
+  text-align: center;
+  animation: card-in 1.5s var(--ease-out) both;
+}
+
+@keyframes card-in {
+  0%,
+  22% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  46%,
+  86% {
+    opacity: 1;
+    transform: none;
+  }
+
+  100% {
+    opacity: 0.92;
+    transform: none;
+  }
+}
+
+.chapter-card__year {
+  color: rgb(237 234 224 / 62%);
+  font-family: var(--font-sans);
+  font-size: var(--fs-lg);
+  letter-spacing: 0.34em;
+}
+
+.chapter-card__titlerow {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: center;
+}
+
+.chapter-card__title {
+  font-family: var(--font-serif);
+  font-size: clamp(40px, 6vw, 76px);
+  line-height: 1.1;
+  letter-spacing: 0.22em;
+}
+
+/* 印章：压在章节名旁边，不居正——居中会变成"奖状" */
+.chapter-card__seal {
+  width: 30px;
+  height: 30px;
+  background: var(--seal);
+  border-radius: 2px;
+  opacity: 0.92;
+  transform: rotate(-6deg);
+}
+
+.chapter-card__sealimg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.chapter-card__oneline {
+  max-width: 26em;
+  margin: var(--sp-3) 0 0;
+  color: rgb(237 234 224 / 58%);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  line-height: 2;
+  letter-spacing: 0.08em;
+}
+
+/* --------------------------------------------------------------------------
+   5. 设置
+   -------------------------------------------------------------------------- */
+
+.settings {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-modal-top);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(28 27 25 / 26%);
+}
+
+.settings[data-state='hidden'] {
+  display: none;
+}
+
+.settings__sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  width: min(360px, calc(100vw - var(--sp-7)));
+  padding: var(--sp-5);
+  background: var(--paper-0);
+  border: 1px solid var(--line);
+}
+
+.settings__title {
+  margin: 0;
+  color: var(--ink-0);
+  font-family: var(--font-serif);
+  font-size: var(--fs-md);
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.settings__speed {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+.settings__speedbtn {
+  flex: 1;
+  min-height: 40px;
+  color: var(--ink-2);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.settings__speedbtn[aria-pressed='true'] {
+  color: var(--flower);
+  background: var(--seal);
+  border-color: var(--seal);
+}
+
+.settings__hint {
+  margin: 0;
+  font-size: var(--fs-xs);
+  line-height: 1.7;
+}
+
+.settings__close {
+  align-self: flex-end;
+  min-height: 32px;
+  padding: 0 var(--sp-3);
+  color: var(--fg-mute);
+  font-size: var(--fs-xs);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   6. 章末卡住 / 启动失败
+   -------------------------------------------------------------------------- */
+
+.notice {
+  position: absolute;
+  bottom: calc(var(--dialogue-height) + var(--sp-4));
+  left: 50%;
+  z-index: var(--z-toast);
+  display: flex;
+  gap: var(--sp-3);
+  align-items: center;
+  padding: var(--sp-2) var(--sp-4);
+  color: var(--ink-1);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  background: rgb(246 242 231 / 94%);
+  border-left: 2px solid var(--seal);
+  transform: translateX(-50%);
+}
+
+.notice[data-state='hidden'] {
+  display: none;
+}
+
+.notice__retry {
+  min-height: 32px;
+  padding: 0 var(--sp-3);
+  color: var(--seal);
+  font-size: var(--fs-xs);
+  background: none;
+  border: 1px solid var(--seal-veil);
+  border-radius: 2px;
+}
+
+.fatal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 30em;
+  color: var(--ink-1);
+  font-family: var(--font-serif);
+  font-size: var(--fs-md);
+  line-height: 2;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+/* --------------------------------------------------------------------------
+   7. 移动端竖屏：选项全宽堆叠、对话框吃 38%（变量已在 theme.css 里改过）
+   -------------------------------------------------------------------------- */
+
+@media (orientation: portrait) {
+  .choice-panel {
+    width: calc(100vw - var(--sp-4));
+    gap: var(--sp-1);
+  }
+
+  .choice {
+    min-height: 52px;
+    font-size: var(--fs-md);
+  }
+
+  .dialogue__inner {
+    padding-right: calc(var(--sp-4) + var(--safe-right));
+    padding-left: calc(var(--sp-4) + var(--safe-left));
+  }
+
+  .dialogue__plate {
+    left: calc(var(--sp-4) + var(--safe-left));
+  }
+
+  .chapter-card__book {
+    width: 62vw;
+    height: 54vh;
+  }
+}
+
+/* 用户要求减少动效时，过场只做一次极短的淡入淡出，不演"合册" */
+@media (prefers-reduced-motion: reduce) {
+  .chapter-card[data-phase='enter'] .chapter-card__book,
+  .chapter-card[data-phase='leave'] .chapter-card__book,
+  .chapter-card__card {
+    animation: none;
+  }
+
+  .dialogue__more[data-on='true'] {
+    animation: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+竖屏：立绘与对话框是叠着的（58% + 38% > 100%），所以这一条纸必须是**不透明**的，
+否则人形会从字底下透出来。桌面端两者不重叠，才留 86% 的半透明。
+另外选项面板要抬起一点，否则最后一个选项会压住姓名牌。
+   -------------------------------------------------------------------------- */
+@media (max-width: 700px) {
+  .dialogue__inner {
+    background: var(--paper-0);
+  }
+
+  .choice-panel {
+    bottom: calc(var(--dialogue-height) + var(--sp-7));
+  }
+}
+/* --------------------------------------------------------------------------
+T9-2：时间字幕卡（跨年转场）
+一张卡只干一件事——告诉玩家"时间跳了"。所以不写人名、不加装饰，
+字号比正文大一档、字距放开、颜色压到墨的中间层，读完就撤。
+   -------------------------------------------------------------------------- */
+.dialogue__timecard {
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(var(--sp-6) + var(--sp-3));
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 1.6vw, 30px);
+  letter-spacing: 0.18em;
+  color: var(--ink-2);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-2) var(--ease-out);
+}
+
+/* 卡亮着的时候正文整块隐去（不是变淡）：两行字同时在场，玩家不知道该读哪个 */
+.dialogue__body[data-muted='true'] {
+  opacity: 0;
+  transition: opacity var(--dur-1) var(--ease-out);
+}
+
+.dialogue[data-timecard='true'] .dialogue__timecard {
+  opacity: 1;
+}
+/* --------------------------------------------------------------------------
+T9-2：结局卡
+盖住整个画面（不是小弹窗）：走到这里，后面没有东西了，
+留一条对话还在底下会让人觉得"还能继续"。底色用纸色而不是纯黑——
+这一章的结尾是"天亮"，不是"上字幕"。
+   -------------------------------------------------------------------------- */
+.ending-card {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-4);
+  padding: var(--sp-8) var(--sp-6);
+  background: var(--paper-0);
+  text-align: center;
+}
+
+.ending-card__kicker {
+  margin: 0;
+  font-size: var(--fs-base);
+  letter-spacing: 0.4em;
+  color: var(--seal);
+}
+
+.ending-card__name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(34px, 4.2vw, 64px);
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  color: var(--ink-1);
+}
+
+.ending-card__summary {
+  max-width: 34em;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-dialogue);
+  line-height: var(--lh-dialogue);
+  color: var(--ink-2);
+}
+
+.ending-card__count {
+  margin: 0;
+  font-size: var(--fs-base);
+  color: var(--fg-mute);
+}
+
+.ending-card__again {
+  margin-top: var(--sp-4);
+  padding: var(--sp-2) var(--sp-6);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  letter-spacing: 0.16em;
+  color: var(--ink-1);
+  cursor: pointer;
+}
+
+.ending-card__again:hover {
+  background: var(--surface);
+}
+.ending-card__hidden[hidden] {
+  display: none;
+}
+
+.ending-card__hidden {
+  margin: 0;
+  font-size: var(--fs-base);
+  letter-spacing: 0.08em;
+  color: var(--seal);
+}
+/* --------------------------------------------------------------------------
+   12. 记忆册（T7）
+   面板骨架与回顾一致（同一张纸、同一套按钮位置），差别只在内容：
+   物证是图标格、真相卡是纸条、档案是"越写越厚的一页"。
+   -------------------------------------------------------------------------- */
+
+.memory {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-modal-top);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--sp-5) var(--sp-4) 0;
+  background: rgb(28 27 25 / 26%);
+}
+
+.memory[data-state='hidden'] {
+  display: none;
+}
+
+.memory__sheet {
+  display: flex;
+  flex-direction: column;
+  width: min(1080px, 100%);
+  max-height: 80vh;
+  margin-top: calc(var(--sp-6) + var(--safe-top));
+  background: var(--paper-0);
+  border: 1px solid var(--line);
+}
+
+.memory__head {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: baseline;
+  justify-content: space-between;
+  padding: var(--sp-4) var(--sp-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.memory__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  color: var(--ink-1);
+}
+
+.memory__close {
+  padding: var(--sp-1) var(--sp-3);
+  color: var(--fg-mute);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 2px;
+}
+
+.memory__close:hover {
+  color: var(--seal);
+  border-color: var(--seal-veil);
+}
+
+.memory__tabs {
+  display: flex;
+  gap: var(--sp-4);
+  padding: 0 var(--sp-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.memory__tab {
+  display: inline-flex;
+  gap: var(--sp-2);
+  align-items: baseline;
+  padding: var(--sp-3) 0;
+  color: var(--fg-mute);
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  letter-spacing: 0.1em;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+}
+
+.memory__tab[data-active='true'] {
+  color: var(--ink-1);
+  border-bottom-color: var(--seal);
+}
+
+.memory__tabcount {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.04em;
+  color: var(--fg-faint);
+}
+
+.memory__scroll {
+  overflow-y: auto;
+  padding: var(--sp-5);
+}
+
+/* 物证：6 列 96px 图标格 */
+.memory__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 96px);
+  gap: var(--sp-4);
+  justify-content: start;
+}
+
+.memory__cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  align-items: center;
+  width: 96px;
+}
+
+.memory__icon {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  filter: grayscale(0.15);
+}
+
+/* 锁定态：一块墨影。不写"？"、不写第几章——那是另一种剧透 */
+.memory__ink {
+  width: 96px;
+  height: 96px;
+  background: radial-gradient(60% 55% at 50% 55%, rgb(74 74 70 / 26%), rgb(74 74 70 / 6%) 70%, transparent 78%);
+  border-radius: 6px;
+}
+
+.memory__cellname {
+  font-size: var(--fs-xs);
+  line-height: 1.3;
+  color: var(--fg-mute);
+  text-align: center;
+}
+
+/* 真相卡：一张纸条；锁定时是空白纸 + 一道墨痕 */
+.memory__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--sp-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.memory__card {
+  min-height: 108px;
+  padding: var(--sp-4);
+  background: var(--paper-1);
+  border: 1px solid var(--line);
+}
+
+.memory__card[data-unlocked='false'] {
+  background:
+    linear-gradient(108deg, transparent 42%, rgb(74 74 70 / 14%) 44%, transparent 47%),
+    var(--paper-1);
+}
+
+.memory__cardname {
+  margin: 0 0 var(--sp-2);
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--ink-1);
+}
+
+.memory__cardtext {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+  color: var(--fg);
+  white-space: pre-line;
+}
+
+/* 档案：一页越写越厚 */
+.memory__dossier {
+  padding: var(--sp-4) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.memory__dossier:last-child {
+  border-bottom: 0;
+}
+
+.memory__dhead {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: baseline;
+  margin-bottom: var(--sp-3);
+}
+
+.memory__dname {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: var(--ink-1);
+}
+
+.memory__dcalled,
+.memory__dtag {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.06em;
+  color: var(--fg-faint);
+}
+
+.memory__dossier[data-unlocked='false'] .memory__dname {
+  color: var(--fg-mute);
+}
+
+.memory__dunknown {
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.memory__dstages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding-left: var(--sp-4);
+  border-left: 2px solid var(--line);
+}
+
+.memory__dstage {
+  display: grid;
+  grid-template-columns: 4.5em 1fr;
+  gap: var(--sp-3);
+  align-items: start;
+}
+
+.memory__dyear {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  color: var(--fg-faint);
+}
+
+.memory__dlines {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.8;
+  color: var(--fg);
+  white-space: pre-line;
+}
+
+/* 剪影人物（野孩子头领、归乡的司机）：不出立绘，页面上留一块墨影 */
+.memory__dossier[data-silhouette='true'] .memory__dhead::before {
+  content: '';
+  width: 28px;
+  height: 34px;
+  background: radial-gradient(55% 60% at 50% 40%, rgb(44 43 40 / 34%), rgb(44 43 40 / 8%) 72%, transparent 80%);
+}
+
+/* 叫法与关系之间只加一个间隔点；叫法为空时不留悬空的分隔符 */
+.memory__dcalled:not(:empty) + .memory__dtag::before {
+  content: ' · ';
+  color: var(--fg-faint);
+}
+
+/* 档案左侧那张立绘：翻档案是"看人"，但主角是文字，
+   所以压到 88px、去饱和、压暗，让它像贴进去的一张旧照。 */
+.memory__portrait {
+  float: left;
+  width: 88px;
+  height: auto;
+  margin: 2px var(--sp-4) var(--sp-2) 0;
+  filter: grayscale(0.55) brightness(0.92) contrast(0.96);
+  opacity: 0.92;
+  mix-blend-mode: multiply;
+}
+
+/* 关联物证的小图标：并排摆着，不连线、不写字解释 */
+.memory__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+}
+
+.memory__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 2px var(--sp-2) 2px 2px;
+  border: 1px solid var(--line);
+  background: var(--paper-1);
+  color: var(--fg-mute);
+  font: inherit;
+  font-size: var(--fs-xs);
+  cursor: pointer;
+  transition: border-color var(--dur-1) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+
+.memory__chip img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  filter: grayscale(0.3);
+}
+
+.memory__chip:hover,
+.memory__chip:focus-visible {
+  border-color: var(--seal-veil);
+  color: var(--fg);
+}
+
+/* 从 chip 跳过来时那一格闪一下，告诉玩家"是这个" */
+.memory__cell.is-flash {
+  animation: memory-flash 900ms var(--ease-out);
+}
+
+@keyframes memory-flash {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+
+  30% {
+    box-shadow: 0 0 0 2px var(--seal-veil);
+  }
+}
+
+@media (max-width: 720px) {
+  .memory__sheet {
+    max-height: 100vh;
+    margin-top: 0;
+    border: 0;
+  }
+
+  .memory__grid {
+    grid-template-columns: repeat(3, 96px);
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * 13. 热点悬停提示（T8）
+ * 位置上跟着场景坐标走，所以是 fixed；颜色刻意压到 --fg-mute，
+ * 本作不发光、不描边、不放大——提示只是"这里有东西"，不是按钮。
+ * ------------------------------------------------------------------ */
+.hotspot-hint {
+  position: fixed;
+  z-index: var(--z-toast);
+  transform: translate(-50%, -150%);
+  padding: 2px var(--sp-2);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.12em;
+  color: var(--fg-mute);
+  background: rgb(242 239 230 / 88%);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-1) var(--ease-out);
+}
+
+.hotspot-hint[data-state='shown'] {
+  opacity: 1;
+}
+
+/* ------------------------------------------------------------------
+ * 14. 解谜屏（T8-4）：跳过 / 提示 / 倒计时
+ *
+ * 三件东西都刻意做小、做淡：解谜要玩家自己看画面，
+ * 界面上多一个醒目的东西，注意力就从画面上跑掉了。
+ * ---------------------------------------------------------------- */
+
+.puzzle-skip {
+  position: absolute;
+  right: calc(var(--sp-5) + var(--safe-right));
+  bottom: calc(var(--dialogue-height, 25%) + var(--sp-4));
+  padding: 2px 6px;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--fs-xs);
+  color: var(--fg-faint);
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity var(--dur-1) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+
+.puzzle-skip[data-state='hidden'] {
+  display: none;
+}
+
+.puzzle-skip:hover,
+.puzzle-skip:focus-visible {
+  opacity: 1;
+  color: var(--fg-mute);
+}
+
+.puzzle-hint {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--dialogue-height, 25%) + var(--sp-6));
+  transform: translateX(-50%);
+  max-width: min(560px, 80vw);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: 2px;
+  background: rgb(242 239 230 / 88%);
+  border: 1px solid var(--line);
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+  color: var(--fg-mute);
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-2) var(--ease-out);
+}
+
+.puzzle-hint[data-state='shown'] {
+  opacity: 1;
+}
+
+.puzzle-timer {
+  position: absolute;
+  top: calc(var(--sp-4) + var(--safe-top));
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.12em;
+  color: var(--fg-faint);
+  pointer-events: none;
+}
+
+.puzzle-timer[data-state='hidden'] {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ *
+ * 15. 设置 · 音量（T11-7）
+ * ------------------------------------------------------------------ */
+
+.settings__volumes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin: var(--sp-2) 0 var(--sp-3);
+}
+
+.settings__volume {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.settings__volumename {
+  min-width: 3.5em;
+  font-size: var(--fs-sm);
+  color: var(--fg-mute);
+  letter-spacing: 0.08em;
+}
+
+.settings__volumesteps {
+  display: flex;
+  gap: 2px;
+}
+
+.settings__volumebtn {
+  min-width: 52px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg-mute);
+  font: inherit;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.settings__volumebtn[aria-pressed='true'] {
+  border-color: var(--fg);
+  color: var(--fg);
+  background: var(--paper-2, var(--paper-1));
+}
+
+.settings__mute {
+  min-height: 32px;
+  margin-bottom: var(--sp-3);
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg-mute);
+  font: inherit;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.settings__mute[aria-pressed='true'] {
+  border-color: var(--seal, #9b3b2f);
+  color: var(--seal, #9b3b2f);
+}
+
+/* --------------------------------------------------------------------------
+   16. 存档面板（T10-3）
+   --------------------------------------------------------------------------
+   这套样式是 2026-11-23 补的：`save-view.ts` 早就写好了（DOM 结构、槽序固定
+   slot1→slot2→slot3→auto、二次确认、空槽直接存），但**配套的 CSS 一条都没有**，
+   于是面板在页面上就是一串默认样式的标题和段落 —— 贴在屏幕左上角、被裁掉一半、
+   还和标题菜单叠在一起。窄屏验收（tools/_mobile_audit.mjs）把这个抓了出来。
+
+   体例照抄 `.settings` / `.memory`：全屏墨罩 + 居中宣纸片，片内可滚。
+   -------------------------------------------------------------------------- */
+
+.save {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-modal-top);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(28 27 25 / 26%);
+}
+
+.save[data-state='hidden'] {
+  display: none;
+}
+
+.save__sheet {
+  display: flex;
+  flex-direction: column;
+  width: min(520px, calc(100vw - var(--sp-7)));
+  max-height: min(680px, calc(100vh - var(--sp-7)));
+  background: var(--paper-0);
+  border: 1px solid var(--line);
+}
+
+.save__head {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: baseline;
+  justify-content: space-between;
+  padding: var(--sp-4) var(--sp-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.save__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  color: var(--ink-1);
+}
+
+.save__close {
+  align-self: flex-end;
+  min-height: 32px;
+  padding: 0 var(--sp-3);
+  color: var(--fg-mute);
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.1em;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.save__close:hover,
+.save__close:focus-visible {
+  color: var(--seal);
+  border-color: var(--seal-veil);
+}
+
+/* 槽列表：四张纸条，竖排。列表本身可滚，纸条不折行 */
+.save__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  overflow-y: auto;
+  padding: var(--sp-4) var(--sp-5);
+}
+
+.save__slot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--paper-1);
+  border: 1px solid var(--line);
+}
+
+/* 空槽：一张还没有字的纸，压淡一点 */
+.save__slot[data-empty='true'] {
+  background: transparent;
+  border-style: dashed;
+}
+
+/* 版本比当前新：看得见读不了，得说清楚 */
+.save__slot[data-too-new='true'] {
+  border-color: var(--seal-veil);
+}
+
+.save__slot-name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: var(--ink-1);
+}
+
+.save__slot-empty {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--fg-faint);
+  letter-spacing: 0.08em;
+}
+
+.save__slot-chapter {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+  letter-spacing: 0.04em;
+}
+
+.save__slot-stats,
+.save__slot-time {
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--fg-mute);
+  letter-spacing: 0.04em;
+}
+
+/* 预览：玩家最后读到的那一句，用来认「这是哪一段」 */
+.save__slot-preview {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+  color: var(--fg-mute);
+}
+
+.save__slot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  margin-top: var(--sp-2);
+}
+
+.save__slot-note {
+  font-size: var(--fs-xs);
+  color: var(--seal);
+  letter-spacing: 0.04em;
+}
+
+.save__slot-action {
+  min-height: 32px;
+  padding: 4px var(--sp-4);
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg-mute);
+  font: inherit;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.08em;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.save__slot-action:hover:not(:disabled),
+.save__slot-action:focus-visible:not(:disabled) {
+  color: var(--seal);
+  border-color: var(--seal-veil);
+}
+
+.save__slot-action:disabled {
+  color: var(--fg-faint);
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* 底部提示：存不上、版本过新这类一次性的说明 */
+.save__notice {
+  margin: 0;
+  padding: var(--sp-2) var(--sp-5) var(--sp-4);
+  font-size: var(--fs-xs);
+  color: var(--seal);
+  letter-spacing: 0.04em;
+}
+
+/* --------------------------------------------------------------------------
+   17. 两处零散缺样式
+   -------------------------------------------------------------------------- */
+
+/* 标题菜单项的正文标签：不吃父级的 letter-spacing 的连字效果，单开一行 */
+.title__item-label {
+  display: block;
+  white-space: nowrap;
+}
+
+/* 提示条里的正文 */
+.notice__text {
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   18. 窄屏：存档面板改成贴边通栏
+   --------------------------------------------------------------------------
+   390 宽下 520px 的纸片会左右各留一点边距，槽里的章节名 + 统计 + 预览挤在一起
+   容易折行。窄屏改成通栏（纸片满宽），槽压扁一档。
+   -------------------------------------------------------------------------- */
+@media (max-width: 560px) {
+  .save__sheet {
+    width: 100%;
+    max-height: calc(100vh - var(--sp-6));
+  }
+
+  .save__head {
+    padding: var(--sp-3) var(--sp-4);
+  }
+
+  .save__list {
+    gap: var(--sp-2);
+    padding: var(--sp-3) var(--sp-4);
+  }
+
+  .save__slot {
+    padding: var(--sp-2) var(--sp-3);
+  }
+
+  .save__slot-preview {
+    font-size: var(--fs-xs);
+  }
+
+  .save__slot-action {
+    flex: 1 1 auto;
+    padding: 4px var(--sp-2);
+  }
+
+  .save__notice {
+    padding: var(--sp-2) var(--sp-4) var(--sp-3);
+  }
+}
+
+/* ---------- 14. 已读提示（T-3） ---------- */
+.read-mark {
+  position: fixed;
+  top: calc(var(--sp-4, 16px) + var(--safe-top, 0px) + 44px);
+  right: calc(var(--sp-4, 16px) + var(--safe-right, 0px));
+  padding: 2px 8px;
+  font-size: var(--fs-xs, 12px);
+  letter-spacing: 0.1em;
+  color: var(--fg-faint, #8c8880);
+  background: color-mix(in srgb, var(--paper-1, #f2efe6) 88%, transparent);
+  border: 1px solid var(--line, #d8d2c4);
+  border-radius: 2px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-2, 220ms) var(--ease-out, ease-out);
+}
+
+.read-mark[data-state='shown'] {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   15. 物证提示（T-B）
+   --------------------------------------------------------------------------
+   右下角浮出 → 停住 → 朝记忆册按钮飞走。整块 pointer-events: none：
+   它出现在对话框上方，绝不能挡住"继续"和选项。
+   ========================================================================== */
+
+.item-toast {
+  position: fixed;
+  right: calc(var(--sp-4) + var(--safe-right));
+  bottom: calc(var(--sp-6, 32px) + var(--safe-bottom));
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sp-2);
+  pointer-events: none;
+}
+
+.item-toast[data-state='hidden'] {
+  display: none;
+}
+
+.item-toast__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: var(--sp-2) var(--sp-3);
+  background: color-mix(in srgb, var(--paper-1) 92%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  opacity: 0;
+  transform: translateY(6px) scale(0.96);
+  transition:
+    opacity 120ms var(--ease-out),
+    transform 120ms var(--ease-out);
+}
+
+.item-toast__item[data-state='hold'] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.item-toast__item[data-state='fly'] {
+  opacity: 0;
+  transform: translate(var(--fly-x, 0), var(--fly-y, 0)) scale(0.2);
+  transition:
+    opacity var(--dur-3, 320ms) var(--ease-out),
+    transform var(--dur-3, 320ms) var(--ease-out);
+}
+
+.item-toast__item[data-state='out'] {
+  opacity: 0;
+  transition: opacity 120ms linear;
+}
+
+.item-toast__icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+}
+
+.item-toast__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: grayscale(0.25);
+}
+
+/* 图标缺失：一小团墨，不是破图也不是空白 */
+.item-toast__icon[data-missing='true']::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 45% 42%, rgb(44 43 40 / 55%), transparent 72%);
+}
+
+.item-toast__name {
+  font-size: var(--fs-xs);
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  color: var(--fg-mute);
+  white-space: nowrap;
+}
+
+/* 记忆册按钮被"点亮"的那一下 —— 图标飞进来时它闪一下 */
+.memory-open.is-flash {
+  animation: memory-open-flash 600ms var(--ease-out);
+}
+
+@keyframes memory-open-flash {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--seal) 55%, transparent);
+    border-color: var(--seal);
+  }
+  60% {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--seal) 28%, transparent);
+    border-color: var(--seal);
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+    border-color: var(--line);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .item-toast__item,
+  .item-toast__item[data-state='fly'] {
+    transition: opacity 160ms linear;
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   16. 墨色遮罩（T-A 章节过场 / T-C 黑场共用）
+   ========================================================================== */
+
+.veil {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  background: #14120e;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 400ms var(--ease-out);
+}
+
+.veil[data-state='shown'] {
+  opacity: 1;
+}
+
+.veil[data-state='hidden'] {
+  opacity: 0;
+}

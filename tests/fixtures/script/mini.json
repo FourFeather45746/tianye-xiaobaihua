@@ -1,0 +1,120 @@
+{
+  "_comment": "T3 单测用迷你剧本：两章、7 个节点。故意做小，是为了让每个断言都能在脑子里跑一遍；真实剧本到 T4 才交付，这里不预演它的规模。",
+  "chapters": {
+    "chapters": {
+      "prologue": {
+        "id": "prologue",
+        "title": "序章·空屋",
+        "year": 2026,
+        "era": "2026",
+        "playable": "jiaman",
+        "scenes": ["s01_empty_house"],
+        "entryNode": "m1_open",
+        "endNode": "m4_end",
+        "decisionNodes": ["m2_choice"],
+        "items": [],
+        "puzzle": "",
+        "note": "只有 4 个节点，用来测最普通的推进"
+      },
+      "ch01": {
+        "id": "ch01",
+        "title": "第一章·欢",
+        "year": 1985,
+        "era": "1985",
+        "playable": "shian_child",
+        "scenes": ["s02_three_mu"],
+        "entryNode": "m9_open",
+        "endNode": "m10_end",
+        "decisionNodes": [],
+        "items": [],
+        "puzzle": "",
+        "note": "只为了测章末跳转"
+      }
+    }
+  },
+  "eraPalettes": {
+    "1985": { "key": "era-1985", "desc": "暖绿与土黄" },
+    "2026": { "key": "era-2026", "desc": "素白与青灰" }
+  },
+  "rules": {
+    "immutablePast": "过去已发生，玩家只能决定记住什么",
+    "chapterSubtitle": "每年冬天，田里都会开一次小白花",
+    "sceneCountTotal": 2,
+    "decisionNodeCount": 1,
+    "itemCount": 0,
+    "puzzleCount": 0,
+    "endingCount": 1,
+    "portraitRoles": 1,
+    "portraitFilesTotal": 4
+  },
+  "nodes": [
+    {
+      "id": "m1_open",
+      "chapter": "prologue",
+      "scene": "s01_empty_house",
+      "type": "line",
+      "speaker": "jiaman",
+      "lines": ["门锁锈了，钥匙转了两圈才开。", "屋里没有人，但桌子是擦过的。"],
+      "next": "m2_choice"
+    },
+    {
+      "id": "m2_choice",
+      "chapter": "prologue",
+      "scene": "s01_empty_house",
+      "type": "memory",
+      "speaker": "jiaman",
+      "lines": ["柜子上有个铁盒。"],
+      "prompt": "你要打开它吗？",
+      "choices": [
+        { "text": "打开", "next": "m3_mid" },
+        {
+          "text": "先看看盒底的字",
+          "next": "m5_branch",
+          "requires": { "flag": "F5", "op": "gte", "value": 2 },
+          "hint": "你还不知道能说什么。"
+        },
+        { "text": "不碰它", "next": "m3_mid", "set": { "M01": "pole" } }
+      ],
+      "timed": { "seconds": 12, "defaultChoice": 0 }
+    },
+    {
+      "id": "m3_mid",
+      "chapter": "prologue",
+      "scene": "s01_empty_house",
+      "type": "line",
+      "lines": ["铁盒里是空的。"],
+      "next": "m4_end"
+    },
+    {
+      "id": "m4_end",
+      "chapter": "prologue",
+      "scene": "s01_empty_house",
+      "type": "chapterEnd",
+      "lines": ["这一章到这里。"]
+    },
+    {
+      "id": "m5_branch",
+      "chapter": "prologue",
+      "scene": "s01_empty_house",
+      "type": "line",
+      "lines": ["盒底刻着一个名字。"],
+      "next": "m4_end"
+    },
+    {
+      "id": "m9_open",
+      "chapter": "ch01",
+      "scene": "s02_three_mu",
+      "type": "line",
+      "speaker": "shian_child",
+      "lines": ["苞谷叶子刮在脸上，痒。"],
+      "next": "m10_end"
+    },
+    {
+      "id": "m10_end",
+      "chapter": "ch01",
+      "scene": "s02_three_mu",
+      "type": "chapterEnd",
+      "lines": ["第一章结束。"]
+    }
+  ]
+}

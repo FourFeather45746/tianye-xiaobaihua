@@ -1,0 +1,22 @@
+{
+  "name": "r16-present-bad-mood",
+  "rule": "R16",
+  "expect": "error",
+  "why": "在场者的 mood 也要走同一套 8 标签。这里故意写中文「沉」——编剧最容易顺手写一个词，而 Schema 与语义层会各报一次，折叠后只留能看懂的那条（这条用例同时守着折叠逻辑）。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r16_present_mood",
+        "chapter": "ch03",
+        "scene": "s07_old_mans_hall",
+        "type": "line",
+        "speaker": "shiyi",
+        "lines": ["（在场者标签探针）老头没有抬头。"],
+        "present": [{ "role": "oldman", "mood": "沉" }]
+      }
+    }
+  ],
+  "messageIncludes": "不是全局标签"
+}

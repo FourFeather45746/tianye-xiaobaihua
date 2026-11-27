@@ -1,0 +1,8 @@
+{
+  "name": "r7-card-pair-overlap",
+  "rule": "R7",
+  "expect": "error",
+  "why": "两张真相卡要求同一件物证。6 张卡共需 12 件不同物证，重叠就意味着有物证被两处认领、另一处永远凑不齐——隐藏结局 E5 会变成不可达。",
+  "mutate": [{ "path": "cards.1.pair.0", "value": "item_shepherd_purse" }],
+  "messageIncludes": "item_shepherd_purse"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "r13-end-not-chapter-end",
+  "rule": "R13",
+  "expect": "error",
+  "why": "章末不是 chapterEnd，章末事件不会触发，下一章永远不开始——玩家停在那一句台词上，没有任何报错，只会以为游戏卡了。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_entry_ok",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（章首探针）这一章的入口。"]
+      }
+    },
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_r12_end_line",
+        "chapter": "ch05",
+        "scene": "s15_midautumn_yard",
+        "type": "line",
+        "lines": ["（章末探针）这一句之后就没下文了。"]
+      }
+    },
+    { "op": "set", "path": "chapters.chapters.ch05.entryNode", "value": "t_r12_entry_ok" },
+    { "op": "set", "path": "chapters.chapters.ch05.endNode", "value": "t_r12_end_line" }
+  ],
+  "messageIncludes": "章末必须是 chapterEnd"
+}

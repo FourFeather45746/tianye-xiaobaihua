@@ -1,0 +1,8 @@
+{
+  "name": "r4-f5-in-set",
+  "rule": "R4",
+  "expect": "error",
+  "why": "F5 真相完整度是派生值（由玩家手里有几件物证算出来），任何节点都不许直接写。写了就等于给结局判定开后门，B14 的『说』会提前解锁。",
+  "mutate": [{ "path": "decisionNodes.nodes.0.choices.0.set.F5", "value": 3 }],
+  "messageIncludes": "F5"
+}

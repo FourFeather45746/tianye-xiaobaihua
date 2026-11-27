@@ -1,0 +1,8 @@
+{
+  "name": "schema-bad-mood-tag",
+  "rule": "Schema",
+  "expect": "error",
+  "why": "情绪标签只允许 8 个全局值。写了个不存在的标签，运行时回落成 front，玩家看到的是『表情没变』——不报错，但表现是错的。",
+  "mutate": [{ "path": "moods.roles.jiaman.default", "value": "angry" }],
+  "messageIncludes": "roles/jiaman/default"
+}

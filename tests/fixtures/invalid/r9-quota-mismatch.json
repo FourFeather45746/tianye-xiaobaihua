@@ -1,0 +1,21 @@
+{
+  "name": "r9-quota-mismatch",
+  "rule": "R9",
+  "expect": "error",
+  "why": "节点数直接换算成时长：459 个节点约 3.6–4 小时。ch04 只交 4 个节点（配额 96），玩家在这章会少走二十分钟，却没有任何一处会报错——这类缺口只有把配额定成死数才拦得住。",
+  "mutate": [
+    {
+      "op": "push",
+      "path": "nodes",
+      "value": {
+        "id": "t_quota_probe",
+        "chapter": "ch04",
+        "scene": "s10_spring_ridge_night",
+        "type": "line",
+        "speaker": "shiyi",
+        "lines": ["（配额探针）这一章才刚刚开头。"]
+      }
+    }
+  ],
+  "messageIncludes": "配额 96"
+}

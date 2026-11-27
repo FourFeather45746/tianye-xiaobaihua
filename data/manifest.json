@@ -1,0 +1,908 @@
+{
+  "meta": {
+    "version": 2,
+    "layerFormat": "webp",
+    "note": "资源 key 索引。设计基线 v1.1 §1.4 的 S01–S28 一一对应；美术按 key 命名交付，代码不出现路径字面量。视差层 key 固定为 sNN_far / sNN_mid / sNN_near / sNN_fg。v2 改动（T2，设计侧 Q2/Q3 拍板）：图层格式 png→webp；立绘改目录命名 front/expr_2/expr_3/back；新增 grandma。 v2.1：立绘出包格式 portraitFormat=webp（1023×1376 q82 带 alpha）；portraits.exprs 的 key 是槽位名 expr_2/expr_3，情绪标签映射在 data/portrait-moods.json。 v2.2（T7 记忆册）：新增 icons 段——24 件物证的图标，key 与 data/items.json 的 icon 字段**逐字一致**，所以 UI 层 registry.iconUrl(item.icon) 零映射；格式 256×256 webp 带 alpha。",
+    "portraitFormat": "webp",
+    "iconFormat": "webp",
+    "audioFormat": "mp3"
+  },
+  "scenes": {
+    "s01_empty_house": {
+      "layers": [
+        "s01_far",
+        "s01_mid",
+        "s01_near",
+        "s01_fg"
+      ],
+      "hotspots": []
+    },
+    "s02_three_mu_field": {
+      "layers": [
+        "s02_far",
+        "s02_mid",
+        "s02_near",
+        "s02_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p1_h1",
+          "label": "荠菜",
+          "x": 0.18,
+          "y": 0.62,
+          "w": 0.1,
+          "h": 0.09,
+          "nodeId": "puzzle_p1_01"
+        },
+        {
+          "id": "p1_h2",
+          "label": "荠菜",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.09,
+          "h": 0.08,
+          "nodeId": "puzzle_p1_02"
+        },
+        {
+          "id": "p1_h3",
+          "label": "荠菜",
+          "x": 0.52,
+          "y": 0.68,
+          "w": 0.1,
+          "h": 0.08,
+          "nodeId": "puzzle_p1_03"
+        },
+        {
+          "id": "p1_h4",
+          "label": "荠菜",
+          "x": 0.71,
+          "y": 0.47,
+          "w": 0.09,
+          "h": 0.1,
+          "nodeId": "puzzle_p1_04"
+        },
+        {
+          "id": "p1_h5",
+          "label": "白花",
+          "x": 0.26,
+          "y": 0.71,
+          "w": 0.06,
+          "h": 0.06,
+          "nodeId": "puzzle_p1_flower"
+        },
+        {
+          "id": "p1_h6",
+          "label": "烟头",
+          "x": 0.62,
+          "y": 0.4,
+          "w": 0.05,
+          "h": 0.04,
+          "nodeId": "puzzle_p1_smoke"
+        },
+        {
+          "id": "p1_h7",
+          "label": "空化肥袋",
+          "x": 0.84,
+          "y": 0.72,
+          "w": 0.08,
+          "h": 0.07,
+          "nodeId": "puzzle_p1_bag"
+        },
+        {
+          "id": "p1_h8",
+          "label": "湿土",
+          "x": 0.43,
+          "y": 0.78,
+          "w": 0.11,
+          "h": 0.07,
+          "nodeId": "puzzle_p1_soil"
+        }
+      ]
+    },
+    "s03_main_hall": {
+      "layers": [
+        "s03_far",
+        "s03_mid",
+        "s03_near",
+        "s03_fg"
+      ],
+      "hotspots": []
+    },
+    "s04_wheat_field": {
+      "layers": [
+        "s04_far",
+        "s04_mid",
+        "s04_near",
+        "s04_fg"
+      ],
+      "hotspots": []
+    },
+    "s05_drought_field": {
+      "layers": [
+        "s05_far",
+        "s05_mid",
+        "s05_near",
+        "s05_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p2_h1",
+          "label": "撒肥",
+          "x": 0.38,
+          "y": 0.6,
+          "w": 0.12,
+          "h": 0.09,
+          "nodeId": "puzzle_p2_hint_fert"
+        },
+        {
+          "id": "p2_h2",
+          "label": "井台",
+          "x": 0.14,
+          "y": 0.3,
+          "w": 0.16,
+          "h": 0.14,
+          "nodeId": "puzzle_p2_hint_well"
+        },
+        {
+          "id": "p2_h3",
+          "label": "垄沟",
+          "x": 0.58,
+          "y": 0.68,
+          "w": 0.14,
+          "h": 0.08,
+          "nodeId": "puzzle_p2_hint_ridge"
+        },
+        {
+          "id": "p2_h4",
+          "label": "苗行间",
+          "x": 0.75,
+          "y": 0.62,
+          "w": 0.13,
+          "h": 0.1,
+          "nodeId": "puzzle_p2_hint_step"
+        },
+        {
+          "id": "p2_h5",
+          "label": "影子",
+          "x": 0.66,
+          "y": 0.2,
+          "w": 0.1,
+          "h": 0.12,
+          "nodeId": "puzzle_p2_hint_sun"
+        },
+        {
+          "id": "p2_h6",
+          "label": "龟裂的土",
+          "x": 0.3,
+          "y": 0.74,
+          "w": 0.11,
+          "h": 0.07,
+          "nodeId": "puzzle_p2_hint_dry"
+        }
+      ]
+    },
+    "s06_small_mound": {
+      "layers": [
+        "s06_far",
+        "s06_mid",
+        "s06_near",
+        "s06_fg"
+      ],
+      "hotspots": []
+    },
+    "s07_old_mans_hall": {
+      "layers": [
+        "s07_far",
+        "s07_mid",
+        "s07_near",
+        "s07_fg"
+      ],
+      "hotspots": []
+    },
+    "s08_egg_road": {
+      "layers": [
+        "s08_far",
+        "s08_mid",
+        "s08_near",
+        "s08_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p3_h1",
+          "label": "苇塘的缺口",
+          "x": 0.24,
+          "y": 0.7,
+          "w": 0.13,
+          "h": 0.1,
+          "nodeId": "puzzle_p3_r1"
+        },
+        {
+          "id": "p3_h2",
+          "label": "旧磨盘",
+          "x": 0.47,
+          "y": 0.44,
+          "w": 0.15,
+          "h": 0.2,
+          "nodeId": "puzzle_p3_r1"
+        },
+        {
+          "id": "p3_h3",
+          "label": "干沟",
+          "x": 0.66,
+          "y": 0.72,
+          "w": 0.14,
+          "h": 0.09,
+          "nodeId": "puzzle_p3_r1"
+        },
+        {
+          "id": "p3_h4",
+          "label": "小土桥",
+          "x": 0.82,
+          "y": 0.5,
+          "w": 0.12,
+          "h": 0.12,
+          "nodeId": "puzzle_p3_r1"
+        },
+        {
+          "id": "p3_h5",
+          "label": "路边的石头",
+          "x": 0.08,
+          "y": 0.78,
+          "w": 0.1,
+          "h": 0.08,
+          "nodeId": "puzzle_p3_nothing"
+        },
+        {
+          "id": "p3_h6",
+          "label": "断了的篱笆",
+          "x": 0.18,
+          "y": 0.62,
+          "w": 0.1,
+          "h": 0.1,
+          "nodeId": "puzzle_p3_nothing"
+        },
+        {
+          "id": "p3_h7",
+          "label": "水沟那头",
+          "x": 0.74,
+          "y": 0.66,
+          "w": 0.12,
+          "h": 0.1,
+          "nodeId": "puzzle_p3_nothing"
+        },
+        {
+          "id": "p3_h8",
+          "label": "场院边的草垛",
+          "x": 0.86,
+          "y": 0.58,
+          "w": 0.1,
+          "h": 0.12,
+          "nodeId": "puzzle_p3_nothing"
+        },
+        {
+          "id": "p3_h9",
+          "label": "来路上",
+          "x": 0.44,
+          "y": 0.86,
+          "w": 0.12,
+          "h": 0.08,
+          "nodeId": "puzzle_p3_nothing"
+        }
+      ]
+    },
+    "s09_shiyi_field": {
+      "layers": [
+        "s09_far",
+        "s09_mid",
+        "s09_near",
+        "s09_fg"
+      ],
+      "hotspots": []
+    },
+    "s10_spring_ridge_night": {
+      "layers": [
+        "s10_far",
+        "s10_mid",
+        "s10_near",
+        "s10_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p4_h1",
+          "label": "田埂",
+          "x": 0.3,
+          "y": 0.7,
+          "w": 0.12,
+          "h": 0.08,
+          "nodeId": "puzzle_p4_bike"
+        },
+        {
+          "id": "p4_h2",
+          "label": "玉米茬",
+          "x": 0.55,
+          "y": 0.62,
+          "w": 0.1,
+          "h": 0.08,
+          "nodeId": "puzzle_p4_corn"
+        },
+        {
+          "id": "p4_h3",
+          "label": "一只鞋",
+          "x": 0.72,
+          "y": 0.74,
+          "w": 0.08,
+          "h": 0.07,
+          "nodeId": "puzzle_p4_shoe"
+        },
+        {
+          "id": "p4_h4",
+          "label": "远处",
+          "x": 0.86,
+          "y": 0.3,
+          "w": 0.12,
+          "h": 0.1,
+          "nodeId": "puzzle_p4_siren"
+        },
+        {
+          "id": "p4_h5",
+          "label": "左近的荒草",
+          "x": 0.06,
+          "y": 0.72,
+          "w": 0.12,
+          "h": 0.1,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h6",
+          "label": "半截土墙",
+          "x": 0.1,
+          "y": 0.5,
+          "w": 0.1,
+          "h": 0.12,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h7",
+          "label": "远一点的田",
+          "x": 0.3,
+          "y": 0.34,
+          "w": 0.14,
+          "h": 0.08,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h8",
+          "label": "天边",
+          "x": 0.52,
+          "y": 0.16,
+          "w": 0.16,
+          "h": 0.1,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h9",
+          "label": "右侧的坡",
+          "x": 0.84,
+          "y": 0.44,
+          "w": 0.12,
+          "h": 0.12,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h10",
+          "label": "坡下的沟",
+          "x": 0.8,
+          "y": 0.78,
+          "w": 0.14,
+          "h": 0.1,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h11",
+          "label": "脚边",
+          "x": 0.46,
+          "y": 0.9,
+          "w": 0.12,
+          "h": 0.07,
+          "nodeId": "puzzle_p4_nothing"
+        },
+        {
+          "id": "p4_h12",
+          "label": "来时的路",
+          "x": 0.2,
+          "y": 0.88,
+          "w": 0.12,
+          "h": 0.08,
+          "nodeId": "puzzle_p4_nothing"
+        }
+      ]
+    },
+    "s11_fist_stone": {
+      "layers": [
+        "s11_far",
+        "s11_mid",
+        "s11_near",
+        "s11_fg"
+      ],
+      "hotspots": []
+    },
+    "s12_night_road": {
+      "layers": [
+        "s12_far",
+        "s12_mid",
+        "s12_near",
+        "s12_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0.12,
+          "h": 0.18,
+          "label": "手电",
+          "nodeId": "s12_night_road_012",
+          "itemId": "item_hand_torch"
+        }
+      ]
+    },
+    "s13_highschool_gate": {
+      "layers": [
+        "s13_far",
+        "s13_mid",
+        "s13_near",
+        "s13_fg"
+      ],
+      "hotspots": []
+    },
+    "s14_shiping_hall_night": {
+      "layers": [
+        "s14_far",
+        "s14_mid",
+        "s14_near",
+        "s14_fg"
+      ],
+      "hotspots": []
+    },
+    "s15_midautumn_yard": {
+      "layers": [
+        "s15_far",
+        "s15_mid",
+        "s15_near",
+        "s15_fg"
+      ],
+      "hotspots": []
+    },
+    "s16_stairwell": {
+      "layers": [
+        "s16_far",
+        "s16_mid",
+        "s16_near",
+        "s16_fg"
+      ],
+      "hotspots": []
+    },
+    "s17_in_car": {
+      "layers": [
+        "s17_far",
+        "s17_mid",
+        "s17_near",
+        "s17_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p5_h1",
+          "label": "车前",
+          "x": 0.5,
+          "y": 0.55,
+          "w": 0.2,
+          "h": 0.2,
+          "nodeId": "puzzle_p5_qte"
+        }
+      ]
+    },
+    "s18_after_crash": {
+      "layers": [
+        "s18_far",
+        "s18_mid",
+        "s18_near",
+        "s18_fg"
+      ],
+      "hotspots": []
+    },
+    "s19_empty_house_night": {
+      "layers": [
+        "s19_far",
+        "s19_mid",
+        "s19_near",
+        "s19_fg"
+      ],
+      "hotspots": []
+    },
+    "s20_village_entrance": {
+      "layers": [
+        "s20_far",
+        "s20_mid",
+        "s20_near",
+        "s20_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p6_h1",
+          "label": "门槛上的手电",
+          "x": 0.42,
+          "y": 0.66,
+          "w": 0.08,
+          "h": 0.07,
+          "nodeId": "puzzle_p6_torch"
+        },
+        {
+          "id": "p6_h2",
+          "label": "压着的石头",
+          "x": 0.6,
+          "y": 0.72,
+          "w": 0.08,
+          "h": 0.07,
+          "nodeId": "puzzle_p6_stone"
+        },
+        {
+          "id": "p6_h3",
+          "label": "开着的门",
+          "x": 0.76,
+          "y": 0.55,
+          "w": 0.1,
+          "h": 0.14,
+          "nodeId": "puzzle_p6_door"
+        },
+        {
+          "id": "p6_h4",
+          "label": "塌了半边的院墙",
+          "x": 0.12,
+          "y": 0.46,
+          "w": 0.12,
+          "h": 0.14,
+          "nodeId": "puzzle_p6_nothing_20"
+        },
+        {
+          "id": "p6_h11",
+          "label": "院角的菜地",
+          "x": 0.2,
+          "y": 0.84,
+          "w": 0.12,
+          "h": 0.08,
+          "nodeId": "puzzle_p6_nothing_20"
+        }
+      ]
+    },
+    "s21_dream_ridge": {
+      "layers": [
+        "s21_far",
+        "s21_mid",
+        "s21_near",
+        "s21_fg"
+      ],
+      "hotspots": []
+    },
+    "s22_dream_blood": {
+      "layers": [
+        "s22_far",
+        "s22_mid",
+        "s22_near",
+        "s22_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p6_h5",
+          "label": "血渍边缘",
+          "x": 0.24,
+          "y": 0.66,
+          "w": 0.12,
+          "h": 0.1,
+          "nodeId": "puzzle_p6_nothing_22"
+        },
+        {
+          "id": "p6_h6",
+          "label": "空着的暗处",
+          "x": 0.7,
+          "y": 0.42,
+          "w": 0.12,
+          "h": 0.14,
+          "nodeId": "puzzle_p6_nothing_22"
+        },
+        {
+          "id": "p6_h7",
+          "label": "地上的影子",
+          "x": 0.56,
+          "y": 0.82,
+          "w": 0.14,
+          "h": 0.1,
+          "nodeId": "puzzle_p6_nothing_22"
+        }
+      ]
+    },
+    "s23_uncle_old_house": {
+      "layers": [
+        "s23_far",
+        "s23_mid",
+        "s23_near",
+        "s23_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "p6_h8",
+          "label": "灶膛",
+          "x": 0.1,
+          "y": 0.6,
+          "w": 0.12,
+          "h": 0.12,
+          "nodeId": "puzzle_p6_nothing_23"
+        },
+        {
+          "id": "p6_h9",
+          "label": "墙上的钉子",
+          "x": 0.32,
+          "y": 0.3,
+          "w": 0.1,
+          "h": 0.1,
+          "nodeId": "puzzle_p6_nothing_23"
+        },
+        {
+          "id": "p6_h10",
+          "label": "门槛",
+          "x": 0.62,
+          "y": 0.86,
+          "w": 0.14,
+          "h": 0.08,
+          "nodeId": "puzzle_p6_nothing_23"
+        }
+      ]
+    },
+    "s24_graveyard": {
+      "layers": [
+        "s24_far",
+        "s24_mid",
+        "s24_near",
+        "s24_fg"
+      ],
+      "hotspots": []
+    },
+    "s25_empty_house_dawn": {
+      "layers": [
+        "s25_far",
+        "s25_mid",
+        "s25_near",
+        "s25_fg"
+      ],
+      "hotspots": []
+    },
+    "s26_village": {
+      "layers": [
+        "s26_far",
+        "s26_mid",
+        "s26_near",
+        "s26_fg"
+      ],
+      "hotspots": []
+    },
+    "s27_field_decision": {
+      "layers": [
+        "s27_far",
+        "s27_mid",
+        "s27_near",
+        "s27_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 0.24,
+          "y": 0.64,
+          "w": 0.16,
+          "h": 0.13,
+          "label": "旧纸",
+          "nodeId": "s27_field_decision_003"
+        },
+        {
+          "id": "h2",
+          "x": 0.47,
+          "y": 0.46,
+          "w": 0.17,
+          "h": 0.11,
+          "label": "笔",
+          "nodeId": "s27_field_decision_004"
+        },
+        {
+          "id": "h3",
+          "x": 0.27,
+          "y": 0.52,
+          "w": 0.18,
+          "h": 0.2,
+          "label": "鞋印",
+          "nodeId": "s27_field_decision_005"
+        }
+      ]
+    },
+    "s28_ending_flower": {
+      "layers": [
+        "s28_far",
+        "s28_mid",
+        "s28_near",
+        "s28_fg"
+      ],
+      "hotspots": [
+        {
+          "id": "h4",
+          "x": 0.665,
+          "y": 0.625,
+          "w": 0.07,
+          "h": 0.08,
+          "label": "空碗",
+          "nodeId": "s28_ending_flower_004"
+        }
+      ]
+    },
+    "s29_mai_wave": {
+      "layers": [
+        "s29_far",
+        "s29_mid",
+        "s29_near",
+        "s29_fg"
+      ],
+      "hotspots": []
+    }
+  },
+  "portraits": {
+    "jiaman": {
+      "front": "portraits/jiaman/front.webp",
+      "exprs": {
+        "expr_2": "portraits/jiaman/expr_2.webp",
+        "expr_3": "portraits/jiaman/expr_3.webp"
+      },
+      "back": "portraits/jiaman/back.webp"
+    },
+    "jiaman_11": {
+      "front": "portraits/jiaman_11/front.webp",
+      "exprs": {
+        "expr_2": "portraits/jiaman_11/expr_2.webp",
+        "expr_3": "portraits/jiaman_11/expr_3.webp"
+      },
+      "back": "portraits/jiaman_11/back.webp"
+    },
+    "shiping": {
+      "front": "portraits/shiping/front.webp",
+      "exprs": {
+        "expr_2": "portraits/shiping/expr_2.webp",
+        "expr_3": "portraits/shiping/expr_3.webp"
+      },
+      "back": "portraits/shiping/back.webp"
+    },
+    "baihua": {
+      "front": "portraits/baihua/front.webp",
+      "exprs": {
+        "expr_2": "portraits/baihua/expr_2.webp",
+        "expr_3": "portraits/baihua/expr_3.webp"
+      },
+      "back": "portraits/baihua/back.webp"
+    },
+    "shian": {
+      "front": "portraits/shian/front.webp",
+      "exprs": {
+        "expr_2": "portraits/shian/expr_2.webp",
+        "expr_3": "portraits/shian/expr_3.webp"
+      },
+      "back": "portraits/shian/back.webp"
+    },
+    "shian_child": {
+      "front": "portraits/shian_child/front.webp",
+      "exprs": {
+        "expr_2": "portraits/shian_child/expr_2.webp",
+        "expr_3": "portraits/shian_child/expr_3.webp"
+      },
+      "back": "portraits/shian_child/back.webp"
+    },
+    "shiyi": {
+      "front": "portraits/shiyi/front.webp",
+      "exprs": {
+        "expr_2": "portraits/shiyi/expr_2.webp",
+        "expr_3": "portraits/shiyi/expr_3.webp"
+      },
+      "back": "portraits/shiyi/back.webp"
+    },
+    "oldman": {
+      "front": "portraits/oldman/front.webp",
+      "exprs": {
+        "expr_2": "portraits/oldman/expr_2.webp",
+        "expr_3": "portraits/oldman/expr_3.webp"
+      },
+      "back": "portraits/oldman/back.webp"
+    },
+    "grandma": {
+      "front": "portraits/grandma/front.webp",
+      "exprs": {
+        "expr_2": "portraits/grandma/expr_2.webp",
+        "expr_3": "portraits/grandma/expr_3.webp"
+      },
+      "back": "portraits/grandma/back.webp"
+    },
+    "shiyi_young": {
+      "front": "portraits/shiyi_young/front.webp",
+      "exprs": {
+        "expr_2": "portraits/shiyi_young/expr_2.webp",
+        "expr_3": "portraits/shiyi_young/expr_3.webp"
+      },
+      "back": "portraits/shiyi_young/back.webp"
+    },
+    "baihua_2018": {
+      "front": "portraits/baihua_2018/front.webp",
+      "exprs": {
+        "expr_2": "portraits/baihua_2018/expr_2.webp",
+        "expr_3": "portraits/baihua_2018/expr_3.webp"
+      },
+      "back": "portraits/baihua_2018/back.webp"
+    },
+    "shiping_2018": {
+      "front": "portraits/shiping_2018/front.webp",
+      "exprs": {
+        "expr_2": "portraits/shiping_2018/expr_2.webp",
+        "expr_3": "portraits/shiping_2018/expr_3.webp"
+      },
+      "back": "portraits/shiping_2018/back.webp"
+    }
+  },
+  "ui": {
+    "bookClose": "ui/book_close.png",
+    "bookOpen": "ui/book_open.png",
+    "seal": "ui/seal.png"
+  },
+  "icons": {
+    "icon_shepherd_purse": "icons/icon_shepherd_purse.webp",
+    "icon_shoulder_pole": "icons/icon_shoulder_pole.webp",
+    "icon_fertilizer_bag": "icons/icon_fertilizer_bag.webp",
+    "icon_faded_photo": "icons/icon_faded_photo.webp",
+    "icon_cracked_soil": "icons/icon_cracked_soil.webp",
+    "icon_older_bro_hand": "icons/icon_older_bro_hand.webp",
+    "icon_small_mound": "icons/icon_small_mound.webp",
+    "icon_half_basket_eggs": "icons/icon_half_basket_eggs.webp",
+    "icon_old_mans_pipe": "icons/icon_old_mans_pipe.webp",
+    "icon_egg_shoulder_pole": "icons/icon_egg_shoulder_pole.webp",
+    "icon_torn_textbook": "icons/icon_torn_textbook.webp",
+    "icon_hand_torch": "icons/icon_hand_torch.webp",
+    "icon_stone_edge": "icons/icon_stone_edge.webp",
+    "icon_one_shoe": "icons/icon_one_shoe.webp",
+    "icon_corn_stalk": "icons/icon_corn_stalk.webp",
+    "icon_distant_siren": "icons/icon_distant_siren.webp",
+    "icon_lantern": "icons/icon_lantern.webp",
+    "icon_mothers_scarf": "icons/icon_mothers_scarf.webp",
+    "icon_empty_wine_bottle": "icons/icon_empty_wine_bottle.webp",
+    "icon_old_portrait": "icons/icon_old_portrait.webp",
+    "icon_grave_clod": "icons/icon_grave_clod.webp",
+    "icon_shepherd_seed": "icons/icon_shepherd_seed.webp",
+    "icon_lease_contract": "icons/icon_lease_contract.webp",
+    "icon_empty_bowl": "icons/icon_empty_bowl.webp"
+  },
+  "audio": {
+    "bgm": {
+      "bgm_title": "audio/bgm/bgm_title.mp3",
+      "bgm_prologue": "audio/bgm/bgm_prologue.mp3",
+      "bgm_ch01": "audio/bgm/bgm_ch01.mp3",
+      "bgm_ch02": "audio/bgm/bgm_ch02.mp3",
+      "bgm_ch03": "audio/bgm/bgm_ch03.mp3",
+      "bgm_ch04": "audio/bgm/bgm_ch04.mp3",
+      "bgm_ch05": "audio/bgm/bgm_ch05.mp3",
+      "bgm_ch06": "audio/bgm/bgm_ch06.mp3",
+      "bgm_ch07": "audio/bgm/bgm_ch07.mp3",
+      "bgm_e1": "audio/bgm/bgm_e1.mp3",
+      "bgm_e2": "audio/bgm/bgm_e2.mp3",
+      "bgm_e3": "audio/bgm/bgm_e3.mp3",
+      "bgm_e4": "audio/bgm/bgm_e4.mp3",
+      "bgm_e5": "audio/bgm/bgm_e5.mp3"
+    },
+    "amb": {
+      "amb_wheat": "audio/amb/amb_wheat.mp3",
+      "amb_wind": "audio/amb/amb_wind.mp3",
+      "amb_rain": "audio/amb/amb_rain.mp3",
+      "amb_insect": "audio/amb/amb_insect.mp3",
+      "amb_car": "audio/amb/amb_car.mp3",
+      "amb_soil": "audio/amb/amb_soil.mp3"
+    }
+  }
+}

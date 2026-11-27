@@ -1,0 +1,966 @@
+[
+  {
+    "id": "ch01_entry",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "一九八五年春，三亩地。",
+      "麦苗刚过脚踝，母亲蹲在垄沟里拔草，白华把草绳绕在手腕上拧成一把。",
+      "大哥挑着水桶从地头过来，一句话没说，把扁担靠在了垄上。"
+    ],
+    "next": "s02_three_mu_field_002"
+  },
+  {
+    "id": "s02_three_mu_field_002",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "白华比我大四岁，念到初中了，放假回来就跟着干活。",
+      "她干活比我快。草绳往腰上一别，两手一扯，比大人还利索。",
+      "母亲说，白华的手是读书的手。母亲一边说，一边自己也在拔草。"
+    ],
+    "next": "s02_three_mu_field_003"
+  },
+  {
+    "id": "s02_three_mu_field_003",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥今年二十了。他挑水不用人换，扁担在肩上咯吱咯吱，一趟一趟。",
+      "父亲在镇上做零工，三天两头不着家。家里的地就靠大哥。",
+      "他从来不喊累。歇下来也不坐，就蹲着抽烟，看地里的苗。"
+    ],
+    "next": "s02_three_mu_field_004"
+  },
+  {
+    "id": "s02_three_mu_field_004",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "地里的草比苗还高。母亲蹲下去，一棵一棵薅。",
+      "母亲说今年化肥又涨了价，还得再上一遍。",
+      "白华说镇上化肥铺子排着队。母亲说那就别等了，先把草薅干净。"
+    ],
+    "next": "s02_three_mu_field_005"
+  },
+  {
+    "id": "s02_three_mu_field_005",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "扁担两头拴的绳结旧了。大哥解下来，重新绕了一圈。",
+      "他手上有准。做什么都是准的，就是不说话。",
+      "白华说他像块石头。我说他像扁担。"
+    ],
+    "next": "s02_three_mu_field_006"
+  },
+  {
+    "id": "s02_three_mu_field_006",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "白华问母亲，今晚镇上有电影，去不去。",
+      "母亲说地里还有草。白华说电影是老戏，放映员都认识她。",
+      "母亲说那也得薅完。母亲说完，把草绳往筐里一扔，扔得挺重。"
+    ],
+    "next": "s02_three_mu_field_007"
+  },
+  {
+    "id": "s02_three_mu_field_007",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥蹲在垄边抽烟。烟头舍不得扔，掐灭了夹在烟盒里。",
+      "他烟盒里最多能夹七八个。母亲说过好几回，他不听。",
+      "父亲从地头过来。母亲问吃了没，他摆摆手。"
+    ],
+    "next": "s02_three_mu_field_008"
+  },
+  {
+    "id": "s02_three_mu_field_008",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲说，去地头看看，有没有没挖完的荠菜，够一顿的。",
+      "白华说她也去。母亲说你去写作业。",
+      "白华回屋了。她走的时候把辫子甩了一下。"
+    ],
+    "next": "s02_three_mu_field_009"
+  },
+  {
+    "id": "s02_three_mu_field_009",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "地头那片荠菜没挖完。村里人挖了做菜，漏下的就开花了。",
+      "花很小，也很白。白的能看出一点黄蕊。",
+      "我蹲下来找。"
+    ],
+    "next": "s02_three_mu_field_010",
+    "hotspots": true,
+    "skipTo": "s02_three_mu_field_011",
+    "skipLines": [
+      "我站起来，裤腿上沾了土。",
+      "筐里有几棵，够一顿。",
+      "母亲把筐接过去，掂了掂。"
+    ],
+    "puzzleTimer": {
+      "seconds": 60,
+      "onTimeoutTo": "puzzle_p1_timeout"
+    }
+  },
+  {
+    "id": "s02_three_mu_field_010",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "土是潮的，一抠就开。我把手指伸进去摸根。",
+      "摸着一根，就往两边掰开土。",
+      "先掐一朵试试。"
+    ],
+    "next": "s02_three_mu_field_011",
+    "note": "解谜①的入口。采荠菜解谜层从这里开始接管。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_011",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "垄沟边上一朵，贴着地皮开。",
+      "我把它捏在指尖，比我想的软。"
+    ],
+    "next": "s02_three_mu_field_012",
+    "note": "采荠菜热点 1/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_012",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "土埂的裂缝里有一朵，长得歪。",
+      "我得把手指伸进缝里才捏得住。"
+    ],
+    "next": "s02_three_mu_field_013",
+    "note": "采荠菜热点 2/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_013",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "草叶子底下藏着一朵。",
+      "我是摸到叶子才看见的。"
+    ],
+    "next": "s02_three_mu_field_014",
+    "note": "采荠菜热点 3/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_014",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "麦根旁边有一朵，被虫啃掉一角。",
+      "我把它跟别的分开拿，怕压着。"
+    ],
+    "next": "s02_three_mu_field_015",
+    "note": "采荠菜热点 4/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_015",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "一小片土上开了一丛。",
+      "我数了数，没舍得一下都掐。"
+    ],
+    "next": "s02_three_mu_field_016",
+    "note": "采荠菜热点 5/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_016",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "扁担搁过的地方，草长得矮。",
+      "花长在矮草里，反倒显得高。"
+    ],
+    "next": "s02_three_mu_field_017",
+    "note": "采荠菜热点 6/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。",
+    "hotspots": true
+  },
+  {
+    "id": "s02_three_mu_field_017",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "垄沟那头还有一朵，远了看不清。",
+      "我走过去，蹲下来等眼睛适应了黑。"
+    ],
+    "next": "s02_three_mu_field_018",
+    "note": "采荠菜热点 7/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。"
+  },
+  {
+    "id": "s02_three_mu_field_018",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "回头的那条路上还开着一朵，就一朵。",
+      "我掐下来的时候手抖了一下，花瓣掉了两片。"
+    ],
+    "next": "s02_three_mu_field_019",
+    "note": "采荠菜热点 8/8。next 串成线性链是兜底路径；实际由解谜层按玩家点击顺序进入，采满 5 朵跳 _019。"
+  },
+  {
+    "id": "s02_three_mu_field_019",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲在筐边等着。她把荠菜倒进去，抖了抖土。",
+      "母亲说够了。她从里头捏出一朵，别在门框边上。",
+      "母亲说：留到明年，说不定还开。"
+    ],
+    "grants": [
+      "item_shepherd_purse"
+    ],
+    "next": "s02_three_mu_field_020",
+    "note": "物证①荠菜花。母亲别在门框边的那一朵。"
+  },
+  {
+    "id": "s02_three_mu_field_020",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥挑最后一趟水。白华跑过去要替他挑。",
+      "他不让。他把水桶往肩上一换，接着走。",
+      "白华说：我又不是挑不动。他让开半步，还是没说话。"
+    ],
+    "next": "s02_three_mu_field_021"
+  },
+  {
+    "id": "s02_three_mu_field_021",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "扁担是枣木的。中间被肩膀磨出一道浅槽。",
+      "摸上去是温的。是大哥肩膀上的温度。"
+    ],
+    "next": "s02_three_mu_field_022"
+  },
+  {
+    "id": "s02_three_mu_field_022",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "父亲挑水，大哥挑煤。后来煤少了，煤球和麦秸一起挑。",
+      "扁担不挑人。谁扛它，它就挑谁。"
+    ],
+    "next": "s02_three_mu_field_023"
+  },
+  {
+    "id": "s02_three_mu_field_023",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "我问大哥，累不累。",
+      "他嗯了一声。",
+      "我想听他说点别的，可他不会说别的。"
+    ],
+    "next": "s02_three_mu_field_024"
+  },
+  {
+    "id": "s02_three_mu_field_024",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "我又去摸那道浅槽。槽里有点毛，是磨出来的。",
+      "母亲说是他爸那辈传下来的。他爸也没留下别的。"
+    ],
+    "next": "s02_three_mu_field_025"
+  },
+  {
+    "id": "s02_three_mu_field_025",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "太阳落到地那头，天一下就暗了。",
+      "母亲开始收草绳，白华把草绳往筐里塞。",
+      "该回去了。母亲直起腰，看了一眼大哥。"
+    ],
+    "next": "s02_three_mu_field_026"
+  },
+  {
+    "id": "s02_three_mu_field_026",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥蹲在垄边，没动。母亲也没叫他。",
+      "我和白华先走。走出十几步回头看，他还蹲着。",
+      "烟头一明一暗。"
+    ],
+    "next": "s02_three_mu_field_027"
+  },
+  {
+    "id": "s02_three_mu_field_027",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "扁担还在垄上。我把它扛起来。",
+      "扁担压上肩，比我想的重。",
+      "大哥站起来，看了我一眼。他没说话。"
+    ],
+    "grants": [
+      "item_shoulder_pole"
+    ],
+    "next": "s02_three_mu_field_028",
+    "note": "物证②扁担。扛起来归位。"
+  },
+  {
+    "id": "s02_three_mu_field_028",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲趿着鞋跟在后面。",
+      "鞋底擦着土，一声一声。"
+    ],
+    "next": "s02_three_mu_field_029",
+    "note": "B01 第三个选项「母亲的趿鞋声」的埋点。"
+  },
+  {
+    "id": "s02_three_mu_field_029",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "远处的地头有咳嗽声。两声。",
+      "停了一会儿，又是两声。",
+      "我知道是父亲。他今天回来得早。"
+    ],
+    "next": "s02_three_mu_field_030",
+    "note": "B01 第二个选项「父亲咳的那两声」的埋点。"
+  },
+  {
+    "id": "s02_three_mu_field_030",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "扁担在我肩上响。咯吱，咯吱。",
+      "换了肩，它也响一声。",
+      "我数着它响，一直数到家门口。"
+    ],
+    "next": "B01",
+    "note": "B01 第一个选项「扁担压上肩的吱呀声」的埋点。"
+  },
+  {
+    "id": "s02_three_mu_field_after_B01",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "你说不清自己记住了什么，只剩下一个声音。",
+      "后来那个声音在别的日子里响起来过，你每次都愣一下。"
+    ],
+    "variants": {
+      "M01": {
+        "pole": [
+          "扁担压上肩的那一下，吱呀一声，像木头在替你说话。",
+          "扛久了就不响了，肩上只剩下一道红印子，鼓鼓的。",
+          "到家把扁担靠回墙根，那声吱呀还没散。"
+        ],
+        "cough": [
+          "父亲咳了两声，就两声。",
+          "他压着嗓子咳，像是怕吵着地里的苗。",
+          "那两声他一年要咳几百回，可你只记得这一回。"
+        ],
+        "steps": [
+          "母亲趿着鞋跟在后面，一路没出声。",
+          "鞋底擦着土，声音很轻，可你知道她在。",
+          "到家她先进门，把灯绳一拉，才回头看你一眼。"
+        ]
+      }
+    },
+    "next": "s02_three_mu_field_031",
+    "note": "B01 的续接节点。id 被 decision-nodes.json 钉死，不可改。"
+  },
+  {
+    "id": "s02_three_mu_field_031",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "到家门口，我看见门框上别着一朵白花。",
+      "母亲别的那朵。在风里抖，很小的一点。"
+    ],
+    "next": "s03_main_hall_001",
+    "note": "麦田场景的最后一句。进门就换场景。"
+  },
+  {
+    "id": "s03_main_hall_001",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "堂屋一张桌，两条凳。灯绳一拉，影子就上墙了。",
+      "母亲把化肥袋空了，叠好，塞在面缸底下。",
+      "大哥吃了饭，把碗一放就出去了。他不看电视，家里也没有电视。"
+    ],
+    "grants": [
+      "item_fertilizer_bag"
+    ],
+    "next": "s03_main_hall_002",
+    "note": "物证③化肥袋。红字朝下，谁也看不见。"
+  },
+  {
+    "id": "s03_main_hall_002",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "门框上挂着那张相片，五个人挤在门框里头。",
+      "我最小，闭着眼。是母亲拍的，她喊我睁眼，我没听见。",
+      "白华说我那年才三岁。相片挂了多少年，谁也说不清。"
+    ],
+    "grants": [
+      "item_faded_photo"
+    ],
+    "next": "s03_main_hall_003",
+    "note": "物证④褪色全家福。相片上是母亲、父亲、大哥、白华和我——五口人。相片摄于一九七八年春（白华七岁、我三岁），但正文里谁都没说破年份，序章才露出一个「八」字。"
+  },
+  {
+    "id": "s03_main_hall_003",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "相片背面写着一个年份，笔迹被水洇开了。",
+      "洇成一团。谁也认不出是哪一年。",
+      "母亲说是下雨受了潮。她把相片拿下来看过，又挂回去。"
+    ],
+    "next": "s03_main_hall_004"
+  },
+  {
+    "id": "s03_main_hall_004",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥回来看见了相片。他站了一会儿。",
+      "相片上的大哥，比现在的他矮一个头。",
+      "他抬起袖子，把相片上的灰擦了。"
+    ],
+    "next": "s03_main_hall_005"
+  },
+  {
+    "id": "s03_main_hall_005",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲从柜子最底下掏出一个纸包，纸包用线捆着。",
+      "她解线的时候很慢。线是红的，捆了很多道。"
+    ],
+    "next": "s03_main_hall_006"
+  },
+  {
+    "id": "s03_main_hall_006",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "里头是一双新凉鞋。白的，鞋底是硬的。",
+      "母亲说：镇上捎回来的。"
+    ],
+    "next": "s03_main_hall_007"
+  },
+  {
+    "id": "s03_main_hall_007",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥从外头进来，看见了。",
+      "他站在门口说：谁穿都行。",
+      "说完他就把门带上了。"
+    ],
+    "next": "s03_main_hall_008",
+    "note": "全章唯一一句超过两字的大哥台词。已冻结，不许改。"
+  },
+  {
+    "id": "s03_main_hall_008",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "白华说：我不稀罕。",
+      "她说着还把脚缩到了凳子底下。",
+      "母亲说：那就先放着。"
+    ],
+    "next": "s03_main_hall_009"
+  },
+  {
+    "id": "s03_main_hall_009",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲把鞋放在桌子中间，就放在灯底下。",
+      "两只鞋摆得一样齐。",
+      "白华从凳子底下把脚又伸出来了。"
+    ],
+    "next": "s03_main_hall_010"
+  },
+  {
+    "id": "s03_main_hall_010",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "父亲把蒜皮倒进簸箕，倒完就出去了。",
+      "他走的时候没说话，门也没关。"
+    ],
+    "next": "s03_main_hall_011"
+  },
+  {
+    "id": "s03_main_hall_011",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "鞋在桌上放了一夜。",
+      "早上我起来看，还在灯底下，一只也没动。"
+    ],
+    "next": "s03_main_hall_012"
+  },
+  {
+    "id": "s03_main_hall_012",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "第二天早上，鞋不见了。",
+      "桌上只剩一个压出来的印，是鞋底留下的。"
+    ],
+    "next": "s03_main_hall_013"
+  },
+  {
+    "id": "s03_main_hall_013",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "白华说是她自己拿的。",
+      "她说完就去洗脸了，没给我看脚。"
+    ],
+    "next": "B02"
+  },
+  {
+    "id": "s03_main_hall_after_B02",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "你说不清那双鞋穿在谁脚上。",
+      "后来你才知道，每个人都记得自己看见的那双。"
+    ],
+    "variants": {
+      "M02": {
+        "baihua": [
+          "二姐穿着那双鞋在院里走了两圈，鞋底硬，走一步响一下。",
+          "她走完把鞋脱了，说硌脚。说完就放到床底下了。",
+          "第二天她还是穿着去的，脚后跟露出一截袜子。"
+        ],
+        "shian": [
+          "是世安。那双鞋母亲说是镇上捎回来的。",
+          "他走起来鞋打晃，啪嗒啪嗒。",
+          "白华说：他走路像个小鸭子。"
+        ],
+        "self": [
+          "是你自己穿的。鞋大，走一步掉一下，你跑着走，鞋就掉在后面。",
+          "母亲看见了，追出来两步，又回去了。",
+          "那双鞋你穿到开春，鞋底磨平了一边。"
+        ]
+      }
+    },
+    "next": "s03_main_hall_014",
+    "note": "B02 的续接节点。shian 写「别人看见的世安」，self 写「自己感觉到的」——同一个物件，两种看见方式。"
+  },
+  {
+    "id": "s03_main_hall_014",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "门框上那朵荠菜花还在。",
+      "它干了一点，卷着边，颜色比刚掐下来的时候黄。"
+    ],
+    "next": "s03_main_hall_015",
+    "note": "回扣 _019 的荠菜花。"
+  },
+  {
+    "id": "s03_main_hall_015",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "白华问母亲，明年还开不开。",
+      "母亲说：谁知道。",
+      "母亲把灯绳拉了一下，灯亮了些。"
+    ],
+    "next": "s03_main_hall_016"
+  },
+  {
+    "id": "s03_main_hall_016",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "大哥在院里磨镰刀，磨到很晚。",
+      "白华出去喊他吃饭，喊了三遍。",
+      "第三遍他才进来。"
+    ],
+    "next": "s03_main_hall_017"
+  },
+  {
+    "id": "s03_main_hall_017",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "灯绳一拉，影子又上墙了。",
+      "墙上有五个影子。我数了两遍。",
+      "相片上也是五个。"
+    ],
+    "next": "s03_main_hall_018",
+    "note": "影子五个、相片五个——全章最重的一句，靠数目说话：一个不缺。数目差往后走：Ch.2 同一句式变成「墙上四个人。我数了两遍。」，2026 只剩一个人。"
+  },
+  {
+    "id": "s03_main_hall_018",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "我把扁担靠在门后的墙根。",
+      "墙上留了一道印，是扁担压出来的。",
+      "印是凉的。"
+    ],
+    "next": "s03_main_hall_019"
+  },
+  {
+    "id": "s03_main_hall_019",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "那天晚上我睡在堂屋。",
+      "半夜醒了，听见院里有扁担响。",
+      "咯吱，咯吱。响了好一会儿才停。"
+    ],
+    "next": "s03_main_hall_020"
+  },
+  {
+    "id": "s03_main_hall_020",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "我出去看。",
+      "大哥坐在院里，没点灯。",
+      "他手里捏着烟，也没点。"
+    ],
+    "next": "s03_main_hall_021"
+  },
+  {
+    "id": "s03_main_hall_021",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲在收拾，把葱一把一把码在筐里。",
+      "她说：今年葱长得多。",
+      "她说这话的时候是对着我说的。"
+    ],
+    "next": "s03_main_hall_022"
+  },
+  {
+    "id": "s03_main_hall_022",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "早上母亲端来一碗粥。",
+      "粥里煮了荠菜。",
+      "碗底有一朵没碎的。"
+    ],
+    "next": "s03_main_hall_023"
+  },
+  {
+    "id": "s03_main_hall_023",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "地里的草薅完了，苗长到肩膀那么高。",
+      "白华说：今年比去年高。"
+    ],
+    "next": "s03_main_hall_024"
+  },
+  {
+    "id": "s03_main_hall_024",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "我把大哥的烟盒捡起来。",
+      "里头夹了七八个烟头。",
+      "我把他们倒进烟灰缸。"
+    ],
+    "next": "s03_main_hall_025"
+  },
+  {
+    "id": "s03_main_hall_025",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲扫院子。扫帚一下一下，扫到门口停了。",
+      "她把门框上那朵花扶正了一下。"
+    ],
+    "next": "s03_main_hall_026"
+  },
+  {
+    "id": "s03_main_hall_026",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "母亲很少夸大哥。",
+      "那天她说：你哥的肩比去年宽了。",
+      "大哥把扁担换了个肩。"
+    ],
+    "next": "ch01_end",
+    "note": "母亲夸人是夸手上的活（手法 3.2）。大哥一句台词都没有，只换了个肩。"
+  },
+  {
+    "id": "ch01_end",
+    "chapter": "ch01",
+    "scene": "s03_main_hall",
+    "type": "chapterEnd",
+    "lines": [
+      "一春天就这么过去了。",
+      "地里的活干完，天就长了。"
+    ]
+  },
+  {
+    "id": "puzzle_p1_01",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "这儿有一棵。叶子贴着地皮。",
+      "根很浅，我一抠就出来了。"
+    ],
+    "next": "s02_three_mu_field_009",
+    "setPuzzles": {
+      "p1": 1
+    }
+  },
+  {
+    "id": "puzzle_p1_02",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "这棵被虫咬过。叶子边上有个豁口。"
+    ],
+    "next": "s02_three_mu_field_009",
+    "setPuzzles": {
+      "p1": 2
+    }
+  },
+  {
+    "id": "puzzle_p1_03",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "这棵是老的。茎已经起薹了。"
+    ],
+    "next": "s02_three_mu_field_009",
+    "setPuzzles": {
+      "p1": 3
+    }
+  },
+  {
+    "id": "puzzle_p1_04",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "这棵底下压着一块石头。我把石头挪开，它才出来。"
+    ],
+    "next": "s02_three_mu_field_009",
+    "setPuzzles": {
+      "p1": 4
+    }
+  },
+  {
+    "id": "puzzle_p1_flower",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "一朵白花，比荠菜高一点。",
+      "就这一朵。我把它掐下来，夹在手心里。"
+    ],
+    "next": "s02_three_mu_field_011",
+    "setPuzzles": {
+      "p1": 5
+    }
+  },
+  {
+    "id": "puzzle_p1_smoke",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "一个烟头，还湿着。",
+      "大哥蹲在垄那边，烟头一明一暗。"
+    ],
+    "next": "s02_three_mu_field_009"
+  },
+  {
+    "id": "puzzle_p1_bag",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "一个空化肥袋，卷成一团。",
+      "袋子上的字朝下。"
+    ],
+    "next": "s02_three_mu_field_009"
+  },
+  {
+    "id": "puzzle_p1_soil",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "这块土是湿的。",
+      "荠菜就长在这种地方，贴着地皮。"
+    ],
+    "next": "s02_three_mu_field_009"
+  },
+  {
+    "id": "puzzle_p1_timeout",
+    "chapter": "ch01",
+    "scene": "s02_three_mu_field",
+    "type": "line",
+    "speaker": "shian_child",
+    "lines": [
+      "我挖了很久，只挖出几棵叶子。",
+      "母亲说够了。"
+    ],
+    "next": "s02_three_mu_field_011"
+  }
+]

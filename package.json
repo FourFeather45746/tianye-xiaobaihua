@@ -1,0 +1,32 @@
+{
+  "name": "tianye-xiaobaihua",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "《田野里的小白花》· 2D 分支叙事 AVG",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --port 5199 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5198 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx tools/validate.ts",
+    "validate:strict": "tsx tools/validate.ts --strict",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "ajv": "^8.20.0",
+    "happy-dom": "^21.0.4",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.0"
+  }
+}

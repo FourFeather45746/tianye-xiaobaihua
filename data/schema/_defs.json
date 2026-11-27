@@ -1,0 +1,452 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tianye.local/schema/_defs.json",
+  "title": "公共定义（被其余 5 个 Schema 通过 $ref 引用）",
+  "$comment": "只放形状，不放业务规则。像 F5 该不该被写、F4 是不是整数范围这类判断交给 tools/validate.ts 的 R1–R7——Schema 负责『长得对不对』，校验器负责『说得通不通』，两边都报错只会让编剧看不懂。",
+  "definitions": {
+    "chapterId": {
+      "enum": [
+        "prologue",
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "ch07",
+        "ending"
+      ]
+    },
+    "nodeId": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+      "minLength": 2,
+      "maxLength": 64
+    },
+    "sceneId": {
+      "type": "string",
+      "pattern": "^s[0-9]{2}_[a-z0-9_]+$"
+    },
+    "itemId": {
+      "type": "string",
+      "pattern": "^item_[a-z0-9_]+$"
+    },
+    "cardId": {
+      "type": "string",
+      "pattern": "^card_[a-z0-9_]+$"
+    },
+    "dossierId": {
+      "type": "string",
+      "pattern": "^dossier_[a-z0-9_]+$"
+    },
+    "moodTag": {
+      "enum": [
+        "calm",
+        "warm",
+        "firm",
+        "tired",
+        "grief",
+        "shock",
+        "wild",
+        "blank"
+      ]
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240,
+        "pattern": "\\S"
+      }
+    },
+    "varSet": {
+      "type": "object",
+      "minProperties": 1,
+      "description": "变量写入。F5 在形状上是合法的（^F[1-8]$ 会匹配到它），这样才能让校验规则 R4 给出『F5 是派生值』这种可读错误，而不是 Schema 的 additionalProperties 报错。",
+      "patternProperties": {
+        "^F[1-8][ab]?$": {
+          "type": [
+            "boolean",
+            "number",
+            "string"
+          ]
+        },
+        "^M(0[1-9]|1[0-9])$": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24
+        }
+      },
+      "additionalProperties": false
+    },
+    "requires": {
+      "type": "object",
+      "required": [
+        "flag",
+        "op",
+        "value"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "flag": {
+          "type": "string",
+          "pattern": "^F[1-8]$"
+        },
+        "op": {
+          "enum": [
+            "eq",
+            "gte"
+          ]
+        },
+        "value": {
+          "type": [
+            "boolean",
+            "number",
+            "string"
+          ]
+        }
+      }
+    },
+    "choice": {
+      "type": "object",
+      "required": [
+        "text",
+        "next"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "timeCard": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12,
+          "$comment": "时间字幕卡：跨年/跨季转场时先显示这张卡（约 1.8 秒），再显示本屏文字。不写入 history"
+        },
+        "next": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/nodeId"
+        },
+        "set": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/varSet"
+        },
+        "requires": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/requires"
+        },
+        "hint": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "timed": {
+      "type": "object",
+      "required": [
+        "seconds",
+        "defaultChoice"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "seconds": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 120
+        },
+        "defaultChoice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "chapter",
+        "scene",
+        "type",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/nodeId"
+        },
+        "chapter": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/chapterId"
+        },
+        "scene": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/sceneId"
+        },
+        "type": {
+          "enum": [
+            "line",
+            "memory",
+            "narrative",
+            "cg",
+            "chapterEnd"
+          ]
+        },
+        "speaker": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "lines": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/lines"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": {
+            "$ref": "https://tianye.local/schema/_defs.json#/definitions/choice"
+          }
+        },
+        "grants": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "https://tianye.local/schema/_defs.json#/definitions/itemId"
+          }
+        },
+        "unlockCards": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "https://tianye.local/schema/_defs.json#/definitions/cardId"
+          }
+        },
+        "set": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/varSet"
+        },
+        "timed": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/timed"
+        },
+        "mood": {
+          "description": "本节点说话/出场时的情绪标签，省略则用该角色的默认标签。只写 8 个全局标签，不要写 expr_2 / guilt 这类角色专属表情名。",
+          "enum": [
+            "calm",
+            "warm",
+            "firm",
+            "tired",
+            "grief",
+            "shock",
+            "wild",
+            "blank"
+          ]
+        },
+        "noPortrait": {
+          "description": "这一屏不出主立绘（空镜、或角色年龄与手头立绘不符时用）。只认 true；不影响 present 里的在场者。",
+          "type": "boolean"
+        },
+        "facing": {
+          "description": "主立绘朝向。back 时用背面帧并忽略 mood（背面没有表情）。present 里的角色不吃这个字段。",
+          "enum": [
+            "front",
+            "back"
+          ]
+        },
+        "present": {
+          "description": "在场但不说话的人，0–2 个。只承担在场信息，不承担情绪；渲染在主立绘另一侧并压暗。",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "role"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mood": {
+                "$ref": "https://tianye.local/schema/_defs.json#/definitions/moodTag"
+              }
+            }
+          }
+        },
+        "timeCard": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12,
+          "$comment": "时间字幕卡：跨年/跨季转场时先显示这张卡（约 1.8 秒），再显示本屏文字。不写入 history"
+        },
+        "next": {
+          "$ref": "https://tianye.local/schema/_defs.json#/definitions/nodeId"
+        },
+        "variants": {
+          "type": "object",
+          "description": "按情感标记分叉的文本：key 是情感标记名，value 是 { 标记取值: lines 数组 }。命中则替代 lines 显示，全不命中回退 lines。",
+          "minProperties": 1,
+          "propertyNames": {
+            "pattern": "^M(0[1-9]|1[0-9])$"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "$ref": "https://tianye.local/schema/_defs.json#/definitions/lines"
+            }
+          }
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "hotspots": {
+          "description": "这一屏开放场景热点交互（T8）。只在当前节点标 true 时热点可点",
+          "type": "boolean"
+        },
+        "hintLines": {
+          "description": "hintAfter 秒无操作后淡入的提示行（T8），每行 ≤40 字",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "maxItems": 2
+        },
+        "hintAfter": {
+          "description": "提示在多少秒后出现，省略则 10 秒（T8）",
+          "type": "number",
+          "minimum": 3,
+          "maximum": 60
+        },
+        "skipTo": {
+          "description": "「跳过解谜」跳到的节点 id（T8）。跳过也要播完 skipLines",
+          "type": "string"
+        },
+        "skipLines": {
+          "description": "点「跳过」时播的文本（T8）",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "maxItems": 4
+        },
+        "puzzleTimer": {
+          "description": "解谜计时器（T8），只显示不判失败",
+          "type": "object",
+          "properties": {
+            "seconds": {
+              "type": "number",
+              "minimum": 5,
+              "maximum": 300
+            },
+            "onTimeoutTo": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "seconds",
+            "onTimeoutTo"
+          ],
+          "additionalProperties": false
+        },
+        "setPuzzles": {
+          "description": "写解谜进度（T8）。key 必须在 P 变量白名单里，由 R18 校验",
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^p[1-6]$"
+          },
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          }
+        },
+        "transition": {
+          "type": "object",
+          "description": "这一屏之后的过场。kind=black 是落黑到墨色再淡回；sfx 只能是既有 8 条音效键之一",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "black"
+              ]
+            },
+            "ms": {
+              "type": "number",
+              "minimum": 600,
+              "maximum": 4000
+            },
+            "sfx": {
+              "type": "string",
+              "enum": [
+                "ui_click",
+                "ui_open",
+                "ui_close",
+                "ui_page",
+                "ui_seal",
+                "ui_item",
+                "ui_save",
+                "ui_choice"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "ms"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "choices"
+            ],
+            "properties": {
+              "choices": true
+            }
+          },
+          "then": {
+            "required": [
+              "prompt"
+            ],
+            "properties": {
+              "prompt": true
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "memory"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "required": [
+              "prompt",
+              "choices"
+            ],
+            "properties": {
+              "prompt": true,
+              "choices": true
+            }
+          }
+        }
+      ]
+    }
+  }
+}

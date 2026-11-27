@@ -1,0 +1,1239 @@
+[
+  {
+    "id": "ch04_entry",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "老头死在一个冬天。",
+      "屋里的煤油灯没人点，玻璃上结了一层哈气。",
+      "开春以后的一个夜里，有人从门口走过去。"
+    ],
+    "next": "s10_spring_ridge_night_001",
+    "note": "章首。1990 年二月末（麦子还没返青，夜里地面结霜）。这一章是同一夜的两个视角：s10–s11 走世遗的\"我\"，s12 起换第三人称。人称在 s11→s12 换一次，全章的记忆结构就立住了——那一夜有两个人记得，而且记得不一样。"
+  },
+  {
+    "id": "s10_spring_ridge_night_001",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "我睡得晚。",
+      "外头有人说话，听不清是谁。",
+      "我没起来看。"
+    ],
+    "next": "s10_spring_ridge_night_002"
+  },
+  {
+    "id": "s10_spring_ridge_night_002",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "鸡窝架还在，架上空着。",
+      "老头的锄靠在门后，柄上裂了一道。"
+    ],
+    "next": "s10_spring_ridge_night_003"
+  },
+  {
+    "id": "s10_spring_ridge_night_003",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "窗纸上破了一个洞。",
+      "我把眼睛贴上去。",
+      "洞太小，什么也看不见。"
+    ],
+    "next": "s10_spring_ridge_night_004"
+  },
+  {
+    "id": "s10_spring_ridge_night_004",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "路上有光。一晃，就没了。"
+    ],
+    "next": "s10_spring_ridge_night_005",
+    "note": "远处的手电光。这一章的光全是手电——原著写的是\"黑灯瞎火几乎看不见东西\"，光既是条件也是限制（敏感红线的间接化靠它实现）。",
+    "hotspots": true,
+    "skipTo": "s11_fist_stone_001",
+    "skipLines": [
+      "我没有开手电。",
+      "摸黑走完了那段田埂。"
+    ]
+  },
+  {
+    "id": "s10_spring_ridge_night_005",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "lines": [
+      "是手电。",
+      "我把手电摸出来，铁壳，凉的。",
+      "老头留下的。"
+    ],
+    "next": "s10_spring_ridge_night_006"
+  },
+  {
+    "id": "s10_spring_ridge_night_006",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "我趿上鞋，一只鞋的后跟踩进去了。",
+      "我没跺脚。怕响。"
+    ],
+    "next": "s10_spring_ridge_night_007"
+  },
+  {
+    "id": "s10_spring_ridge_night_007",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "外头冷。",
+      "地上的白霜一踩就碎。",
+      "我听见自己牙打架。"
+    ],
+    "next": "s10_spring_ridge_night_008"
+  },
+  {
+    "id": "s10_spring_ridge_night_008",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "光在麦地里晃。",
+      "照到一片白花。荠菜开了。"
+    ],
+    "next": "s10_spring_ridge_night_009",
+    "note": "荠菜开小白花＝第一章那朵花的同一个东西（农事基准 §12：荠菜混生于麦田，早春最嫩）。这里是第一次把它放在夜里。"
+  },
+  {
+    "id": "s10_spring_ridge_night_009",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "荠菜开了花。",
+      "我小时候挖过这个，挖回去煮汤。",
+      "我不会煮。"
+    ],
+    "next": "s10_spring_ridge_night_010"
+  },
+  {
+    "id": "s10_spring_ridge_night_010",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "光停在河堤下。",
+      "堤坡上有两道脚印，一道深一道浅。"
+    ],
+    "next": "s10_spring_ridge_night_011"
+  },
+  {
+    "id": "s10_spring_ridge_night_011",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "我站住了。",
+      "喘。听得见自己喘。",
+      "我把手电压低了。"
+    ],
+    "next": "s10_spring_ridge_night_012"
+  },
+  {
+    "id": "s10_spring_ridge_night_012",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "光圈挪开了一瞬。",
+      "我看见一个人影，比我高。",
+      "辫子在肩上。"
+    ],
+    "next": "s10_spring_ridge_night_013",
+    "note": "敏感红线：施暴者不给清晰面容。这一屏只给影子和辫子。"
+  },
+  {
+    "id": "s10_spring_ridge_night_013",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "我喊了一声。",
+      "喊的啥，我记不清了。",
+      "我平时不会说话。"
+    ],
+    "next": "s10_spring_ridge_night_014",
+    "note": "原著：世遗\"嘴笨不会说，不会搭话\"。这里让他的笨拙落在\"记不清自己喊了什么\"上。"
+  },
+  {
+    "id": "s10_spring_ridge_night_014",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "那个人影回过头。",
+      "辫子甩了一下。",
+      "脸没照到。"
+    ],
+    "next": "s10_spring_ridge_night_015"
+  },
+  {
+    "id": "s10_spring_ridge_night_015",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "wild",
+    "lines": [
+      "我跟上去。",
+      "走得很快，快得不像我自己。",
+      "我一边走一边嘿嘿。"
+    ],
+    "next": "s10_spring_ridge_night_016",
+    "note": "原著：\"每次见到女人就嘿嘿嘿地傻笑\"。这里让他先傻笑，再撞上去。"
+  },
+  {
+    "id": "s10_spring_ridge_night_016",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "玉米地。",
+      "茬子响了一片。风停了，茬子还在响。"
+    ],
+    "grants": [
+      "item_corn_stalk"
+    ],
+    "next": "s10_spring_ridge_night_017",
+    "note": "物证③玉米茬：秋收后的茬子留茬越冬（农事基准 §10 第 5 条）。风一吹整片地低声说话——这就是章节卡的 oneLine。"
+  },
+  {
+    "id": "s10_spring_ridge_night_017",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "我停了一下。",
+      "又走。",
+      "这一下停了很久。"
+    ],
+    "next": "s10_spring_ridge_night_018"
+  },
+  {
+    "id": "s10_spring_ridge_night_018",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "narrative",
+    "lines": [
+      "光从麦田那头过来。",
+      "越来越近。"
+    ],
+    "next": "s10_spring_ridge_night_019"
+  },
+  {
+    "id": "s10_spring_ridge_night_019",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "我站在路口。",
+      "手电的光照到自己脸上。",
+      "我没躲。"
+    ],
+    "next": "s10_spring_ridge_night_020"
+  },
+  {
+    "id": "s10_spring_ridge_night_020",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "wild",
+    "lines": [
+      "我挡在路上。",
+      "我嘿嘿笑了一声。",
+      "我不知道自己在等什么。"
+    ],
+    "next": "s11_fist_stone_001",
+    "note": "s10 收尾，接 s11。施暴者始终没有清晰面容——\"手电的光照到自己脸上\"这一屏也只给\"照到\"，不给观众看的脸。"
+  },
+  {
+    "id": "s11_fist_stone_001",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "wild",
+    "lines": [
+      "我抓住了她的袖子。",
+      "布响了一下。"
+    ],
+    "next": "s11_fist_stone_002",
+    "note": "敏感红线：冲突本身不写。这一段只有声（布响、闷响、喘息）和影，不写过程。"
+  },
+  {
+    "id": "s11_fist_stone_002",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "手电掉在地上。",
+      "光歪着，照着一小块地。"
+    ],
+    "next": "s11_fist_stone_003"
+  },
+  {
+    "id": "s11_fist_stone_003",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "wild",
+    "lines": [
+      "她的手。",
+      "指甲缝里有泥。",
+      "我抓得挺紧。"
+    ],
+    "next": "s11_fist_stone_004",
+    "note": "只写手，不写身体细节。红线第一条：不写施暴过程的写实描写。"
+  },
+  {
+    "id": "s11_fist_stone_004",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "远处有人喊。",
+      "是个男人的声音。"
+    ],
+    "next": "s11_fist_stone_005"
+  },
+  {
+    "id": "s11_fist_stone_005",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "shock",
+    "lines": [
+      "我松开手。",
+      "松得太慢。"
+    ],
+    "next": "s11_fist_stone_006"
+  },
+  {
+    "id": "s11_fist_stone_006",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "光被一只手挡住。",
+      "有人从光里走进来。"
+    ],
+    "next": "s11_fist_stone_007"
+  },
+  {
+    "id": "s11_fist_stone_007",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "shock",
+    "lines": [
+      "那人没看我。",
+      "看的是她。"
+    ],
+    "next": "s11_fist_stone_008"
+  },
+  {
+    "id": "s11_fist_stone_008",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "第一拳。",
+      "声音很闷，像打在麻袋上。"
+    ],
+    "next": "s11_fist_stone_009",
+    "note": "只给声音，不给过程。"
+  },
+  {
+    "id": "s11_fist_stone_009",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "shock",
+    "lines": [
+      "我没觉得疼。",
+      "我觉得天在转。"
+    ],
+    "next": "s11_fist_stone_010"
+  },
+  {
+    "id": "s11_fist_stone_010",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "又一下。又一下。",
+      "麦子被踩倒了一片。"
+    ],
+    "next": "s11_fist_stone_011"
+  },
+  {
+    "id": "s11_fist_stone_011",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "shock",
+    "lines": [
+      "我抬手。",
+      "手挡不住什么。"
+    ],
+    "next": "s11_fist_stone_012"
+  },
+  {
+    "id": "s11_fist_stone_012",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "手电在地上滚。",
+      "光在麦苗上扫过去。"
+    ],
+    "next": "s11_fist_stone_013"
+  },
+  {
+    "id": "s11_fist_stone_013",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "shock",
+    "lines": [
+      "我听见自己喉咙里的声音。",
+      "不像人。"
+    ],
+    "next": "s11_fist_stone_014"
+  },
+  {
+    "id": "s11_fist_stone_014",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "我往后倒。",
+      "地上有一块石头，棱是朝上的。"
+    ],
+    "grants": [
+      "item_stone_edge"
+    ],
+    "next": "s11_fist_stone_015",
+    "note": "物证②石棱角。**不写伤口、不写血、不写后脑**——只给那块石头。"
+  },
+  {
+    "id": "s11_fist_stone_015",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "光还在晃。",
+      "晃了很久。"
+    ],
+    "next": "s11_fist_stone_016"
+  },
+  {
+    "id": "s11_fist_stone_016",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "line",
+    "speaker": "shiyi",
+    "mood": "blank",
+    "lines": [
+      "我想喊。",
+      "喊不出来。",
+      "我最后听见的是玉米茬的响。"
+    ],
+    "next": "s11_fist_stone_017"
+  },
+  {
+    "id": "s11_fist_stone_017",
+    "chapter": "ch04",
+    "scene": "s11_fist_stone",
+    "type": "narrative",
+    "lines": [
+      "黑。",
+      "过了很久，才有别的声音。",
+      "很远，是车铃。"
+    ],
+    "next": "s12_night_road_001",
+    "note": "s11→s12 的视角切换点。**不写\"同一夜\"这类连接句**——车铃一响，下一屏就是那个男人那一侧。留白比说明有力。**这一章不出现世平的名牌**：那一夜的男人只是\"一个来打人的人\"，他是谁留给 Ch.5 / Ch.6。"
+  },
+  {
+    "id": "s12_night_road_001",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他把手电换到左手。",
+      "右手拎着网兜。"
+    ],
+    "next": "s12_night_road_002",
+    "note": "**人称在这里换**：世遗的\"我\"结束，那个男人的\"他\"开始。同一夜，两边的人记得不一样。**他不具名**——没有名牌也没有立绘，罪章不回答\"那男人是谁\"。"
+  },
+  {
+    "id": "s12_night_road_002",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "妹妹不说话。",
+      "围巾一直拉到鼻子底下。"
+    ],
+    "next": "s12_night_road_003"
+  },
+  {
+    "id": "s12_night_road_003",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "车棚里冷。",
+      "他把车蹬得慢一点。"
+    ],
+    "next": "s12_night_road_004"
+  },
+  {
+    "id": "s12_night_road_004",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "narrative",
+    "lines": [
+      "出了镇，路没了灯。",
+      "手电的光只照得到车轮前面。"
+    ],
+    "next": "s12_night_road_005"
+  },
+  {
+    "id": "s12_night_road_005",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "光扫到地边。",
+      "白花花的一片。"
+    ],
+    "next": "s12_night_road_006"
+  },
+  {
+    "id": "s12_night_road_006",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "是荠菜。",
+      "开了花了。没人挖。"
+    ],
+    "next": "s12_night_road_007",
+    "note": "原著：\"突然注意到地里面还有很多荠菜没有摘。这时候正是荠菜嫩的时候\"。这一屏是全章的引信——因为没挖完，才有了后面的事。"
+  },
+  {
+    "id": "s12_night_road_007",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "「别挖了。」"
+    ],
+    "next": "s12_night_road_008"
+  },
+  {
+    "id": "s12_night_road_008",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "「可惜。」"
+    ],
+    "next": "s12_night_road_009",
+    "note": "台词最多一两个字（《语感基准》§5 角色声音表）。原著那句\"非要摘几把\"压成两个字。"
+  },
+  {
+    "id": "s12_night_road_009",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "「你磨蹭什么。」"
+    ],
+    "next": "s12_night_road_010"
+  },
+  {
+    "id": "s12_night_road_010",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "她下车了。",
+      "鞋底踩在土上。"
+    ],
+    "next": "s12_night_road_011"
+  },
+  {
+    "id": "s12_night_road_011",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "「我走走。」"
+    ],
+    "next": "s12_night_road_012",
+    "note": "原著：\"不知道哪来的胆子，自己一个人就往前走了\"。**全章最重要的一句是她自己走过去的**——不解释动机，把责任放在她身上。"
+  },
+  {
+    "id": "s12_night_road_012",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "narrative",
+    "lines": [
+      "她顺着地边往前走。",
+      "手电的光留在原地。"
+    ],
+    "hotspots": true,
+    "next": "s12_night_road_013"
+  },
+  {
+    "id": "s12_night_road_013",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他蹲下拔荠菜。",
+      "拔了两把。"
+    ],
+    "next": "s12_night_road_014"
+  },
+  {
+    "id": "s12_night_road_014",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "narrative",
+    "lines": [
+      "风把玉米茬吹得响。",
+      "沙沙，像有人一直低声说话。"
+    ],
+    "next": "s12_night_road_015",
+    "note": "章节卡的 oneLine 在这里落地。这句话在 s11 的结尾已经响过一次（世遗那边），这里是同一句从另一头听到。"
+  },
+  {
+    "id": "s12_night_road_015",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他抬头。",
+      "光在麦地那头晃。"
+    ],
+    "next": "s12_night_road_016"
+  },
+  {
+    "id": "s12_night_road_016",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他喊了一声。"
+    ],
+    "next": "s12_night_road_017"
+  },
+  {
+    "id": "s12_night_road_017",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "narrative",
+    "lines": [
+      "第一下闷响。",
+      "他手里的荠菜撒了。"
+    ],
+    "next": "s12_night_road_018",
+    "note": "和 s11 的\"第一拳\"是同一个声音，两边都只给这一下闷响——**同一个事件，两个视角各写一次，信息不重叠**。"
+  },
+  {
+    "id": "s12_night_road_018",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他跑过去。",
+      "手电甩出去，光在墙上扫。"
+    ],
+    "next": "s12_night_road_019"
+  },
+  {
+    "id": "s12_night_road_019",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "narrative",
+    "lines": [
+      "一个人抱着她。",
+      "另一个人扑过去。"
+    ],
+    "next": "s12_night_road_020"
+  },
+  {
+    "id": "s12_night_road_020",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他没看见脸。",
+      "他只看见两个影子。"
+    ],
+    "next": "s12_night_road_021"
+  },
+  {
+    "id": "s12_night_road_021",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "narrative",
+    "lines": [
+      "他抓住那个人的胳膊，往后拽。",
+      "两个人撞在一起。"
+    ],
+    "next": "B07"
+  },
+  {
+    "id": "s12_night_road_after_B07",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他记住了那一样东西。",
+      "别的都在响，就那一样留下来了。"
+    ],
+    "variants": {
+      "M07": {
+        "light": [
+          "他记住的是那束光。",
+          "光从麦地那头扫过来，一直没扫到他的脸。"
+        ],
+        "stone": [
+          "他记住的是那块石头的棱。",
+          "棱是朝上的。他后来没敢想它硌着了谁。"
+        ],
+        "hand": [
+          "他记住的是妹妹的手。",
+          "手在他胳膊上，指甲缝里全是泥。"
+        ]
+      }
+    },
+    "next": "B08",
+    "note": "B07 的续接节点。**M07 是 2026-11-16 启用的**：B07 只写 F3 时三个选项会读到一字不差同一段，variants 只能挂 M 标记，所以 F3 配了 M07 这个搭档（取值一一对应）。"
+  },
+  {
+    "id": "s12_night_road_after_B08",
+    "chapter": "ch04",
+    "scene": "s12_night_road",
+    "type": "line",
+    "lines": [
+      "他回头看了一眼。",
+      "就一眼。"
+    ],
+    "variants": {
+      "M08": {
+        "blood": [
+          "地上那一块。",
+          "他没低头看。他后来也没敢想那是什么。"
+        ],
+        "breath": [
+          "那个人还在喘。",
+          "他不知道那个人还能喘多久。"
+        ],
+        "torch": [
+          "滚到手电的光里。",
+          "光在麦苗上扫过去。那是他最后看清的东西。"
+        ]
+      }
+    },
+    "next": "s13_highschool_gate_001",
+    "note": "M08 三分支。**blood 分支只写\"地上那一块\"，不写\"血\"**——B08 的选项文字是已冻结的决策契约（2026-11-16 用户拍板：保留不动），但表现层一律间接化。"
+  },
+  {
+    "id": "s13_highschool_gate_001",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "县高中的门口，漆掉了一半。",
+      "牌子上的字被人摸过。"
+    ],
+    "next": "s13_highschool_gate_002",
+    "note": "s13 是那个女子视角插入：**只给她的负罪感，不给真相**。**她不具名**——没有名牌也没有立绘，罪章不回答\"那女子是谁\"。真相卡「那一夜」留给 Ch.6 的 B11。"
+  },
+  {
+    "id": "s13_highschool_gate_002",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "narrative",
+    "lines": [
+      "黄昏。太阳压在麦地那头。",
+      "天还没黑，路已经看不清了。"
+    ],
+    "next": "s13_highschool_gate_003"
+  },
+  {
+    "id": "s13_highschool_gate_003",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "她站在台阶上。",
+      "书抱在怀里，没翻。"
+    ],
+    "next": "s13_highschool_gate_004"
+  },
+  {
+    "id": "s13_highschool_gate_004",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "去年这时候，她也在这个台阶上站过。"
+    ],
+    "next": "s13_highschool_gate_005",
+    "note": "原著：白华\"去年考大学没考上去，这一年又复读了\"。复读＝她那年十八岁，不是十四岁。**正文里不出现名字。**"
+  },
+  {
+    "id": "s13_highschool_gate_005",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "narrative",
+    "lines": [
+      "有人骑自行车过去，铃响了一下。"
+    ],
+    "next": "s13_highschool_gate_006"
+  },
+  {
+    "id": "s13_highschool_gate_006",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "「明年再考一次。」",
+      "她跟自己说了一遍。"
+    ],
+    "next": "s13_highschool_gate_007"
+  },
+  {
+    "id": "s13_highschool_gate_007",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "narrative",
+    "lines": [
+      "天暗下来。",
+      "路灯还没亮。"
+    ],
+    "next": "s13_highschool_gate_008"
+  },
+  {
+    "id": "s13_highschool_gate_008",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "她记得那天晚上。",
+      "天黑，她自己往前走了几步。"
+    ],
+    "next": "s13_highschool_gate_009"
+  },
+  {
+    "id": "s13_highschool_gate_009",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "她走在前头。",
+      "他在后头拔荠菜。"
+    ],
+    "next": "s13_highschool_gate_010"
+  },
+  {
+    "id": "s13_highschool_gate_010",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "narrative",
+    "lines": [
+      "她记得风。",
+      "她记得地里的响。",
+      "别的她不记得。"
+    ],
+    "next": "s13_highschool_gate_011",
+    "note": "留白：她不记得谁在，也不问。这一屏是全章最克制的一处——**不给她的痛苦写一个形容词**。"
+  },
+  {
+    "id": "s13_highschool_gate_011",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "她没有问过。",
+      "问了她也不知道该怎么接。"
+    ],
+    "next": "s13_highschool_gate_012"
+  },
+  {
+    "id": "s13_highschool_gate_012",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "narrative",
+    "lines": [
+      "黄昏过去。",
+      "天全黑了。"
+    ],
+    "next": "s13_highschool_gate_013"
+  },
+  {
+    "id": "s13_highschool_gate_013",
+    "chapter": "ch04",
+    "scene": "s13_highschool_gate",
+    "type": "line",
+    "lines": [
+      "「是我自己往前走的。」",
+      "这句话她没跟人说过。"
+    ],
+    "next": "s14_shiping_hall_night_001",
+    "note": "s13 落点：负罪感的种子。**不给真相**——她那一夜记住的是自己走的那几步，不是拳头。"
+  },
+  {
+    "id": "s14_shiping_hall_night_001",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "回程的路上，麦田一望无际。",
+      "谁也看不见谁。"
+    ],
+    "next": "s14_shiping_hall_night_002"
+  },
+  {
+    "id": "s14_shiping_hall_night_002",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "荠菜早撒了。",
+      "手电还在手里。"
+    ],
+    "next": "s14_shiping_hall_night_003"
+  },
+  {
+    "id": "s14_shiping_hall_night_003",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "后头没有脚步声。",
+      "她走得比他快。"
+    ],
+    "next": "s14_shiping_hall_night_004"
+  },
+  {
+    "id": "s14_shiping_hall_night_004",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "他停了一下。",
+      "接着走。"
+    ],
+    "next": "B09"
+  },
+  {
+    "id": "s14_shiping_hall_night_after_B09",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "他听得见一个人。",
+      "就一个人。"
+    ],
+    "variants": {
+      "M09": {
+        "self": [
+          "他听的是自己。",
+          "一粗一细，一粗一细。他到今天还记得那个节奏。"
+        ],
+        "sister": [
+          "他听的是她。",
+          "哭得很轻，怕村里人听见。他把手电掐灭了。"
+        ]
+      }
+    },
+    "next": "s14_shiping_hall_night_005",
+    "note": "M09 两分支。原著：\"她哥这时候不知道傻子活不下来，带着妹妹直接走了\"——他真的以为人只是晕了。"
+  },
+  {
+    "id": "s14_shiping_hall_night_005",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "堂屋。门闩插上。",
+      "油灯点起来。"
+    ],
+    "next": "s14_shiping_hall_night_006"
+  },
+  {
+    "id": "s14_shiping_hall_night_006",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "桌上两只碗。",
+      "一只没动。"
+    ],
+    "next": "s14_shiping_hall_night_007"
+  },
+  {
+    "id": "s14_shiping_hall_night_007",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "「人呢。」"
+    ],
+    "next": "s14_shiping_hall_night_008",
+    "note": "台词两个字（《语感基准》§5）。**他不说\"他人呢\"里的\"他\"**——两个字里不藏称呼。"
+  },
+  {
+    "id": "s14_shiping_hall_night_008",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "她不说话。",
+      "手在围巾边上抠。"
+    ],
+    "next": "s14_shiping_hall_night_009"
+  },
+  {
+    "id": "s14_shiping_hall_night_009",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "他把灯芯拧小了一点。"
+    ],
+    "next": "s14_shiping_hall_night_010"
+  },
+  {
+    "id": "s14_shiping_hall_night_010",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "两个人坐到后半夜。",
+      "油灯短了一截。"
+    ],
+    "next": "s14_shiping_hall_night_011"
+  },
+  {
+    "id": "s14_shiping_hall_night_011",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "「没人。」",
+      "他说完这句就不说了。"
+    ],
+    "next": "s14_shiping_hall_night_012",
+    "note": "原著：\"这么黑的天，路上也没有人\"。**两个字把\"不报\"这件事定下来了**——全章的转折在这里：他从救人的变成了藏事的。"
+  },
+  {
+    "id": "s14_shiping_hall_night_012",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "后半夜他出去了一趟。",
+      "回来的时候手上是土。",
+      "他没洗手。"
+    ],
+    "next": "s14_shiping_hall_night_013",
+    "note": "**留白**：处理的过程一个字不写，也不指定地点——原著没写，我们也不编。手上的土是唯一的证据。"
+  },
+  {
+    "id": "s14_shiping_hall_night_013",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "几天后。",
+      "村里的狗叫了一阵，又不叫了。"
+    ],
+    "next": "s14_shiping_hall_night_014"
+  },
+  {
+    "id": "s14_shiping_hall_night_014",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "远处有两道光扫过来。",
+      "笛声很远。"
+    ],
+    "grants": [
+      "item_distant_siren"
+    ],
+    "next": "s14_shiping_hall_night_015",
+    "note": "物证⑤远处的警灯。**只给光和声音，不写车型、不写制服、不写来了几个人**。"
+  },
+  {
+    "id": "s14_shiping_hall_night_015",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "他们挨家问。",
+      "问到村北，问了两句就走了。"
+    ],
+    "next": "s14_shiping_hall_night_016",
+    "note": "原著：\"后面来了几个警察，在村里问了点事，也没问出来啥，待了两天就走了\"。村北＝老头那两间空屋（Ch.3 的 s07_028 写过\"村北头那两间屋子还在\"）。"
+  },
+  {
+    "id": "s14_shiping_hall_night_016",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "narrative",
+    "lines": [
+      "有一只鞋露在麦地边上。",
+      "谁也没捡。"
+    ],
+    "grants": [
+      "item_one_shoe"
+    ],
+    "next": "s14_shiping_hall_night_017",
+    "note": "物证④一只鞋。塑料的、鞋帮裂了（items.json 已定稿）。**不写是谁的鞋，不写鞋里的脚**。"
+  },
+  {
+    "id": "s14_shiping_hall_night_017",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "line",
+    "lines": [
+      "他在门槛上蹲着。",
+      "手电放在脚边。"
+    ],
+    "next": "ch04_end"
+  },
+  {
+    "id": "ch04_end",
+    "chapter": "ch04",
+    "scene": "s14_shiping_hall_night",
+    "type": "chapterEnd",
+    "lines": [
+      "天快亮了。",
+      "鸡叫第一遍。",
+      "他没有抬头。"
+    ],
+    "note": "章末。**不带变体**——变体的意义在 Ch.6 才兑现（真相卡「那一夜」由 B11 解锁）。这一章的重量落在最后三个动作：天亮、鸡叫、不抬头。"
+  },
+  {
+    "id": "puzzle_p4_corn",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "一截玉米茬，茬口是新的。",
+      "有人在这儿蹲过。"
+    ],
+    "next": "s10_spring_ridge_night_004",
+    "setPuzzles": {
+      "p4": 1
+    }
+  },
+  {
+    "id": "puzzle_p4_shoe",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "一只鞋。鞋底朝上。",
+      "另一只不在这儿。"
+    ],
+    "next": "s10_spring_ridge_night_004",
+    "setPuzzles": {
+      "p4": 2
+    }
+  },
+  {
+    "id": "puzzle_p4_bike",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "一道车辙，压得很深。",
+      "过去没多久。"
+    ],
+    "next": "s10_spring_ridge_night_004",
+    "setPuzzles": {
+      "p4": 3
+    }
+  },
+  {
+    "id": "puzzle_p4_siren",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "远处有警灯。红一下，蓝一下。",
+      "没有声音。"
+    ],
+    "next": "s10_spring_ridge_night_004",
+    "setPuzzles": {
+      "p4": 4
+    }
+  },
+  {
+    "id": "puzzle_p4_nothing",
+    "chapter": "ch04",
+    "scene": "s10_spring_ridge_night",
+    "type": "line",
+    "speaker": "shian",
+    "lines": [
+      "光扫过去，是一片土。",
+      "没有别的。"
+    ],
+    "next": "s10_spring_ridge_night_004"
+  }
+]
