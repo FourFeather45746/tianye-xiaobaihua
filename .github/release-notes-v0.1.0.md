@@ -10,7 +10,9 @@
 
 **网页版**（不用下载，开了就能玩）：
 
-👉 https://k50f465bzylfr.space.mcode.cn
+👉 https://fourfeather45746.github.io/tianye-xiaobaihua/
+
+（备用入口：https://k50f465bzylfr.space.mcode.cn）
 
 **离线版**（下载本 Release 里的 zip）：
 

@@ -15,9 +15,11 @@
 
 ### 网页版（最快）
 
-**https://k50f465bzylfr.space.mcode.cn**
+**https://fourfeather45746.github.io/tianye-xiaobaihua/**
 
 打开就能玩，不用下载、不用装任何东西，手机电脑都行。存档存在你自己浏览器里。
+
+备用入口：https://k50f465bzylfr.space.mcode.cn
 
 ### 下载离线版
 
