@@ -21,7 +21,7 @@
 
 ### 下载离线版
 
-到 [Releases](https://github.com/tianye-xiaobaihua/tianye-xiaobaihua/releases) 下载 `田野里的小白花_v0.1.0_2026-11-26.zip`：
+到 [Releases](https://github.com/FourFeather45746/tianye-xiaobaihua/releases) 下载 `田野里的小白花_v0.1.0_2026-11-26.zip`：
 
 1. 解压到一个**固定位置的文件夹**（后面更新还要覆盖它）；
 2. **Windows**：双击 `play.cmd` ｜ **macOS / Linux**：终端里 `bash play.sh`；
@@ -138,7 +138,7 @@ screenshots/  README 用的图
 
 ## 报 bug
 
-在 [Issues](https://github.com/tianye-xiaobaihua/tianye-xiaobaihua/issues) 提，有现成模板。
+在 [Issues](https://github.com/FourFeather45746/tianye-xiaobaihua/issues) 提，有现成模板。
 
 **报 bug 请一定写上这两样**：
 
@@ -189,7 +189,7 @@ python tools/release.py --bump patch --notes "这次修了什么"
 
 - **Scale**: 571 script nodes, 14 decisions (41 choices), 4 endings, 24 collectible items, 29 parallax scenes, 12 characters, 15,436 characters of prose.
 - **Stack**: Phaser 3 + TypeScript + Vite. All text and character art is DOM — nothing is drawn into the canvas. No voice acting, no subtitles; the game is fully completable with all audio removed.
-- **Play it**: [the web build](https://k50f465bzylfr.space.mcode.cn), or download the offline build from [Releases](https://github.com/tianye-xiaobaihua/tianye-xiaobaihua/releases).
+- **Play it**: [the web build](https://k50f465bzylfr.space.mcode.cn), or download the offline build from [Releases](https://github.com/FourFeather45746/tianye-xiaobaihua/releases).
 - **Report a bug**: please include the version line shown in the bottom-right of the title screen.
 
 Artwork style: ink-wash and silhouette, rice-paper ground, muted traditional colors.

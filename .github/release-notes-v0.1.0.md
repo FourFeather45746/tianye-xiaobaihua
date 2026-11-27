@@ -53,7 +53,7 @@
 
 ## 报 bug
 
-请到 [Issues](https://github.com/tianye-xiaobaihua/tianye-xiaobaihua/issues/new/choose) 提，有现成模板。
+请到 [Issues](https://github.com/FourFeather45746/tianye-xiaobaihua/issues/new/choose) 提，有现成模板。
 
 **一定写上两样**：
 
