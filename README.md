@@ -21,7 +21,7 @@
 
 ### 下载离线版
 
-到 [Releases](https://github.com/FourFeather45746/tianye-xiaobaihua/releases) 下载 `田野里的小白花_v0.1.0_2026-11-26.zip`：
+到 [Releases](https://github.com/FourFeather45746/tianye-xiaobaihua/releases) 下载 **田野里的小白花 v0.1.0 游戏本体**（文件名 `tianye-xiaobaihua_v0.1.0_2026-11-26.zip`）：
 
 1. 解压到一个**固定位置的文件夹**（后面更新还要覆盖它）；
 2. **Windows**：双击 `play.cmd` ｜ **macOS / Linux**：终端里 `bash play.sh`；
