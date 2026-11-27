@@ -71,7 +71,7 @@
 
 ### 环境
 
-- Node.js **≥ 20**（开发时用 v24）
+- Node.js **≥ 22.13**（pnpm 11 的要求；开发时用 v24）
 - pnpm **11**（`pnpm-workspace.yaml` 里用 `allowBuilds` 显式授权 esbuild 的 postinstall）
 
 ```bash
